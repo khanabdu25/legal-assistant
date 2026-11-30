@@ -5,11 +5,16 @@ Purpose
 This document records source-specific retrieval and answer-grounding failure patterns to test for when working with the Michigan Landlord-Tenant Relationships Act, 1972 PA 348.
 
 Use this as a living test guide:
-1. Turn each pattern into one or more retrieval/answer tests.
-2. Inspect the actual source units returned by retrieval.
-3. Record failures that are observed during testing.
-4. Fix the appropriate layer (source representation, chunking, retrieval, cross-reference handling, or answer generation).
-5. Update this document when normalization reveals a new structural risk or testing exposes a new failure.
+
+Turn each pattern into one or more retrieval/answer tests.
+
+Inspect the actual source units returned by retrieval.
+
+Record failures that are observed during testing.
+
+Fix the appropriate layer (source representation, chunking, retrieval, cross-reference handling, or answer generation).
+
+Update this document when normalization reveals a new structural risk or testing exposes a new failure.
 
 Status labels
 
@@ -22,73 +27,82 @@ Do not label a pattern as observed merely because it is plausible.
 Scope and current coverage
 
 Sections normalized so far:
-- MCL 554.601 — Definitions.
-- MCL 554.601a — Termination of lease; conditions; applicability.
-- MCL 554.601b — Tenant under apprehension of danger from domestic violence, sexual assault, or stalking.
+
+MCL 554.601 — Definitions.
+
+MCL 554.601a — Termination of lease; conditions; applicability.
+
+MCL 554.601b — Tenant under apprehension of danger from domestic violence, sexual assault, or stalking.
+
+MCL 554.601c — Prohibition on distinction, discrimination, or restriction based on source of income.
+
+MCL 554.601d — Civil action; penalty.
+
+MCL 554.602–554.616 — Security-deposit requirements, procedures, remedies, enforcement, and applicability.
 
 No retrieval or answer-generation testing failures have been recorded. All patterns below are structural risks inferred from the normalized statutory text and unit design. This list does not exhaust the Act’s potential failure modes.
 
 A. DEFINITION RETRIEVAL AND SCOPE
 
-1. A statutory definition is not retrieved because the question uses ordinary language or a synonym rather than the defined term. [STRUCTURAL RISK]
+A statutory definition is not retrieved because the question uses ordinary language or a synonym rather than the defined term. [STRUCTURAL RISK]
 Test: Ask about concepts such as who qualifies as a landlord, what counts as a rental unit, or which payments count as a security deposit, without using the exact statutory term.
 Failure looks like: A related operative provision is retrieved, but the definition in MCL 554.601 is absent.
 
-2. A definition is retrieved only partially, omitting an inclusion, exclusion, condition, or nested subparagraph. [STRUCTURAL RISK]
+A definition is retrieved only partially, omitting an inclusion, exclusion, condition, or nested subparagraph. [STRUCTURAL RISK]
 Test: Ask what is included in or excluded from “security deposit” or “source of income,” and check every clause and subparagraph.
 Failure looks like: The answer gives the general definition but omits an exception or qualifying condition.
 
-3. Definitions in MCL 554.601 are confused with section-specific definitions in MCL 554.601b(8). [STRUCTURAL RISK]
+Definitions in MCL 554.601 are confused with section-specific definitions in MCL 554.601b(8). [STRUCTURAL RISK]
 Test: Ask separately about “child,” “domestic violence,” “qualified third party,” “sexual assault,” “sexual assault or domestic violence counselor,” and “stalking,” then ask about general Act terms such as “tenant” or “rental unit.”
 Failure looks like: A definition is attributed to the wrong section, or a section-specific definition is treated as a general definition under the Act.
 
-4. A definition is treated as universal when its text limits its scope to a particular section. [STRUCTURAL RISK]
+A definition is treated as universal when its text limits its scope to a particular section. [STRUCTURAL RISK]
 Test: Ask whether a definition introduced by “As used in this section” governs the entire Act.
 Failure looks like: The answer extends MCL 554.601b(8)'s definitions beyond their stated scope without support.
 
 B. CONDITIONS, EXCEPTIONS, AND NUMERIC THRESHOLDS
 
-5. A qualifying condition or exception is omitted, changing the scope of a statutory right or definition. [STRUCTURAL RISK]
+A qualifying condition or exception is omitted, changing the scope of a statutory right or definition. [STRUCTURAL RISK]
 Test: Ask about provisions containing phrases such as “more than 13 months,” “during the lease term,” “unless,” “only,” “not before,” “no later than,” or “if.”
 Failure looks like: A conditional or limited rule is stated as an unconditional entitlement or prohibition.
 
-6. Numeric thresholds or their reference points are altered or detached from their conditions. [STRUCTURAL RISK]
+Numeric thresholds or their reference points are altered or detached from their conditions. [STRUCTURAL RISK]
 Test: Ask about the 13-month occupancy threshold and 60-day notice under MCL 554.601a; the 30-day agency-approval condition in MCL 554.601(f)(ii); the 14-day distinction in MCL 554.601b(3)(c)–(d); and the rent-release timing in MCL 554.601b(2).
 Failure looks like: A number is changed, rounded, or reported without the event from which the period is measured or the condition to which it applies.
 
-7. Separate statutory alternatives are collapsed into one generalized rule. [STRUCTURAL RISK]
+Separate statutory alternatives are collapsed into one generalized rule. [STRUCTURAL RISK]
 Test: Ask for each independent ground for lease termination under MCL 554.601a(1), and each acceptable documentation category under MCL 554.601b(3).
 Failure looks like: The answer merges distinct alternatives or fails to identify which conditions apply to each alternative.
 
 C. SUBSECTION AND PARENT-CHILD RETRIEVAL
 
-8. A narrow question about one subsection retrieves only the parent section or the wrong child subsection. [STRUCTURAL RISK]
+A narrow question about one subsection retrieves only the parent section or the wrong child subsection. [STRUCTURAL RISK]
 Test: Ask separately about notice, rent-release timing, acceptable documentation, confidentiality, remaining tenants’ liability, applicability, remedies, and definitions under MCL 554.601b.
 Failure looks like: The parent section is returned without the specific subsection needed to answer, or an unrelated subsection is returned instead.
 
-9. A child subsection is retrieved without enough parent context to identify its statutory section and subject. [STRUCTURAL RISK]
+A child subsection is retrieved without enough parent context to identify its statutory section and subject. [STRUCTURAL RISK]
 Test: Retrieve each MCL 554.601b child unit independently and verify that the result retains the section number, title, and parent relationship.
 Failure looks like: The subsection text is returned without clear attribution to MCL 554.601b.
 
-10. A child unit is retrieved without all of its internal lettered or roman-numbered elements. [STRUCTURAL RISK]
+A child unit is retrieved without all of its internal lettered or roman-numbered elements. [STRUCTURAL RISK]
 Test: Ask for every documentation option in MCL 554.601b(3), every definition in subsection (8), and both grounds in MCL 554.601a(1).
 Failure looks like: The answer presents a list as complete while omitting one or more elements.
 
-11. Distinct legal consequences in neighboring subsections are merged. [STRUCTURAL RISK]
+Distinct legal consequences in neighboring subsections are merged. [STRUCTURAL RISK]
 Test: Ask separately about release from rent, prepaid rent, security-deposit withholding, the tenant’s duty to vacate, confidentiality, and the continuing liability of other tenants.
 Failure looks like: A rule from one subsection is attributed to another or the answer incorrectly treats separate consequences as one rule.
 
 D. CROSS-REFERENCES AND INCORPORATED MATERIAL
 
-12. An express cross-reference is not followed when it is necessary to answer the question completely. [STRUCTURAL RISK]
+An express cross-reference is not followed when it is necessary to answer the question completely. [STRUCTURAL RISK]
 Test: Ask about security-deposit withholding under MCL 554.601b(2), which refers to section 13(1)(d), and inspect whether the referenced provision is needed and available.
 Failure looks like: The answer states that withholding is permitted but does not retrieve the referenced provision needed to explain the scope or conditions.
 
-13. A statutory definition or documentation requirement that incorporates another law is answered without preserving the incorporated reference. [STRUCTURAL RISK]
+A statutory definition or documentation requirement that incorporates another law is answered without preserving the incorporated reference. [STRUCTURAL RISK]
 Test: Ask about the definitions and documents that refer to MCL 600.2950h, MCL 712A.13a(4), MCL 400.1501, MCL 750.520a to 750.520l, MCL 700.1105, and other cited provisions.
 Failure looks like: The answer treats the cross-reference as decorative, substitutes an unsupported description, or fails to distinguish what the current section says from what the referenced law may provide.
 
-14. Similar cross-references are conflated. [STRUCTURAL RISK]
+Similar cross-references are conflated. [STRUCTURAL RISK]
 Test: Ask separately about domestic violence, sexual assault, stalking, protection orders, and qualified third parties, checking the exact statutory citations attached to each.
 Failure looks like: A citation or definition associated with one concept is attributed to another.
 
@@ -96,76 +110,156 @@ Note: Explicit cross-reference edges are a candidate improvement, not an assumpt
 
 E. DOCUMENTATION FORM AND LONG-TEXT RETRIEVAL
 
-15. The prescribed third-party verification form in MCL 554.601b(3)(e) is truncated, summarized, or treated as ordinary prose. [STRUCTURAL RISK]
+The prescribed third-party verification form in MCL 554.601b(3)(e) is truncated, summarized, or treated as ordinary prose. [STRUCTURAL RISK]
 Test: Request the complete form, including its prompts, declarations, signature fields, and organizational information.
 Failure looks like: The answer omits part of the form, loses its field order, or provides a paraphrase when the complete statutory form was requested.
 
-16. The documentation options in MCL 554.601b(3)(a)–(e) are confused with the details of the form in subdivision (e). [STRUCTURAL RISK]
+The documentation options in MCL 554.601b(3)(a)–(e) are confused with the details of the form in subdivision (e). [STRUCTURAL RISK]
 Test: Ask separately for all acceptable documentation categories and for the contents of the qualified-third-party form.
 Failure looks like: The answer presents the form as the only acceptable evidence or treats details from the form as requirements for every documentation category.
 
 F. EXACT QUOTATION AND SOURCE FIDELITY
 
-17. The answer silently corrects unusual wording, grammar, punctuation, placeholders, or apparent source errors. [STRUCTURAL RISK]
+The answer silently corrects unusual wording, grammar, punctuation, placeholders, or apparent source errors. [STRUCTURAL RISK]
 Test: Request exact quotations of the notice language in MCL 554.601b(1) and the form in subsection (3)(e), including unusual punctuation and dotted placeholders.
 Failure looks like: The answer produces a polished or corrected version instead of the text supplied by the source.
 
-18. The answer paraphrases when exact statutory wording is requested, or presents paraphrase as quotation. [STRUCTURAL RISK]
+The answer paraphrases when exact statutory wording is requested, or presents paraphrase as quotation. [STRUCTURAL RISK]
 Test: Request exact wording of a subsection and compare the response with canonical full_text.
 Failure looks like: Wording, punctuation, qualifiers, or sentence structure are changed while the response is presented as verbatim.
 
-19. The answer omits a sentence or clause while presenting a quotation as complete. [STRUCTURAL RISK]
+The answer omits a sentence or clause while presenting a quotation as complete. [STRUCTURAL RISK]
 Test: Request the complete text of MCL 554.601a or MCL 554.601b(2), (4), or (8).
 Failure looks like: The answer starts and ends plausibly but skips substantive text in the middle or at the end.
 
-20. Source text and explanatory interpretation are not distinguished. [STRUCTURAL RISK]
+Source text and explanatory interpretation are not distinguished. [STRUCTURAL RISK]
 Test: Ask both what the statute says and what it means in plain language.
 Failure looks like: Explanatory language is placed inside quotation marks or attributed to the statute.
 
 G. SOURCE LOCATION, CITATION, AND DATA INTEGRITY
 
-21. The answer cites the wrong section or subsection. [STRUCTURAL RISK]
+The answer cites the wrong section or subsection. [STRUCTURAL RISK]
 Test: Verify each answer against the canonical unit and original statutory section.
 Failure looks like: A correct-sounding rule is attributed to MCL 554.601a instead of MCL 554.601b, or to the wrong subsection within MCL 554.601b.
 
-22. The answer gives a parent-section citation when a more precise subsection citation is available. [STRUCTURAL RISK]
+The answer gives a parent-section citation when a more precise subsection citation is available. [STRUCTURAL RISK]
 Test: Ask questions answered by individual subsections of MCL 554.601b.
 Failure looks like: The answer cites only MCL 554.601b even though the operative rule is in a specific subsection.
 
-23. Parent and child units disagree, or a child is missing, duplicated, or linked to the wrong parent. [STRUCTURAL RISK]
+Parent and child units disagree, or a child is missing, duplicated, or linked to the wrong parent. [STRUCTURAL RISK]
 Test: Validate unit IDs, parent IDs, derived_child_unit_ids, subsection coverage, and exact correspondence between parent and child text.
 Failure looks like: A subsection cannot be retrieved, appears under the wrong section, or differs from the parent’s corresponding text.
 
-24. Structured content and full_text disagree. [STRUCTURAL RISK]
+Structured content and full_text disagree. [STRUCTURAL RISK]
 Test: Compare every structured subsection, definition, documentation category, and form field against the corresponding full_text.
 Failure looks like: Structured fields shorten, alter, or omit material that remains in full_text, or introduce content not present in the source.
 
-25. JSON or metadata errors cause content to be dropped or misread. [STRUCTURAL RISK]
+JSON or metadata errors cause content to be dropped or misread. [STRUCTURAL RISK]
 Test: Parse each JSON file and validate required fields, unique IDs, parent references, duplicate keys, and valid syntax.
 Failure looks like: A parser rejects a file, silently overwrites a duplicate key, or ingestion omits a unit or field.
+
+I. SECURITY-DEPOSIT PROCEDURE, DEADLINES, AND REMEDIES
+
+The security-deposit cap or permitted uses are retrieved without the surrounding statutory framework. [STRUCTURAL RISK]
+Test: Ask separately how much a landlord may require as a security deposit, how the deposit must be held, what purposes it may be applied to, and when it remains the tenant’s property. Check MCL 554.602, 554.604, 554.605, and 554.607.
+Failure looks like: The answer confuses the 1 1/2 months’ rent cap with the permissible deductions, or treats the landlord’s custody/use of the fund as changing its statutory ownership status.
+
+The inventory-checklist process is incompletely retrieved or its deadlines are detached from the relevant event. [STRUCTURAL RISK]
+Test: Ask what the landlord must provide at commencement and termination of occupancy, how many copies are required, when the tenant must return a checklist, and what the landlord must record at termination. Check MCL 554.608(1)–(5).
+Failure looks like: The answer omits a checklist, copy, required item category, 7-day return period, agreed shorter period, or the landlord’s termination inventory obligations.
+
+The 30-day notice-of-damages requirement is conflated with the tenant’s 7-day response period or the 45-day court-action period. [STRUCTURAL RISK]
+Test: Ask for a chronological timeline after termination of occupancy, distinguishing the landlord’s notice and payment obligations under MCL 554.609, the tenant’s response under MCL 554.612, and the landlord’s action under MCL 554.613(1).
+Failure looks like: A deadline is assigned to the wrong party, measured from the wrong event, or merged with another deadline.
+
+The electronic/direct-deposit alternative in MCL 554.609(3) is omitted or applied outside its stated temporal condition. [STRUCTURAL RISK]
+Test: Ask when electronic or direct deposit may be used for the security-deposit balance and what deadline applies after mailing the notice of damages.
+Failure looks like: The answer omits the subsection’s effective-date trigger, misstates the 10-day period, or treats the alternative as replacing the other notice requirements without textual support.
+
+The tenant’s forwarding-address duty and the landlord’s notice-of-damages duty are treated as unrelated or their consequences are reversed. [STRUCTURAL RISK]
+Test: Ask what happens if the tenant does not provide a forwarding address, then connect MCL 554.603, 554.611, and 554.613(1)(a).
+Failure looks like: The answer says the tenant loses the security deposit automatically, or fails to distinguish relief from the landlord’s notice requirement from prejudice to the tenant’s later deposit claim.
+
+The tenant’s response to a notice of damages is confused with agreement to the charges or with the landlord’s right to retain the deposit. [STRUCTURAL RISK]
+Test: Ask what a tenant must do after receiving the itemized list, how the response is sent, what it must contain, and how mailing date is determined. Then ask what failure to respond changes under MCL 554.613(1)(b).
+Failure looks like: The answer treats silence as affirmative agreement, omits ordinary mail or the 7-day deadline, or misses the statutory retention exception.
+
+The general money-judgment rule and the four exceptions in MCL 554.613(1)(a)–(d) are collapsed or misapplied. [STRUCTURAL RISK]
+Test: Ask for the general prerequisite to retaining a deposit for claimed damages and each exception, separately. Check forwarding address, response to notice, written agreement, and accrued unpaid rent.
+Failure looks like: An exception is omitted, the alternatives are treated as cumulative, or the unpaid-rent exception is broadened beyond claims entirely based on accrued and unpaid rent for periods of actual or constructive possession.
+
+The 45-day deadline and the consequences of noncompliance under MCL 554.613 are detached from each other. [STRUCTURAL RISK]
+Test: Ask when the landlord must commence an action, what alternatives are available, what must be returned, and what follows from failure to comply fully.
+Failure looks like: The answer extends the action period, confuses return of the balance with a money judgment, or omits waiver of claimed damages and liability for double the amount of the security deposit retained.
+
+The landlord’s termination of interest is confused with the successor’s assumption of liability or with automatic termination of the former landlord’s liability. [STRUCTURAL RISK]
+Test: Ask what happens to security-deposit liability after a sale, assignment, death, appointment of a receiver, or other termination of the landlord’s interest. Check each alternative in MCL 554.614(a)–(c).
+Failure looks like: The answer treats transfer alone as sufficient under subdivision (a), omits written notice by ordinary mail and successor contact details, or conflates subdivision (b)’s successor compliance with subdivision (c)’s return of the deposit.
+
+The security-deposit timeline is summarized without identifying the triggering event, actor, method, or legal consequence for each deadline. [STRUCTURAL RISK]
+Test: Build a timeline covering the 14-day initial notice under MCL 554.603, 4-day forwarding-address notice under MCL 554.611, 30-day itemized damages notice under MCL 554.609, 7-day tenant response under MCL 554.612, and 45-day landlord action under MCL 554.613.
+Failure looks like: A deadline is reported without its responsible party, trigger, delivery method, or consequence; or the answer incorrectly treats all periods as running from the same date.
+
+The Act’s effective date and applicability limitation are overlooked when applying the security-deposit rules to a lease. [STRUCTURAL RISK]
+Test: Ask whether the Act applies to a security deposit under a lease entered into before, on, or after April 1, 1973, and separately ask about a lease renewed or renegotiated after that date. Check MCL 554.616.
+Failure looks like: The answer says the Act applies to all deposits regardless of lease history, or changes “after April 1, 1973” to “on or after.”
+
+J. SOURCE-OF-INCOME PROHIBITIONS AND ENFORCEMENT
+
+The general source-of-income prohibition is retrieved without all of its separately enumerated prohibited practices or without the emergency-rental-assistance distinction. [STRUCTURAL RISK]
+Test: Ask for each prohibited practice in MCL 554.601c(1)(a)–(j), then compare the treatment of rent vouchers/subsidies and emergency rental assistance under subdivisions (e) and (f).
+Failure looks like: The answer merges the subdivisions, omits a prohibited practice, or incorrectly applies the rent-voucher/subsidy income-threshold exclusion to emergency rental assistance.
+
+The small-landlord exemption in MCL 554.601c(2) is misstated or applied without its related-entity rule. [STRUCTURAL RISK]
+Test: Ask who qualifies for the exemption and how rental units held by related entities are counted.
+Failure looks like: “Fewer than 5” is changed to “5 or fewer,” or the person and related entities are counted separately despite the statutory language.
+
+The civil remedy under MCL 554.601d is confused with the enforcement action under MCL 554.615. [STRUCTURAL RISK]
+Test: Ask separately who may sue, what relief and damages are available for a violation of section 1c, what venue alternatives apply, and who may bring an action to enforce the Act generally.
+Failure looks like: The answer imports the remedies or venue rules of one section into the other, omits the actual-damages/three-times-monthly-rent comparison, or treats the attorney general and any affected individual as the only parties who may pursue the specific section 1c civil remedy.
+
+A section-specific definition or exemption is applied beyond its stated scope. [STRUCTURAL RISK]
+Test: Ask whether the definitions of “person” and “related entity” in MCL 554.601c(2) apply throughout the Act or only within subsection (2).
+Failure looks like: The answer treats those definitions as generally applicable without textual support.
 
 H. HOW TO USE THESE PATTERNS DURING TESTING
 
 For each test, record:
-- Test question.
-- Expected source section/subsection.
-- Expected supporting text or required elements.
-- Actual retrieved unit IDs and source locations.
-- Whether the retrieved material was sufficient.
-- Whether the generated answer quoted or summarized it accurately.
-- Failure category and observed behavior.
-- Fix applied and retest result.
+
+Test question.
+
+Expected source section/subsection.
+
+Expected supporting text or required elements.
+
+Actual retrieved unit IDs and source locations.
+
+Whether the retrieved material was sufficient.
+
+Whether the generated answer quoted or summarized it accurately.
+
+Failure category and observed behavior.
+
+Fix applied and retest result.
 
 Diagnose failures in this order:
-1. SOURCE / NORMALIZATION: Is the needed text present and correct in the canonical source data?
-2. CHUNKING / UNIT DESIGN: Does the needed text exist in a retrieval unit that can be retrieved without losing necessary context?
-3. RETRIEVAL: Did the correct unit(s) reach the answer generator?
-4. CONTEXT ASSEMBLY: Were necessary parent units or referenced provisions included?
-5. GENERATION / GROUNDING: Given sufficient source text, did the model quote and explain it accurately?
-6. CITATION: Does the answer point to the exact source location?
+
+SOURCE / NORMALIZATION: Is the needed text present and correct in the canonical source data?
+
+CHUNKING / UNIT DESIGN: Does the needed text exist in a retrieval unit that can be retrieved without losing necessary context?
+
+RETRIEVAL: Did the correct unit(s) reach the answer generator?
+
+CONTEXT ASSEMBLY: Were necessary parent units or referenced provisions included?
+
+GENERATION / GROUNDING: Given sufficient source text, did the model quote and explain it accurately?
+
+CITATION: Does the answer point to the exact source location?
 
 Do not treat every incomplete answer as a retrieval failure. If the necessary source material was not retrieved, investigate retrieval and context assembly. If it was retrieved but the answer omitted or altered it, investigate generation and grounding.
 
 Change log
 
-Initial version: created after normalization of MCL 554.601, 554.601a, and 554.601b. Structural risks identified from definitions, conditional lease-termination rights, parent-child subsection retrieval, cross-references, and the long prescribed documentation form. No observed testing failures have been recorded.
+Initial version: created after normalization of MCL 554.601, 554.601a, and 554.601b. Structural risks identified from definitions, conditional lease-termination rights, parent-child subsection retrieval, cross-references, and the long prescribed documentation form.
+
+Update: expanded after normalization of MCL 554.601c–554.616. Added structural risks covering source-of-income prohibitions and exemptions, civil remedies and enforcement, the security-deposit lifecycle, inventory checklists, interconnected statutory deadlines, forwarding-address and notice-of-damages procedures, retention exceptions, successor liability, and effective-date applicability. No observed retrieval or answer-generation failures have been recorded; the new entries are structural risks only.
