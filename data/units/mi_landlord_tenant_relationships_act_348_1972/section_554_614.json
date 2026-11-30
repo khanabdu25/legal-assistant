@@ -1,0 +1,105 @@
+{
+  "units": [
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_614",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": null,
+      "unit_type": "statute_section",
+      "title": "MCL 554.614 — Termination of landlord's interest; liability for security deposit",
+      "full_text": "Upon termination of a landlord's interest in a rental unit whether by sale, assignment, death, appointment of receiver or otherwise, the landlord or his agent is liable with respect to the security deposit, until the occurrence of any of the following:\n\n(a) Transfer of the deposit to the landlord's successor in interest and written notification to the tenant by ordinary mail of the transfer and of the successor's name and address.\n\n(b) Compliance with section 4 by the successor in interest.\n\n(c) Return of the security deposit to the tenant.",
+      "structured_content": {
+        "section_number": "554.614",
+        "statutory_section": "Sec. 14.",
+        "subsections": [
+          {
+            "subsection": "introductory",
+            "text": "Upon termination of a landlord's interest in a rental unit whether by sale, assignment, death, appointment of receiver or otherwise, the landlord or his agent is liable with respect to the security deposit, until the occurrence of any of the following:"
+          },
+          {
+            "subsection": "(a)",
+            "text": "(a) Transfer of the deposit to the landlord's successor in interest and written notification to the tenant by ordinary mail of the transfer and of the successor's name and address."
+          },
+          {
+            "subsection": "(b)",
+            "text": "(b) Compliance with section 4 by the successor in interest."
+          },
+          {
+            "subsection": "(c)",
+            "text": "(c) Return of the security deposit to the tenant."
+          }
+        ]
+      },
+      "metadata": {
+        "section_number": "554.614",
+        "section_title": "Termination of landlord's interest; liability for security deposit",
+        "statutory_section": "Sec. 14.",
+        "history": [
+          "1972, Act 348, Eff. Apr. 1, 1973"
+        ],
+        "unit_role": "parent",
+        "derived_child_unit_ids": [
+          "mi_landlord_tenant_relationships_act_348_1972_554_614_a",
+          "mi_landlord_tenant_relationships_act_348_1972_554_614_b",
+          "mi_landlord_tenant_relationships_act_348_1972_554_614_c"
+        ]
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_614_a",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_614",
+      "unit_type": "statute_subsection",
+      "title": "MCL 554.614(a) — Transfer and notification to tenant",
+      "full_text": "(a) Transfer of the deposit to the landlord's successor in interest and written notification to the tenant by ordinary mail of the transfer and of the successor's name and address.",
+      "structured_content": {
+        "subsection": "(a)",
+        "text": "(a) Transfer of the deposit to the landlord's successor in interest and written notification to the tenant by ordinary mail of the transfer and of the successor's name and address."
+      },
+      "metadata": {
+        "section_number": "554.614",
+        "section_title": "Termination of landlord's interest; liability for security deposit",
+        "statutory_section": "Sec. 14.",
+        "subsection": "(a)",
+        "unit_role": "child_subsection"
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_614_b",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_614",
+      "unit_type": "statute_subsection",
+      "title": "MCL 554.614(b) — Successor's compliance with section 4",
+      "full_text": "(b) Compliance with section 4 by the successor in interest.",
+      "structured_content": {
+        "subsection": "(b)",
+        "text": "(b) Compliance with section 4 by the successor in interest."
+      },
+      "metadata": {
+        "section_number": "554.614",
+        "section_title": "Termination of landlord's interest; liability for security deposit",
+        "statutory_section": "Sec. 14.",
+        "subsection": "(b)",
+        "unit_role": "child_subsection"
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_614_c",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_614",
+      "unit_type": "statute_subsection",
+      "title": "MCL 554.614(c) — Return of security deposit",
+      "full_text": "(c) Return of the security deposit to the tenant.",
+      "structured_content": {
+        "subsection": "(c)",
+        "text": "(c) Return of the security deposit to the tenant."
+      },
+      "metadata": {
+        "section_number": "554.614",
+        "section_title": "Termination of landlord's interest; liability for security deposit",
+        "statutory_section": "Sec. 14.",
+        "subsection": "(c)",
+        "unit_role": "child_subsection"
+      }
+    }
+  ]
+}
