@@ -1,0 +1,173 @@
+{
+  "units": [
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_613",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": null,
+      "unit_type": "statute_section",
+      "title": "MCL 554.613 — Action for damages; retention of security deposit; waiver",
+      "full_text": "(1) Within 45 days after termination of the occupancy and not thereafter the landlord may commence an action in a court of competent jurisdiction for a money judgment for damages which he has claimed or in lieu thereof return the balance of the security deposit held by him to the tenant or any amount mutually agreed upon in writing by the parties. A landlord shall not be entitled to retain any portion of a security deposit for damages claimed unless he has first obtained a money judgment for the disputed amount or filed with the court satisfactory proof of an inability to obtain service on the tenant or unless:\n\n(a) The tenant has failed to provide a forwarding address as required by section 11.\n\n(b) The tenant has failed to respond to the notice of damages as required by section 12.\n\n(c) The parties have agreed in writing to the disposition of the balance of the deposit claimed by the landlord.\n\n(d) The amount claimed is entirely based upon accrued and unpaid rent equal to the actual rent for any full rental period or portion thereof during which the tenant has had actual or constructive possession of the premises.\n\n(2) This section does not prejudice a landlord's right to retain any security deposit funds as satisfaction or partial satisfaction of a money judgment obtained pursuant to summary proceedings filed pursuant to chapter 57 of Act No. 236 of the Public Acts of 1961, as amended, being sections 600.5701 to 600.5759 of the Compiled Laws of 1948 or other proceedings at law. Failure of the landlord to comply fully with this section constitutes waiver of all claimed damages and makes him liable to the tenant for double the amount of the security deposit retained.",
+      "structured_content": {
+        "section_number": "554.613",
+        "statutory_section": "Sec. 13.",
+        "subsections": [
+          {
+            "subsection": "(1)",
+            "text": "(1) Within 45 days after termination of the occupancy and not thereafter the landlord may commence an action in a court of competent jurisdiction for a money judgment for damages which he has claimed or in lieu thereof return the balance of the security deposit held by him to the tenant or any amount mutually agreed upon in writing by the parties. A landlord shall not be entitled to retain any portion of a security deposit for damages claimed unless he has first obtained a money judgment for the disputed amount or filed with the court satisfactory proof of an inability to obtain service on the tenant or unless:"
+          },
+          {
+            "subsection": "(1)(a)",
+            "text": "(a) The tenant has failed to provide a forwarding address as required by section 11."
+          },
+          {
+            "subsection": "(1)(b)",
+            "text": "(b) The tenant has failed to respond to the notice of damages as required by section 12."
+          },
+          {
+            "subsection": "(1)(c)",
+            "text": "(c) The parties have agreed in writing to the disposition of the balance of the deposit claimed by the landlord."
+          },
+          {
+            "subsection": "(1)(d)",
+            "text": "(d) The amount claimed is entirely based upon accrued and unpaid rent equal to the actual rent for any full rental period or portion thereof during which the tenant has had actual or constructive possession of the premises."
+          },
+          {
+            "subsection": "(2)",
+            "text": "(2) This section does not prejudice a landlord's right to retain any security deposit funds as satisfaction or partial satisfaction of a money judgment obtained pursuant to summary proceedings filed pursuant to chapter 57 of Act No. 236 of the Public Acts of 1961, as amended, being sections 600.5701 to 600.5759 of the Compiled Laws of 1948 or other proceedings at law. Failure of the landlord to comply fully with this section constitutes waiver of all claimed damages and makes him liable to the tenant for double the amount of the security deposit retained."
+          }
+        ]
+      },
+      "metadata": {
+        "section_number": "554.613",
+        "section_title": "Action for damages; retention of security deposit; waiver",
+        "statutory_section": "Sec. 13.",
+        "history": [
+          "1972, Act 348, Eff. Apr. 1, 1973"
+        ],
+        "unit_role": "parent",
+        "derived_child_unit_ids": [
+          "mi_landlord_tenant_relationships_act_348_1972_554_613_1",
+          "mi_landlord_tenant_relationships_act_348_1972_554_613_1a",
+          "mi_landlord_tenant_relationships_act_348_1972_554_613_1b",
+          "mi_landlord_tenant_relationships_act_348_1972_554_613_1c",
+          "mi_landlord_tenant_relationships_act_348_1972_554_613_1d",
+          "mi_landlord_tenant_relationships_act_348_1972_554_613_2"
+        ]
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_613_1",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_613",
+      "unit_type": "statute_subsection",
+      "title": "MCL 554.613(1) — Action for damages; retention of security deposit",
+      "full_text": "(1) Within 45 days after termination of the occupancy and not thereafter the landlord may commence an action in a court of competent jurisdiction for a money judgment for damages which he has claimed or in lieu thereof return the balance of the security deposit held by him to the tenant or any amount mutually agreed upon in writing by the parties. A landlord shall not be entitled to retain any portion of a security deposit for damages claimed unless he has first obtained a money judgment for the disputed amount or filed with the court satisfactory proof of an inability to obtain service on the tenant or unless:",
+      "structured_content": {
+        "subsection": "(1)",
+        "text": "(1) Within 45 days after termination of the occupancy and not thereafter the landlord may commence an action in a court of competent jurisdiction for a money judgment for damages which he has claimed or in lieu thereof return the balance of the security deposit held by him to the tenant or any amount mutually agreed upon in writing by the parties. A landlord shall not be entitled to retain any portion of a security deposit for damages claimed unless he has first obtained a money judgment for the disputed amount or filed with the court satisfactory proof of an inability to obtain service on the tenant or unless:"
+      },
+      "metadata": {
+        "section_number": "554.613",
+        "section_title": "Action for damages; retention of security deposit; waiver",
+        "statutory_section": "Sec. 13.",
+        "subsection": "(1)",
+        "unit_role": "child_subsection"
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_613_1a",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_613",
+      "unit_type": "statute_subsection",
+      "title": "MCL 554.613(1)(a) — Failure to provide forwarding address",
+      "full_text": "(a) The tenant has failed to provide a forwarding address as required by section 11.",
+      "structured_content": {
+        "subsection": "(1)(a)",
+        "text": "(a) The tenant has failed to provide a forwarding address as required by section 11."
+      },
+      "metadata": {
+        "section_number": "554.613",
+        "section_title": "Action for damages; retention of security deposit; waiver",
+        "statutory_section": "Sec. 13.",
+        "subsection": "(1)(a)",
+        "unit_role": "child_subsection"
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_613_1b",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_613",
+      "unit_type": "statute_subsection",
+      "title": "MCL 554.613(1)(b) — Failure to respond to notice of damages",
+      "full_text": "(b) The tenant has failed to respond to the notice of damages as required by section 12.",
+      "structured_content": {
+        "subsection": "(1)(b)",
+        "text": "(b) The tenant has failed to respond to the notice of damages as required by section 12."
+      },
+      "metadata": {
+        "section_number": "554.613",
+        "section_title": "Action for damages; retention of security deposit; waiver",
+        "statutory_section": "Sec. 13.",
+        "subsection": "(1)(b)",
+        "unit_role": "child_subsection"
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_613_1c",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_613",
+      "unit_type": "statute_subsection",
+      "title": "MCL 554.613(1)(c) — Written agreement on disposition of deposit",
+      "full_text": "(c) The parties have agreed in writing to the disposition of the balance of the deposit claimed by the landlord.",
+      "structured_content": {
+        "subsection": "(1)(c)",
+        "text": "(c) The parties have agreed in writing to the disposition of the balance of the deposit claimed by the landlord."
+      },
+      "metadata": {
+        "section_number": "554.613",
+        "section_title": "Action for damages; retention of security deposit; waiver",
+        "statutory_section": "Sec. 13.",
+        "subsection": "(1)(c)",
+        "unit_role": "child_subsection"
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_613_1d",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_613",
+      "unit_type": "statute_subsection",
+      "title": "MCL 554.613(1)(d) — Accrued and unpaid rent",
+      "full_text": "(d) The amount claimed is entirely based upon accrued and unpaid rent equal to the actual rent for any full rental period or portion thereof during which the tenant has had actual or constructive possession of the premises.",
+      "structured_content": {
+        "subsection": "(1)(d)",
+        "text": "(d) The amount claimed is entirely based upon accrued and unpaid rent equal to the actual rent for any full rental period or portion thereof during which the tenant has had actual or constructive possession of the premises."
+      },
+      "metadata": {
+        "section_number": "554.613",
+        "section_title": "Action for damages; retention of security deposit; waiver",
+        "statutory_section": "Sec. 13.",
+        "subsection": "(1)(d)",
+        "unit_role": "child_subsection"
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_613_2",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_613",
+      "unit_type": "statute_subsection",
+      "title": "MCL 554.613(2) — Other proceedings; waiver of claimed damages",
+      "full_text": "(2) This section does not prejudice a landlord's right to retain any security deposit funds as satisfaction or partial satisfaction of a money judgment obtained pursuant to summary proceedings filed pursuant to chapter 57 of Act No. 236 of the Public Acts of 1961, as amended, being sections 600.5701 to 600.5759 of the Compiled Laws of 1948 or other proceedings at law. Failure of the landlord to comply fully with this section constitutes waiver of all claimed damages and makes him liable to the tenant for double the amount of the security deposit retained.",
+      "structured_content": {
+        "subsection": "(2)",
+        "text": "(2) This section does not prejudice a landlord's right to retain any security deposit funds as satisfaction or partial satisfaction of a money judgment obtained pursuant to summary proceedings filed pursuant to chapter 57 of Act No. 236 of the Public Acts of 1961, as amended, being sections 600.5701 to 600.5759 of the Compiled Laws of 1948 or other proceedings at law. Failure of the landlord to comply fully with this section constitutes waiver of all claimed damages and makes him liable to the tenant for double the amount of the security deposit retained."
+      },
+      "metadata": {
+        "section_number": "554.613",
+        "section_title": "Action for damages; retention of security deposit; waiver",
+        "statutory_section": "Sec. 13.",
+        "subsection": "(2)",
+        "unit_role": "child_subsection"
+      }
+    }
+  ]
+}
