@@ -1,0 +1,139 @@
+{
+  "units": [
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_608",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": null,
+      "unit_type": "statute_section",
+      "title": "MCL 554.608 — Inventory checklists",
+      "full_text": "(1) The landlord shall make use of inventory checklists both at the commencement and termination of occupancy for each rental unit which detail the condition of the rental unit for which a security deposit is required.\n\n(2) At the commencement of the lease, the landlord shall furnish the tenant 2 blank copies of a commencement inventory checklist, which form shall be identical to the form used for the termination inventory checklist. The checklist shall include all items in the rental unit owned by the landlord including, but not limited to, carpeting, draperies, appliances, windows, furniture, walls, closets, shelves, paint, doors, plumbing fixtures and electrical fixtures.\n\n(3) Unless the landlord and tenant agree to complete their inventory checklist within a shorter period, the tenant shall review the checklist, note the condition of the property and return 1 copy of the checklist to the landlord within 7 days after receiving possession of the premises.\n\n(4) The checklist shall contain the following notice in 12 point boldface type at the top of the first page: \"You should complete this checklist, noting the condition of the rental property, and return it to the landlord within 7 days after obtaining possession of the rental unit. You are also entitled to request and receive a copy of the last termination inventory checklist which shows what claims were chargeable to the last prior tenants.\"*.\n\n(5) At the termination of the occupancy, the landlord shall complete a termination inventory checklist listing all the damages he claims were caused by the tenant.",
+      "structured_content": {
+        "section_number": "554.608",
+        "statutory_section": "Sec. 8.",
+        "subsections": [
+          {
+            "subsection": "(1)",
+            "text": "The landlord shall make use of inventory checklists both at the commencement and termination of occupancy for each rental unit which detail the condition of the rental unit for which a security deposit is required."
+          },
+          {
+            "subsection": "(2)",
+            "text": "At the commencement of the lease, the landlord shall furnish the tenant 2 blank copies of a commencement inventory checklist, which form shall be identical to the form used for the termination inventory checklist. The checklist shall include all items in the rental unit owned by the landlord including, but not limited to, carpeting, draperies, appliances, windows, furniture, walls, closets, shelves, paint, doors, plumbing fixtures and electrical fixtures."
+          },
+          {
+            "subsection": "(3)",
+            "text": "Unless the landlord and tenant agree to complete their inventory checklist within a shorter period, the tenant shall review the checklist, note the condition of the property and return 1 copy of the checklist to the landlord within 7 days after receiving possession of the premises."
+          },
+          {
+            "subsection": "(4)",
+            "text": "The checklist shall contain the following notice in 12 point boldface type at the top of the first page: \"You should complete this checklist, noting the condition of the rental property, and return it to the landlord within 7 days after obtaining possession of the rental unit. You are also entitled to request and receive a copy of the last termination inventory checklist which shows what claims were chargeable to the last prior tenants.\"*."
+          },
+          {
+            "subsection": "(5)",
+            "text": "At the termination of the occupancy, the landlord shall complete a termination inventory checklist listing all the damages he claims were caused by the tenant."
+          }
+        ]
+      },
+      "metadata": {
+        "section_number": "554.608",
+        "section_title": "Inventory checklists",
+        "statutory_section": "Sec. 8.",
+        "history": [
+          "1972, Act 348, Eff. Apr. 1, 1973"
+        ],
+        "unit_role": "parent",
+        "derived_child_unit_ids": [
+          "mi_landlord_tenant_relationships_act_348_1972_554_608_subsection_1",
+          "mi_landlord_tenant_relationships_act_348_1972_554_608_subsection_2",
+          "mi_landlord_tenant_relationships_act_348_1972_554_608_subsection_3",
+          "mi_landlord_tenant_relationships_act_348_1972_554_608_subsection_4",
+          "mi_landlord_tenant_relationships_act_348_1972_554_608_subsection_5"
+        ]
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_608_subsection_1",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_608",
+      "unit_type": "statute_subsection",
+      "title": "MCL 554.608(1) — Inventory checklists at commencement and termination",
+      "full_text": "(1) The landlord shall make use of inventory checklists both at the commencement and termination of occupancy for each rental unit which detail the condition of the rental unit for which a security deposit is required.",
+      "structured_content": {
+        "subsection": "(1)",
+        "text": "The landlord shall make use of inventory checklists both at the commencement and termination of occupancy for each rental unit which detail the condition of the rental unit for which a security deposit is required."
+      },
+      "metadata": {
+        "section_number": "554.608",
+        "subsection": "(1)",
+        "unit_role": "child_subsection"
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_608_subsection_2",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_608",
+      "unit_type": "statute_subsection",
+      "title": "MCL 554.608(2) — Commencement checklist copies and contents",
+      "full_text": "(2) At the commencement of the lease, the landlord shall furnish the tenant 2 blank copies of a commencement inventory checklist, which form shall be identical to the form used for the termination inventory checklist. The checklist shall include all items in the rental unit owned by the landlord including, but not limited to, carpeting, draperies, appliances, windows, furniture, walls, closets, shelves, paint, doors, plumbing fixtures and electrical fixtures.",
+      "structured_content": {
+        "subsection": "(2)",
+        "text": "At the commencement of the lease, the landlord shall furnish the tenant 2 blank copies of a commencement inventory checklist, which form shall be identical to the form used for the termination inventory checklist. The checklist shall include all items in the rental unit owned by the landlord including, but not limited to, carpeting, draperies, appliances, windows, furniture, walls, closets, shelves, paint, doors, plumbing fixtures and electrical fixtures."
+      },
+      "metadata": {
+        "section_number": "554.608",
+        "subsection": "(2)",
+        "unit_role": "child_subsection"
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_608_subsection_3",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_608",
+      "unit_type": "statute_subsection",
+      "title": "MCL 554.608(3) — Tenant checklist review and return deadline",
+      "full_text": "(3) Unless the landlord and tenant agree to complete their inventory checklist within a shorter period, the tenant shall review the checklist, note the condition of the property and return 1 copy of the checklist to the landlord within 7 days after receiving possession of the premises.",
+      "structured_content": {
+        "subsection": "(3)",
+        "text": "Unless the landlord and tenant agree to complete their inventory checklist within a shorter period, the tenant shall review the checklist, note the condition of the property and return 1 copy of the checklist to the landlord within 7 days after receiving possession of the premises."
+      },
+      "metadata": {
+        "section_number": "554.608",
+        "subsection": "(3)",
+        "unit_role": "child_subsection"
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_608_subsection_4",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_608",
+      "unit_type": "statute_subsection",
+      "title": "MCL 554.608(4) — Required checklist notice",
+      "full_text": "(4) The checklist shall contain the following notice in 12 point boldface type at the top of the first page: \"You should complete this checklist, noting the condition of the rental property, and return it to the landlord within 7 days after obtaining possession of the rental unit. You are also entitled to request and receive a copy of the last termination inventory checklist which shows what claims were chargeable to the last prior tenants.\"*.",
+      "structured_content": {
+        "subsection": "(4)",
+        "text": "The checklist shall contain the following notice in 12 point boldface type at the top of the first page: \"You should complete this checklist, noting the condition of the rental property, and return it to the landlord within 7 days after obtaining possession of the rental unit. You are also entitled to request and receive a copy of the last termination inventory checklist which shows what claims were chargeable to the last prior tenants.\"*."
+      },
+      "metadata": {
+        "section_number": "554.608",
+        "subsection": "(4)",
+        "unit_role": "child_subsection"
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_608_subsection_5",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_608",
+      "unit_type": "statute_subsection",
+      "title": "MCL 554.608(5) — Termination inventory checklist and claimed damages",
+      "full_text": "(5) At the termination of the occupancy, the landlord shall complete a termination inventory checklist listing all the damages he claims were caused by the tenant.",
+      "structured_content": {
+        "subsection": "(5)",
+        "text": "At the termination of the occupancy, the landlord shall complete a termination inventory checklist listing all the damages he claims were caused by the tenant."
+      },
+      "metadata": {
+        "section_number": "554.608",
+        "subsection": "(5)",
+        "unit_role": "child_subsection"
+      }
+    }
+  ]
+}
