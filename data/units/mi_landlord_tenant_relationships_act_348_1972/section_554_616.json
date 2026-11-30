@@ -1,0 +1,26 @@
+{
+  "units": [
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_616",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": null,
+      "unit_type": "statute_section",
+      "title": "MCL 554.616 — Effective date and applicability of act",
+      "full_text": "This act takes effect April 1, 1973 and applies only to security deposits held pursuant to leases entered into, renewed or renegotiated after April 1, 1973.",
+      "structured_content": {
+        "section_number": "554.616",
+        "statutory_section": "Sec. 16.",
+        "text": "This act takes effect April 1, 1973 and applies only to security deposits held pursuant to leases entered into, renewed or renegotiated after April 1, 1973."
+      },
+      "metadata": {
+        "section_number": "554.616",
+        "section_title": "Effective date and applicability of act",
+        "statutory_section": "Sec. 16.",
+        "history": [
+          "1972, Act 348, Eff. Apr. 1, 1973"
+        ],
+        "unit_role": "standalone"
+      }
+    }
+  ]
+}
