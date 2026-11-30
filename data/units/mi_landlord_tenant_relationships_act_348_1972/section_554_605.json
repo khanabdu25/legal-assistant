@@ -1,0 +1,26 @@
+{
+  "units": [
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_605",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": null,
+      "unit_type": "statute_section",
+      "title": "MCL 554.605 — Security deposit as property of tenant",
+      "full_text": "For the purposes of this act and any litigation arising thereunder, the security deposit is considered the lawful property of the tenant until the landlord establishes a right to the deposit or portions thereof as long as the bond provision is fulfilled, the landlord may use this fund for any purposes he desires.",
+      "structured_content": {
+        "section_number": "554.605",
+        "statutory_section": "Sec. 5.",
+        "text": "For the purposes of this act and any litigation arising thereunder, the security deposit is considered the lawful property of the tenant until the landlord establishes a right to the deposit or portions thereof as long as the bond provision is fulfilled, the landlord may use this fund for any purposes he desires."
+      },
+      "metadata": {
+        "section_number": "554.605",
+        "section_title": "Security deposit as property of tenant",
+        "statutory_section": "Sec. 5.",
+        "history": [
+          "1972, Act 348, Eff. Apr. 1, 1973"
+        ],
+        "unit_role": "standalone"
+      }
+    }
+  ]
+}
