@@ -1,0 +1,26 @@
+{
+  "units": [
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_606",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": null,
+      "unit_type": "statute_section",
+      "title": "MCL 554.606 — Waiving requirements of act",
+      "full_text": "The requirements of this act may not be waived by the parties to a rental agreement except as specifically provided herein.",
+      "structured_content": {
+        "section_number": "554.606",
+        "statutory_section": "Sec. 6.",
+        "text": "The requirements of this act may not be waived by the parties to a rental agreement except as specifically provided herein."
+      },
+      "metadata": {
+        "section_number": "554.606",
+        "section_title": "Waiving requirements of act",
+        "statutory_section": "Sec. 6.",
+        "history": [
+          "1972, Act 348, Eff. Apr. 1, 1973"
+        ],
+        "unit_role": "standalone"
+      }
+    }
+  ]
+}
