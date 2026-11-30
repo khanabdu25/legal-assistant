@@ -1,0 +1,26 @@
+{
+  "units": [
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_602",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": null,
+      "unit_type": "statute_section",
+      "title": "MCL 554.602 — Security deposit; amount",
+      "full_text": "A landlord may require a security deposit for each rental unit. A security deposit shall be required and maintained in accordance with the terms of this act and shall not exceed 1 1/2 months' rent.",
+      "structured_content": {
+        "section_number": "554.602",
+        "statutory_section": "Sec. 2.",
+        "text": "A landlord may require a security deposit for each rental unit. A security deposit shall be required and maintained in accordance with the terms of this act and shall not exceed 1 1/2 months' rent."
+      },
+      "metadata": {
+        "section_number": "554.602",
+        "section_title": "Security deposit; amount",
+        "statutory_section": "Sec. 2.",
+        "history": [
+          "1972, Act 348, Eff. Apr. 1, 1973"
+        ],
+        "unit_role": "standalone"
+      }
+    }
+  ]
+}
