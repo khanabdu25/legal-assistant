@@ -1,0 +1,26 @@
+{
+  "units": [
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_615",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": null,
+      "unit_type": "statute_section",
+      "title": "MCL 554.615 — Action to enforce act",
+      "full_text": "The attorney general or any affected individual may bring an action to enforce this act in a court of competent jurisdiction in the county where the defendant resides or does business.",
+      "structured_content": {
+        "section_number": "554.615",
+        "statutory_section": "Sec. 15.",
+        "text": "The attorney general or any affected individual may bring an action to enforce this act in a court of competent jurisdiction in the county where the defendant resides or does business."
+      },
+      "metadata": {
+        "section_number": "554.615",
+        "section_title": "Action to enforce act",
+        "statutory_section": "Sec. 15.",
+        "history": [
+          "1972, Act 348, Eff. Apr. 1, 1973"
+        ],
+        "unit_role": "standalone"
+      }
+    }
+  ]
+}
