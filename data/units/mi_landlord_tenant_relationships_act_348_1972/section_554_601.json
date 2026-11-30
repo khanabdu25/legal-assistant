@@ -1,0 +1,106 @@
+
+{
+  "units": [
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": null,
+      "unit_type": "statutory_section",
+      "title": "MCL 554.601 — Definitions",
+      "full_text": "As used in this act:\n\n(a) \"Landlord\" means any of the following:\n\n(i) The owner, lessor, or sublessor of a rental unit or the property of which it is a part.\n\n(ii) A person authorized to exercise any aspect of the management of the premises, including a person that, directly or indirectly, acts as a rental agent or receives rent, other than as a bona fide purchaser, and that has no obligation to deliver the receipts to another person.\n\n(b) \"Rental agreement\" means an agreement that establishes or modifies the terms, conditions, rules, regulations, or any other provisions concerning the use and occupancy of a rental unit.\n\n(c) \"Rental unit\" means a structure or part of a structure used as a home, residence, or sleeping unit by a single person or household unit, or any grounds, or other facilities or area promised for the use of a residential tenant. Rental unit includes, but is not limited to, apartment units, boarding houses, rooming houses, mobile home spaces, and single and 2-family dwellings.\n\n(d) \"Security deposit\" means a deposit, in any amount, paid by the tenant to the landlord or the landlord's agent to be held for the term of the rental agreement, or any part of the term, and includes any required prepayment of rent other than the first full rental period of the lease agreement; any sum required to be paid as rent in any rental period in excess of the average rent for the term; and any other amount of money or property returnable to the tenant on condition of return of the rental unit by the tenant in condition as required by the rental agreement. Security deposit does not include either of the following:\n\n(i) An amount paid for an option to purchase, pursuant to a lease with an option to purchase, unless it is shown the intent was to evade this act.\n\n(ii) An amount paid as a subscription for or purchase of a membership in a cooperative housing association incorporated under the laws of this state. As used in this subparagraph, \"cooperative housing association\" means a consumer cooperative that provides dwelling units to its members.\n\n(e) \"Senior citizen housing\" means housing for individuals 62 years of age or older that is subsidized in whole or in part under any local, state, or federal program.\n\n(f) \"Source of income\" includes benefits or subsidy programs including housing assistance, housing choice vouchers provided under 42 USC 1437f, public assistance, veterans' benefits, Social Security, supplemental security income or other retirement programs, and other programs administered by any federal, state, local, or nonprofit entity. Source of income does not include either of the following:\n\n(i) Income that a prospective tenant cannot demonstrate is derived from sources and activities permitted by law and is provided on an ongoing basis.\n\n(ii) Housing assistance that is not approved by the appropriate agency within 30 days after the landlord provides all information required as a condition of the agency's approval, including evidence that all repairs required before occupancy have been completed.\n\n(g) \"Tenant\" means an individual who occupies a rental unit for residential purposes with the landlord's consent for an agreed upon consideration.",
+      "structured_content": {
+        "statutory_section": "Sec. 1.",
+        "section_number": "554.601",
+        "section_title": "Definitions",
+        "definitions": [
+          {
+            "subsection": "(a)",
+            "term": "Landlord",
+            "definition": "means any of the following:",
+            "subparagraphs": [
+              {
+                "designation": "(i)",
+                "text": "The owner, lessor, or sublessor of a rental unit or the property of which it is a part."
+              },
+              {
+                "designation": "(ii)",
+                "text": "A person authorized to exercise any aspect of the management of the premises, including a person that, directly or indirectly, acts as a rental agent or receives rent, other than as a bona fide purchaser, and that has no obligation to deliver the receipts to another person."
+              }
+            ]
+          },
+          {
+            "subsection": "(b)",
+            "term": "Rental agreement",
+            "definition": "means an agreement that establishes or modifies the terms, conditions, rules, regulations, or any other provisions concerning the use and occupancy of a rental unit."
+          },
+          {
+            "subsection": "(c)",
+            "term": "Rental unit",
+            "definition": "means a structure or part of a structure used as a home, residence, or sleeping unit by a single person or household unit, or any grounds, or other facilities or area promised for the use of a residential tenant. Rental unit includes, but is not limited to, apartment units, boarding houses, rooming houses, mobile home spaces, and single and 2-family dwellings."
+          },
+          {
+            "subsection": "(d)",
+            "term": "Security deposit",
+            "definition": "means a deposit, in any amount, paid by the tenant to the landlord or the landlord's agent to be held for the term of the rental agreement, or any part of the term, and includes any required prepayment of rent other than the first full rental period of the lease agreement; any sum required to be paid as rent in any rental period in excess of the average rent for the term; and any other amount of money or property returnable to the tenant on condition of return of the rental unit by the tenant in condition as required by the rental agreement. Security deposit does not include either of the following:",
+            "subparagraphs": [
+              {
+                "designation": "(i)",
+                "text": "An amount paid for an option to purchase, pursuant to a lease with an option to purchase, unless it is shown the intent was to evade this act."
+              },
+              {
+                "designation": "(ii)",
+                "text": "An amount paid as a subscription for or purchase of a membership in a cooperative housing association incorporated under the laws of this state. As used in this subparagraph, \"cooperative housing association\" means a consumer cooperative that provides dwelling units to its members."
+              }
+            ]
+          },
+          {
+            "subsection": "(e)",
+            "term": "Senior citizen housing",
+            "definition": "means housing for individuals 62 years of age or older that is subsidized in whole or in part under any local, state, or federal program."
+          },
+          {
+            "subsection": "(f)",
+            "term": "Source of income",
+            "definition": "includes benefits or subsidy programs including housing assistance, housing choice vouchers provided under 42 USC 1437f, public assistance, veterans' benefits, Social Security, supplemental security income or other retirement programs, and other programs administered by any federal, state, local, or nonprofit entity. Source of income does not include either of the following:",
+            "subparagraphs": [
+              {
+                "designation": "(i)",
+                "text": "Income that a prospective tenant cannot demonstrate is derived from sources and activities permitted by law and is provided on an ongoing basis."
+              },
+              {
+                "designation": "(ii)",
+                "text": "Housing assistance that is not approved by the appropriate agency within 30 days after the landlord provides all information required as a condition of the agency's approval, including evidence that all repairs required before occupancy have been completed."
+              }
+            ]
+          },
+          {
+            "subsection": "(g)",
+            "term": "Tenant",
+            "definition": "means an individual who occupies a rental unit for residential purposes with the landlord's consent for an agreed upon consideration."
+          }
+        ]
+      },
+      "metadata": {
+        "unit_role": "standalone",
+        "section_number": "554.601",
+        "statutory_section": "Sec. 1.",
+        "section_title": "Definitions",
+        "history": [
+          "1972, Act 348, Eff. Apr. 1, 1973",
+          "Am. 1984, Act 297, Imd. Eff. Dec. 21, 1984",
+          "Am. 1995, Act 79, Imd. Eff. June 15, 1995",
+          "Am. 2024, Act 179, Eff. Apr. 2, 2025"
+        ],
+        "defined_terms": [
+          "Landlord",
+          "Rental agreement",
+          "Rental unit",
+          "Security deposit",
+          "Senior citizen housing",
+          "Source of income",
+          "Tenant"
+        ]
+      }
+    }
+  ]
+}
