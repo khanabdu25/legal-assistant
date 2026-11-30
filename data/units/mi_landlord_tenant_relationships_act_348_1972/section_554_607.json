@@ -1,0 +1,36 @@
+{
+  "units": [
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_607",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": null,
+      "unit_type": "statute_section",
+      "title": "MCL 554.607 — Security deposit; permissible uses",
+      "full_text": "A security deposit may be used only for the following purposes:\n\n(a) Reimburse the landlord for actual damages to the rental unit or any ancillary facility that are the direct result of conduct not reasonably expected in the normal course of habitation of a dwelling.\n\n(b) Pay the landlord for all rent in arrearage under the rental agreement, rent due for premature termination of the rental agreement by the tenant and for utility bills not paid by the tenant.",
+      "structured_content": {
+        "section_number": "554.607",
+        "statutory_section": "Sec. 7.",
+        "introductory_text": "A security deposit may be used only for the following purposes:",
+        "permissible_uses": [
+          {
+            "subdivision": "(a)",
+            "text": "Reimburse the landlord for actual damages to the rental unit or any ancillary facility that are the direct result of conduct not reasonably expected in the normal course of habitation of a dwelling."
+          },
+          {
+            "subdivision": "(b)",
+            "text": "Pay the landlord for all rent in arrearage under the rental agreement, rent due for premature termination of the rental agreement by the tenant and for utility bills not paid by the tenant."
+          }
+        ]
+      },
+      "metadata": {
+        "section_number": "554.607",
+        "section_title": "Security deposit; permissible uses",
+        "statutory_section": "Sec. 7.",
+        "history": [
+          "1972, Act 348, Eff. Apr. 1, 1973"
+        ],
+        "unit_role": "standalone"
+      }
+    }
+  ]
+}
