@@ -1,0 +1,376 @@
+{
+  "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+  "section_number": "554.601c",
+  "section_title": "Prohibition on the distinction, discrimination, or restriction based on source of income of tenant",
+  "statutory_section": "Sec. 1c.",
+  "history": [
+    "Add. 2024, Act 178, Eff. Apr. 2, 2025"
+  ],
+  "units": [
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601c",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": null,
+      "unit_type": "statutory_section",
+      "title": "MCL 554.601c — Prohibition on the distinction, discrimination, or restriction based on source of income of tenant",
+      "full_text": "(1) A landlord shall not, based on the source of income of an otherwise eligible prospective or current tenant, do any of the following:\n\n(a) Deny or terminate a tenancy to the prospective or current tenant.\n\n(b) Make any distinction, discrimination, or restriction against the prospective or current tenant in the price, terms, conditions, fees, or privileges relating to the rental, lease, or occupancy of a rental unit or in the furnishing of any facilities or services in connection with the rental, lease, or occupancy of the rental unit.\n\n(c) Otherwise make unavailable or deny any rental unit to the prospective or current tenant if the prospective or current tenant would be eligible to rent the rental unit but for the individual's source of income.\n\n(d) Represent to the prospective tenant that a rental unit is not available for inspection, rental, or lease when in fact it is so available, or knowingly fail to bring a rental listing to the prospective tenant's attention, or refuse to permit the prospective tenant to inspect a rental unit.\n\n(e) Make any distinction, discrimination, or restriction against the prospective or current tenant in the price, terms, conditions, fees, or privileges relating to the rental, lease, or occupancy of any rental unit on the basis of the prospective or current tenant's use of emergency rental assistance.\n\n(f) If the landlord requires a prospective or current tenant to have a certain threshold level of income, exclude any source of income in the form of a rent voucher or subsidy when calculating whether the income criteria have been met. This subdivision does not apply to emergency rental assistance.\n\n(g) Attempt to discourage the rental or lease of any rental unit to the prospective or current tenant.\n\n(h) Publish, circulate, display, or cause to be published, circulated, or displayed any communication, notice, advertisement, or sign of any kind relating to the rental or lease of any rental unit that indicates a preference, limitation, or requirement based on any source of income.\n\n(i) Assist, induce, incite, or coerce another person to commit an act or engage in a practice that violates this subsection.\n\n(j) Coerce, intimidate, threaten, or interfere with any person in the exercise or enjoyment of, or on account of the person having exercised or enjoyed or having aided or encouraged any other person in the exercise or enjoyment of, any right granted or protected under this subsection.\n\n(2) This section does not apply to a person if the person, including all related entities to that person, is a landlord of fewer than 5 rental units in this state. As used in this subsection:\n\n(a) \"Person\" means an individual, partnership, corporation, association, limited liability company, or any other legal entity.\n\n(b) \"Related entity\" means a person that, directly or indirectly, controls, is controlled by, or is under common control with another person.",
+      "structured_content": {
+        "section_number": "554.601c",
+        "statutory_section": "Sec. 1c.",
+        "subsections": [
+          {
+            "subsection": "(1)",
+            "opening_rule": "A landlord shall not, based on the source of income of an otherwise eligible prospective or current tenant, do any of the following:",
+            "prohibited_practices": [
+              {
+                "subdivision": "(a)",
+                "text": "Deny or terminate a tenancy to the prospective or current tenant."
+              },
+              {
+                "subdivision": "(b)",
+                "text": "Make any distinction, discrimination, or restriction against the prospective or current tenant in the price, terms, conditions, fees, or privileges relating to the rental, lease, or occupancy of a rental unit or in the furnishing of any facilities or services in connection with the rental, lease, or occupancy of the rental unit."
+              },
+              {
+                "subdivision": "(c)",
+                "text": "Otherwise make unavailable or deny any rental unit to the prospective or current tenant if the prospective or current tenant would be eligible to rent the rental unit but for the individual's source of income."
+              },
+              {
+                "subdivision": "(d)",
+                "text": "Represent to the prospective tenant that a rental unit is not available for inspection, rental, or lease when in fact it is so available, or knowingly fail to bring a rental listing to the prospective tenant's attention, or refuse to permit the prospective tenant to inspect a rental unit."
+              },
+              {
+                "subdivision": "(e)",
+                "text": "Make any distinction, discrimination, or restriction against the prospective or current tenant in the price, terms, conditions, fees, or privileges relating to the rental, lease, or occupancy of any rental unit on the basis of the prospective or current tenant's use of emergency rental assistance."
+              },
+              {
+                "subdivision": "(f)",
+                "text": "If the landlord requires a prospective or current tenant to have a certain threshold level of income, exclude any source of income in the form of a rent voucher or subsidy when calculating whether the income criteria have been met. This subdivision does not apply to emergency rental assistance."
+              },
+              {
+                "subdivision": "(g)",
+                "text": "Attempt to discourage the rental or lease of any rental unit to the prospective or current tenant."
+              },
+              {
+                "subdivision": "(h)",
+                "text": "Publish, circulate, display, or cause to be published, circulated, or displayed any communication, notice, advertisement, or sign of any kind relating to the rental or lease of any rental unit that indicates a preference, limitation, or requirement based on any source of income."
+              },
+              {
+                "subdivision": "(i)",
+                "text": "Assist, induce, incite, or coerce another person to commit an act or engage in a practice that violates this subsection."
+              },
+              {
+                "subdivision": "(j)",
+                "text": "Coerce, intimidate, threaten, or interfere with any person in the exercise or enjoyment of, or on account of the person having exercised or enjoyed or having aided or encouraged any other person in the exercise or enjoyment of, any right granted or protected under this subsection."
+              }
+            ]
+          },
+          {
+            "subsection": "(2)",
+            "exemption": "This section does not apply to a person if the person, including all related entities to that person, is a landlord of fewer than 5 rental units in this state.",
+            "definitions": [
+              {
+                "subdivision": "(a)",
+                "term": "Person",
+                "definition": "an individual, partnership, corporation, association, limited liability company, or any other legal entity."
+              },
+              {
+                "subdivision": "(b)",
+                "term": "Related entity",
+                "definition": "a person that, directly or indirectly, controls, is controlled by, or is under common control with another person."
+              }
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "unit_role": "parent",
+        "section_number": "554.601c",
+        "section_title": "Prohibition on the distinction, discrimination, or restriction based on source of income of tenant",
+        "statutory_section": "Sec. 1c.",
+        "history": [
+          "Add. 2024, Act 178, Eff. Apr. 2, 2025"
+        ],
+        "derived_child_unit_ids": [
+          "mi_landlord_tenant_relationships_act_348_1972_554_601c_subsection_1",
+          "mi_landlord_tenant_relationships_act_348_1972_554_601c_subsection_1_a",
+          "mi_landlord_tenant_relationships_act_348_1972_554_601c_subsection_1_b",
+          "mi_landlord_tenant_relationships_act_348_1972_554_601c_subsection_1_c",
+          "mi_landlord_tenant_relationships_act_348_1972_554_601c_subsection_1_d",
+          "mi_landlord_tenant_relationships_act_348_1972_554_601c_subsection_1_e",
+          "mi_landlord_tenant_relationships_act_348_1972_554_601c_subsection_1_f",
+          "mi_landlord_tenant_relationships_act_348_1972_554_601c_subsection_1_g",
+          "mi_landlord_tenant_relationships_act_348_1972_554_601c_subsection_1_h",
+          "mi_landlord_tenant_relationships_act_348_1972_554_601c_subsection_1_i",
+          "mi_landlord_tenant_relationships_act_348_1972_554_601c_subsection_1_j",
+          "mi_landlord_tenant_relationships_act_348_1972_554_601c_subsection_2"
+        ]
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601c_subsection_1",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601c",
+      "unit_type": "statutory_subsection",
+      "title": "MCL 554.601c(1) — Prohibited practices based on source of income",
+      "full_text": "(1) A landlord shall not, based on the source of income of an otherwise eligible prospective or current tenant, do any of the following:\n\n(a) Deny or terminate a tenancy to the prospective or current tenant.\n\n(b) Make any distinction, discrimination, or restriction against the prospective or current tenant in the price, terms, conditions, fees, or privileges relating to the rental, lease, or occupancy of a rental unit or in the furnishing of any facilities or services in connection with the rental, lease, or occupancy of the rental unit.\n\n(c) Otherwise make unavailable or deny any rental unit to the prospective or current tenant if the prospective or current tenant would be eligible to rent the rental unit but for the individual's source of income.\n\n(d) Represent to the prospective tenant that a rental unit is not available for inspection, rental, or lease when in fact it is so available, or knowingly fail to bring a rental listing to the prospective tenant's attention, or refuse to permit the prospective tenant to inspect a rental unit.\n\n(e) Make any distinction, discrimination, or restriction against the prospective or current tenant in the price, terms, conditions, fees, or privileges relating to the rental, lease, or occupancy of any rental unit on the basis of the prospective or current tenant's use of emergency rental assistance.\n\n(f) If the landlord requires a prospective or current tenant to have a certain threshold level of income, exclude any source of income in the form of a rent voucher or subsidy when calculating whether the income criteria have been met. This subdivision does not apply to emergency rental assistance.\n\n(g) Attempt to discourage the rental or lease of any rental unit to the prospective or current tenant.\n\n(h) Publish, circulate, display, or cause to be published, circulated, or displayed any communication, notice, advertisement, or sign of any kind relating to the rental or lease of any rental unit that indicates a preference, limitation, or requirement based on any source of income.\n\n(i) Assist, induce, incite, or coerce another person to commit an act or engage in a practice that violates this subsection.\n\n(j) Coerce, intimidate, threaten, or interfere with any person in the exercise or enjoyment of, or on account of the person having exercised or enjoyed or having aided or encouraged any other person in the exercise or enjoyment of, any right granted or protected under this subsection.",
+      "structured_content": {
+        "subsection": "(1)",
+        "opening_rule": "A landlord shall not, based on the source of income of an otherwise eligible prospective or current tenant, do any of the following:",
+        "prohibited_practices": [
+          {
+            "subdivision": "(a)",
+            "text": "Deny or terminate a tenancy to the prospective or current tenant."
+          },
+          {
+            "subdivision": "(b)",
+            "text": "Make any distinction, discrimination, or restriction against the prospective or current tenant in the price, terms, conditions, fees, or privileges relating to the rental, lease, or occupancy of a rental unit or in the furnishing of any facilities or services in connection with the rental, lease, or occupancy of the rental unit."
+          },
+          {
+            "subdivision": "(c)",
+            "text": "Otherwise make unavailable or deny any rental unit to the prospective or current tenant if the prospective or current tenant would be eligible to rent the rental unit but for the individual's source of income."
+          },
+          {
+            "subdivision": "(d)",
+            "text": "Represent to the prospective tenant that a rental unit is not available for inspection, rental, or lease when in fact it is so available, or knowingly fail to bring a rental listing to the prospective tenant's attention, or refuse to permit the prospective tenant to inspect a rental unit."
+          },
+          {
+            "subdivision": "(e)",
+            "text": "Make any distinction, discrimination, or restriction against the prospective or current tenant in the price, terms, conditions, fees, or privileges relating to the rental, lease, or occupancy of any rental unit on the basis of the prospective or current tenant's use of emergency rental assistance."
+          },
+          {
+            "subdivision": "(f)",
+            "text": "If the landlord requires a prospective or current tenant to have a certain threshold level of income, exclude any source of income in the form of a rent voucher or subsidy when calculating whether the income criteria have been met. This subdivision does not apply to emergency rental assistance."
+          },
+          {
+            "subdivision": "(g)",
+            "text": "Attempt to discourage the rental or lease of any rental unit to the prospective or current tenant."
+          },
+          {
+            "subdivision": "(h)",
+            "text": "Publish, circulate, display, or cause to be published, circulated, or displayed any communication, notice, advertisement, or sign of any kind relating to the rental or lease of any rental unit that indicates a preference, limitation, or requirement based on any source of income."
+          },
+          {
+            "subdivision": "(i)",
+            "text": "Assist, induce, incite, or coerce another person to commit an act or engage in a practice that violates this subsection."
+          },
+          {
+            "subdivision": "(j)",
+            "text": "Coerce, intimidate, threaten, or interfere with any person in the exercise or enjoyment of, or on account of the person having exercised or enjoyed or having aided or encouraged any other person in the exercise or enjoyment of, any right granted or protected under this subsection."
+          }
+        ]
+      },
+      "metadata": {
+        "unit_role": "child_subsection",
+        "subsection": "(1)"
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601c_subsection_1_a",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601c",
+      "unit_type": "statutory_subdivision",
+      "title": "MCL 554.601c(1)(a) — Prohibited practice",
+      "full_text": "(a) Deny or terminate a tenancy to the prospective or current tenant.",
+      "structured_content": {
+        "subsection": "(1)",
+        "subdivision": "(a)",
+        "text": "Deny or terminate a tenancy to the prospective or current tenant."
+      },
+      "metadata": {
+        "unit_role": "child_subsection",
+        "subsection": "(1)",
+        "subdivision": "(a)"
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601c_subsection_1_b",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601c",
+      "unit_type": "statutory_subdivision",
+      "title": "MCL 554.601c(1)(b) — Prohibited practice",
+      "full_text": "(b) Make any distinction, discrimination, or restriction against the prospective or current tenant in the price, terms, conditions, fees, or privileges relating to the rental, lease, or occupancy of a rental unit or in the furnishing of any facilities or services in connection with the rental, lease, or occupancy of the rental unit.",
+      "structured_content": {
+        "subsection": "(1)",
+        "subdivision": "(b)",
+        "text": "Make any distinction, discrimination, or restriction against the prospective or current tenant in the price, terms, conditions, fees, or privileges relating to the rental, lease, or occupancy of a rental unit or in the furnishing of any facilities or services in connection with the rental, lease, or occupancy of the rental unit."
+      },
+      "metadata": {
+        "unit_role": "child_subsection",
+        "subsection": "(1)",
+        "subdivision": "(b)"
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601c_subsection_1_c",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601c",
+      "unit_type": "statutory_subdivision",
+      "title": "MCL 554.601c(1)(c) — Prohibited practice",
+      "full_text": "(c) Otherwise make unavailable or deny any rental unit to the prospective or current tenant if the prospective or current tenant would be eligible to rent the rental unit but for the individual's source of income.",
+      "structured_content": {
+        "subsection": "(1)",
+        "subdivision": "(c)",
+        "text": "Otherwise make unavailable or deny any rental unit to the prospective or current tenant if the prospective or current tenant would be eligible to rent the rental unit but for the individual's source of income."
+      },
+      "metadata": {
+        "unit_role": "child_subsection",
+        "subsection": "(1)",
+        "subdivision": "(c)"
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601c_subsection_1_d",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601c",
+      "unit_type": "statutory_subdivision",
+      "title": "MCL 554.601c(1)(d) — Prohibited practice",
+      "full_text": "(d) Represent to the prospective tenant that a rental unit is not available for inspection, rental, or lease when in fact it is so available, or knowingly fail to bring a rental listing to the prospective tenant's attention, or refuse to permit the prospective tenant to inspect a rental unit.",
+      "structured_content": {
+        "subsection": "(1)",
+        "subdivision": "(d)",
+        "text": "Represent to the prospective tenant that a rental unit is not available for inspection, rental, or lease when in fact it is so available, or knowingly fail to bring a rental listing to the prospective tenant's attention, or refuse to permit the prospective tenant to inspect a rental unit."
+      },
+      "metadata": {
+        "unit_role": "child_subsection",
+        "subsection": "(1)",
+        "subdivision": "(d)"
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601c_subsection_1_e",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601c",
+      "unit_type": "statutory_subdivision",
+      "title": "MCL 554.601c(1)(e) — Prohibited practice",
+      "full_text": "(e) Make any distinction, discrimination, or restriction against the prospective or current tenant in the price, terms, conditions, fees, or privileges relating to the rental, lease, or occupancy of any rental unit on the basis of the prospective or current tenant's use of emergency rental assistance.",
+      "structured_content": {
+        "subsection": "(1)",
+        "subdivision": "(e)",
+        "text": "Make any distinction, discrimination, or restriction against the prospective or current tenant in the price, terms, conditions, fees, or privileges relating to the rental, lease, or occupancy of any rental unit on the basis of the prospective or current tenant's use of emergency rental assistance."
+      },
+      "metadata": {
+        "unit_role": "child_subsection",
+        "subsection": "(1)",
+        "subdivision": "(e)"
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601c_subsection_1_f",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601c",
+      "unit_type": "statutory_subdivision",
+      "title": "MCL 554.601c(1)(f) — Prohibited practice",
+      "full_text": "(f) If the landlord requires a prospective or current tenant to have a certain threshold level of income, exclude any source of income in the form of a rent voucher or subsidy when calculating whether the income criteria have been met. This subdivision does not apply to emergency rental assistance.",
+      "structured_content": {
+        "subsection": "(1)",
+        "subdivision": "(f)",
+        "text": "If the landlord requires a prospective or current tenant to have a certain threshold level of income, exclude any source of income in the form of a rent voucher or subsidy when calculating whether the income criteria have been met. This subdivision does not apply to emergency rental assistance."
+      },
+      "metadata": {
+        "unit_role": "child_subsection",
+        "subsection": "(1)",
+        "subdivision": "(f)"
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601c_subsection_1_g",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601c",
+      "unit_type": "statutory_subdivision",
+      "title": "MCL 554.601c(1)(g) — Prohibited practice",
+      "full_text": "(g) Attempt to discourage the rental or lease of any rental unit to the prospective or current tenant.",
+      "structured_content": {
+        "subsection": "(1)",
+        "subdivision": "(g)",
+        "text": "Attempt to discourage the rental or lease of any rental unit to the prospective or current tenant."
+      },
+      "metadata": {
+        "unit_role": "child_subsection",
+        "subsection": "(1)",
+        "subdivision": "(g)"
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601c_subsection_1_h",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601c",
+      "unit_type": "statutory_subdivision",
+      "title": "MCL 554.601c(1)(h) — Prohibited practice",
+      "full_text": "(h) Publish, circulate, display, or cause to be published, circulated, or displayed any communication, notice, advertisement, or sign of any kind relating to the rental or lease of any rental unit that indicates a preference, limitation, or requirement based on any source of income.",
+      "structured_content": {
+        "subsection": "(1)",
+        "subdivision": "(h)",
+        "text": "Publish, circulate, display, or cause to be published, circulated, or displayed any communication, notice, advertisement, or sign of any kind relating to the rental or lease of any rental unit that indicates a preference, limitation, or requirement based on any source of income."
+      },
+      "metadata": {
+        "unit_role": "child_subsection",
+        "subsection": "(1)",
+        "subdivision": "(h)"
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601c_subsection_1_i",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601c",
+      "unit_type": "statutory_subdivision",
+      "title": "MCL 554.601c(1)(i) — Prohibited practice",
+      "full_text": "(i) Assist, induce, incite, or coerce another person to commit an act or engage in a practice that violates this subsection.",
+      "structured_content": {
+        "subsection": "(1)",
+        "subdivision": "(i)",
+        "text": "Assist, induce, incite, or coerce another person to commit an act or engage in a practice that violates this subsection."
+      },
+      "metadata": {
+        "unit_role": "child_subsection",
+        "subsection": "(1)",
+        "subdivision": "(i)"
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601c_subsection_1_j",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601c",
+      "unit_type": "statutory_subdivision",
+      "title": "MCL 554.601c(1)(j) — Prohibited practice",
+      "full_text": "(j) Coerce, intimidate, threaten, or interfere with any person in the exercise or enjoyment of, or on account of the person having exercised or enjoyed or having aided or encouraged any other person in the exercise or enjoyment of, any right granted or protected under this subsection.",
+      "structured_content": {
+        "subsection": "(1)",
+        "subdivision": "(j)",
+        "text": "Coerce, intimidate, threaten, or interfere with any person in the exercise or enjoyment of, or on account of the person having exercised or enjoyed or having aided or encouraged any other person in the exercise or enjoyment of, any right granted or protected under this subsection."
+      },
+      "metadata": {
+        "unit_role": "child_subsection",
+        "subsection": "(1)",
+        "subdivision": "(j)"
+      }
+    },
+    {
+      "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601c_subsection_2",
+      "document_id": "mi_landlord_tenant_relationships_act_348_1972",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_601c",
+      "unit_type": "statutory_subsection",
+      "title": "MCL 554.601c(2) — Small-landlord exception and definitions",
+      "full_text": "(2) This section does not apply to a person if the person, including all related entities to that person, is a landlord of fewer than 5 rental units in this state. As used in this subsection:\n\n(a) \"Person\" means an individual, partnership, corporation, association, limited liability company, or any other legal entity.\n\n(b) \"Related entity\" means a person that, directly or indirectly, controls, is controlled by, or is under common control with another person.",
+      "structured_content": {
+        "subsection": "(2)",
+        "exemption": "This section does not apply to a person if the person, including all related entities to that person, is a landlord of fewer than 5 rental units in this state.",
+        "definitions": [
+          {
+            "subdivision": "(a)",
+            "term": "Person",
+            "definition": "an individual, partnership, corporation, association, limited liability company, or any other legal entity."
+          },
+          {
+            "subdivision": "(b)",
+            "term": "Related entity",
+            "definition": "a person that, directly or indirectly, controls, is controlled by, or is under common control with another person."
+          }
+        ]
+      },
+      "metadata": {
+        "unit_role": "child_subsection",
+        "subsection": "(2)"
+      }
+    }
+  ]
+}
