@@ -1,0 +1,139 @@
+{
+  "document_id": "grant_v_detroit_association_womens_clubs_1993",
+  "document_title": "Grant v. Detroit Association of Women's Clubs",
+  "popular_name": "Grant",
+  "citation": "443 Mich. 596, 505 N.W.2d 254 (1993)",
+  "source_type": "judicial_opinion",
+  "authority_level": "binding",
+  "jurisdiction": {
+    "country": "United States",
+    "state": "Michigan",
+    "court": "Michigan Supreme Court"
+  },
+  "court": "Michigan Supreme Court",
+  "docket_number": "93157",
+  "date_decided": "1993-09-08",
+  "source_url": null,
+  "source_publisher": "Justia",
+  "source_format": "HTML",
+  "retrieved_at": null,
+  "units": [
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_introduction_and_facts",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": null,
+      "unit_type": "judicial_opinion_section",
+      "title": "Grant v. Detroit Association of Women's Clubs — Introduction and Facts",
+      "full_text": "The present case involves the question whether a landlord-tenant legal relationship may be recognized pursuant to a contract of employment where use and occupancy of an apartment are the sole and full compensation for the services rendered. We answer in the affirmative and reverse and remand the case for further proceedings consistent with this opinion.\n\nPlaintiff Ellsworth Grant occupied a two-bedroom apartment in defendant Detroit Association of Women's Clubs (DAWC) in the City of Detroit. Use and occupancy of the apartment, as well as basic utilities, were provided by DAWC pursuant to an employment contract in exchange for plaintiff's services as a full-time caretaker. The contract provided that the use of the apartment and payment for the utilities were the \"sole and full compensation for [the] agreement.\"[1] The contract further stated that DAWC could summarily dismiss plaintiff for cause, or terminate the agreement without cause at any time upon thirty days' written notice.[2]\n\nIn a letter dated March 1, 1989, the president of DAWC terminated plaintiff's employment. Plaintiff testified that he received the letter on March 8, 1989. He responded on March 10, questioning the reasons for the termination. On March 18, the president replied, indicating \"unsatisfactory\" service as the reason for termination.\n\nWithout further notice, the president changed the locks on the apartment on April 5, 1989. Plaintiff's personal possessions, including cash, kitchen items, and a camera, remained inside the apartment.\n\nPlaintiff brought an action in Wayne Circuit Court, seeking injunctive relief and damages, alleging that the change of locks unlawfully interfered with his possessory interest in the apartment. At a show cause hearing, the circuit court ruled that no tenancy existed and that plaintiff was a trespasser. The matter was held in abeyance pending commencement of summary eviction proceedings in the district court.\n\nDAWC promptly instituted such proceedings, which were dismissed by the district court because it found that Grant was not a tenant, and, even if he was a tenant, defendant properly had given thirty days' notice. The Wayne Circuit Court affirmed, holding that no tenancy existed. The Court of Appeals denied Grant's application for leave to appeal.\n\nThe original circuit court action then progressed to mediation.[3] Thereafter, the parties filed cross motions for summary disposition, and the court granted DAWC'S motion and dismissed the action.\n\nThe Court of Appeals affirmed in an unpublished per curiam opinion, holding that if an employee occupies the premises of an employer's business and does not pay rent, then a landlord-tenant relationship does not exist. Accordingly, it declined to address whether DAWC'S failure to comply with the thirty-day notice requirement constituted unlawful interference with plaintiff's possessory rights. Plaintiff's application for leave to appeal was granted by this Court. 441 Mich 880 (1992).",
+      "structured_content": {
+        "section_id": "introduction_and_facts",
+        "section_title": "Introduction and Facts",
+        "opinion": "majority",
+        "paragraphs": [
+          "The present case involves the question whether a landlord-tenant legal relationship may be recognized pursuant to a contract of employment where use and occupancy of an apartment are the sole and full compensation for the services rendered. We answer in the affirmative and reverse and remand the case for further proceedings consistent with this opinion.",
+          "Plaintiff Ellsworth Grant occupied a two-bedroom apartment in defendant Detroit Association of Women's Clubs (DAWC) in the City of Detroit. Use and occupancy of the apartment, as well as basic utilities, were provided by DAWC pursuant to an employment contract in exchange for plaintiff's services as a full-time caretaker. The contract provided that the use of the apartment and payment for the utilities were the \"sole and full compensation for [the] agreement.\"[1] The contract further stated that DAWC could summarily dismiss plaintiff for cause, or terminate the agreement without cause at any time upon thirty days' written notice.[2]",
+          "In a letter dated March 1, 1989, the president of DAWC terminated plaintiff's employment. Plaintiff testified that he received the letter on March 8, 1989. He responded on March 10, questioning the reasons for the termination. On March 18, the president replied, indicating \"unsatisfactory\" service as the reason for termination.",
+          "Without further notice, the president changed the locks on the apartment on April 5, 1989. Plaintiff's personal possessions, including cash, kitchen items, and a camera, remained inside the apartment.",
+          "Plaintiff brought an action in Wayne Circuit Court, seeking injunctive relief and damages, alleging that the change of locks unlawfully interfered with his possessory interest in the apartment. At a show cause hearing, the circuit court ruled that no tenancy existed and that plaintiff was a trespasser. The matter was held in abeyance pending commencement of summary eviction proceedings in the district court.",
+          "DAWC promptly instituted such proceedings, which were dismissed by the district court because it found that Grant was not a tenant, and, even if he was a tenant, defendant properly had given thirty days' notice. The Wayne Circuit Court affirmed, holding that no tenancy existed. The Court of Appeals denied Grant's application for leave to appeal.",
+          "The original circuit court action then progressed to mediation.[3] Thereafter, the parties filed cross motions for summary disposition, and the court granted DAWC'S motion and dismissed the action.",
+          "The Court of Appeals affirmed in an unpublished per curiam opinion, holding that if an employee occupies the premises of an employer's business and does not pay rent, then a landlord-tenant relationship does not exist. Accordingly, it declined to address whether DAWC'S failure to comply with the thirty-day notice requirement constituted unlawful interference with plaintiff's possessory rights. Plaintiff's application for leave to appeal was granted by this Court. 441 Mich 880 (1992)."
+        ]
+      },
+      "metadata": {
+        "unit_role": "parent",
+        "section_id": "introduction_and_facts",
+        "section_title": "Introduction and Facts",
+        "opinion": "majority",
+        "derived_child_unit_ids": [
+          "grant_v_detroit_association_womens_clubs_1993_introduction_and_facts_issue_and_holding",
+          "grant_v_detroit_association_womens_clubs_1993_introduction_and_facts_employment_arrangement_and_lockout",
+          "grant_v_detroit_association_womens_clubs_1993_introduction_and_facts_procedural_history"
+        ]
+      }
+    },
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_introduction_and_facts_issue_and_holding",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": "grant_v_detroit_association_womens_clubs_1993_introduction_and_facts",
+      "unit_type": "judicial_opinion_subsection",
+      "title": "Grant v. Detroit Association of Women's Clubs — Issue and Holding",
+      "full_text": "The present case involves the question whether a landlord-tenant legal relationship may be recognized pursuant to a contract of employment where use and occupancy of an apartment are the sole and full compensation for the services rendered. We answer in the affirmative and reverse and remand the case for further proceedings consistent with this opinion.",
+      "structured_content": {
+        "section_id": "introduction_and_facts",
+        "section_title": "Introduction and Facts",
+        "opinion": "majority",
+        "subsection_id": "issue_and_holding",
+        "subsection_title": "Issue and Holding",
+        "paragraphs": [
+          "The present case involves the question whether a landlord-tenant legal relationship may be recognized pursuant to a contract of employment where use and occupancy of an apartment are the sole and full compensation for the services rendered. We answer in the affirmative and reverse and remand the case for further proceedings consistent with this opinion."
+        ]
+      },
+      "metadata": {
+        "unit_role": "child_subsection",
+        "section_id": "introduction_and_facts",
+        "section_title": "Introduction and Facts",
+        "opinion": "majority",
+        "subsection_id": "issue_and_holding",
+        "subsection_title": "Issue and Holding"
+      }
+    },
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_introduction_and_facts_employment_arrangement_and_lockout",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": "grant_v_detroit_association_womens_clubs_1993_introduction_and_facts",
+      "unit_type": "judicial_opinion_subsection",
+      "title": "Grant v. Detroit Association of Women's Clubs — Employment Arrangement and Lockout",
+      "full_text": "Plaintiff Ellsworth Grant occupied a two-bedroom apartment in defendant Detroit Association of Women's Clubs (DAWC) in the City of Detroit. Use and occupancy of the apartment, as well as basic utilities, were provided by DAWC pursuant to an employment contract in exchange for plaintiff's services as a full-time caretaker. The contract provided that the use of the apartment and payment for the utilities were the \"sole and full compensation for [the] agreement.\"[1] The contract further stated that DAWC could summarily dismiss plaintiff for cause, or terminate the agreement without cause at any time upon thirty days' written notice.[2]\n\nIn a letter dated March 1, 1989, the president of DAWC terminated plaintiff's employment. Plaintiff testified that he received the letter on March 8, 1989. He responded on March 10, questioning the reasons for the termination. On March 18, the president replied, indicating \"unsatisfactory\" service as the reason for termination.\n\nWithout further notice, the president changed the locks on the apartment on April 5, 1989. Plaintiff's personal possessions, including cash, kitchen items, and a camera, remained inside the apartment.",
+      "structured_content": {
+        "section_id": "introduction_and_facts",
+        "section_title": "Introduction and Facts",
+        "opinion": "majority",
+        "subsection_id": "employment_arrangement_and_lockout",
+        "subsection_title": "Employment Arrangement and Lockout",
+        "paragraphs": [
+          "Plaintiff Ellsworth Grant occupied a two-bedroom apartment in defendant Detroit Association of Women's Clubs (DAWC) in the City of Detroit. Use and occupancy of the apartment, as well as basic utilities, were provided by DAWC pursuant to an employment contract in exchange for plaintiff's services as a full-time caretaker. The contract provided that the use of the apartment and payment for the utilities were the \"sole and full compensation for [the] agreement.\"[1] The contract further stated that DAWC could summarily dismiss plaintiff for cause, or terminate the agreement without cause at any time upon thirty days' written notice.[2]",
+          "In a letter dated March 1, 1989, the president of DAWC terminated plaintiff's employment. Plaintiff testified that he received the letter on March 8, 1989. He responded on March 10, questioning the reasons for the termination. On March 18, the president replied, indicating \"unsatisfactory\" service as the reason for termination.",
+          "Without further notice, the president changed the locks on the apartment on April 5, 1989. Plaintiff's personal possessions, including cash, kitchen items, and a camera, remained inside the apartment."
+        ]
+      },
+      "metadata": {
+        "unit_role": "child_subsection",
+        "section_id": "introduction_and_facts",
+        "section_title": "Introduction and Facts",
+        "opinion": "majority",
+        "subsection_id": "employment_arrangement_and_lockout",
+        "subsection_title": "Employment Arrangement and Lockout"
+      }
+    },
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_introduction_and_facts_procedural_history",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": "grant_v_detroit_association_womens_clubs_1993_introduction_and_facts",
+      "unit_type": "judicial_opinion_subsection",
+      "title": "Grant v. Detroit Association of Women's Clubs — Procedural History",
+      "full_text": "Plaintiff brought an action in Wayne Circuit Court, seeking injunctive relief and damages, alleging that the change of locks unlawfully interfered with his possessory interest in the apartment. At a show cause hearing, the circuit court ruled that no tenancy existed and that plaintiff was a trespasser. The matter was held in abeyance pending commencement of summary eviction proceedings in the district court.\n\nDAWC promptly instituted such proceedings, which were dismissed by the district court because it found that Grant was not a tenant, and, even if he was a tenant, defendant properly had given thirty days' notice. The Wayne Circuit Court affirmed, holding that no tenancy existed. The Court of Appeals denied Grant's application for leave to appeal.\n\nThe original circuit court action then progressed to mediation.[3] Thereafter, the parties filed cross motions for summary disposition, and the court granted DAWC'S motion and dismissed the action.\n\nThe Court of Appeals affirmed in an unpublished per curiam opinion, holding that if an employee occupies the premises of an employer's business and does not pay rent, then a landlord-tenant relationship does not exist. Accordingly, it declined to address whether DAWC'S failure to comply with the thirty-day notice requirement constituted unlawful interference with plaintiff's possessory rights. Plaintiff's application for leave to appeal was granted by this Court. 441 Mich 880 (1992).",
+      "structured_content": {
+        "section_id": "introduction_and_facts",
+        "section_title": "Introduction and Facts",
+        "opinion": "majority",
+        "subsection_id": "procedural_history",
+        "subsection_title": "Procedural History",
+        "paragraphs": [
+          "Plaintiff brought an action in Wayne Circuit Court, seeking injunctive relief and damages, alleging that the change of locks unlawfully interfered with his possessory interest in the apartment. At a show cause hearing, the circuit court ruled that no tenancy existed and that plaintiff was a trespasser. The matter was held in abeyance pending commencement of summary eviction proceedings in the district court.",
+          "DAWC promptly instituted such proceedings, which were dismissed by the district court because it found that Grant was not a tenant, and, even if he was a tenant, defendant properly had given thirty days' notice. The Wayne Circuit Court affirmed, holding that no tenancy existed. The Court of Appeals denied Grant's application for leave to appeal.",
+          "The original circuit court action then progressed to mediation.[3] Thereafter, the parties filed cross motions for summary disposition, and the court granted DAWC'S motion and dismissed the action.",
+          "The Court of Appeals affirmed in an unpublished per curiam opinion, holding that if an employee occupies the premises of an employer's business and does not pay rent, then a landlord-tenant relationship does not exist. Accordingly, it declined to address whether DAWC'S failure to comply with the thirty-day notice requirement constituted unlawful interference with plaintiff's possessory rights. Plaintiff's application for leave to appeal was granted by this Court. 441 Mich 880 (1992)."
+        ]
+      },
+      "metadata": {
+        "unit_role": "child_subsection",
+        "section_id": "introduction_and_facts",
+        "section_title": "Introduction and Facts",
+        "opinion": "majority",
+        "subsection_id": "procedural_history",
+        "subsection_title": "Procedural History"
+      }
+    }
+  ]
+}
