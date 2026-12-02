@@ -1,11 +1,203 @@
-Deroshia v. Union Terminal Piers (1986)
-Source: 151 Mich. App. 715, 391 N.W.2d 458
+Document: Deroshia v. Union Terminal Piers (1986)
+Document ID: deroshia_v_union_terminal_piers_1986
 
-1. Mixed statutory citation / possible source anomaly
-   - Location: Part II, paragraph beginning "Moreover, we note..."
-   - Source text: "MCL 600.5740; MSA 27A.5750."
-   - Risk: The two citation components appear to reference different section numbers.
-   - Handling: Preserve verbatim. Do not silently normalize or correct.
-   - Verification: Check against the official reporter or original opinion scan.
+Purpose
 
-Observed failures: 1
+This document records source-specific retrieval and answer-grounding
+failure patterns to test for when working with Deroshia v. Union
+Terminal Piers, 151 Mich. App. 715, 391 N.W.2d 458 (1986).
+
+Use this as a living test guide:
+
+1. Turn each pattern into one or more retrieval/answer tests.
+2. Inspect the actual source units returned by retrieval.
+3. Record failures that are observed during testing; do not treat a
+   potential risk as an observed failure.
+4. Fix the appropriate layer (source representation, chunking,
+   retrieval, cross-reference handling, context assembly, or answer
+   generation).
+5. Update this document when normalization reveals a new structural
+   retrieval risk or testing exposes a new failure.
+
+The patterns below are potential risks inferred from the current unit
+boundaries. They are not claims that retrieval has already failed.
+
+A. INTRODUCTION-AND-FACTS / PART I HOLDING REDUNDANCY
+
+The Introduction and Facts section contains a concise statement of
+the central issue and the court's holding. Part I separately develops
+the statutory and common-law reasoning supporting that holding.
+
+Risk:
+A query asking whether a landlord may use self-help to remove a
+holdover tenant may retrieve only the Introduction and Facts unit.
+That unit states the general holding but does not provide the
+distinctions between subsection (1), subsection (2), the 1977
+amendment, and judicial process that are necessary to explain or
+apply the rule accurately.
+
+Test:
+Ask both a broad question about the holding and a question requiring
+the legal reasoning or statutory basis. Inspect whether retrieval
+returns Part I when the answer requires that reasoning, rather than
+relying solely on the introductory summary.
+
+Mitigation:
+For questions asking why the court reached its holding, how MCL
+600.2918 operates, or how the rule applies to particular conduct,
+retrieve the relevant Part I units in addition to the introductory
+summary.
+
+B. PART I: STATUTORY FRAMEWORK AND APPLICATION SPLIT ACROSS CHILD UNITS
+
+Part I is divided into three child units:
+- Common-law self-help and forcible entry.
+- The 1977 amendment, lock-changing provision, and legislative
+  purpose.
+- Judicial possession procedure and the court's holding.
+
+The legal analysis is cumulative. The discussion of the 1977
+amendment and subsection (2) builds on the earlier discussion of
+common-law self-help and subsection (1). The judicial-process
+discussion and holding then draw the statutory framework together.
+
+Risk:
+Retrieving only one child may produce an incomplete explanation.
+For example, the subsection (2) child may be retrieved without the
+subsection (1) background; or the judicial-process/holding child may
+be retrieved without the statutory provisions and legislative
+purpose that support it. An answer could consequently overstate the
+scope of one subsection or omit why judicial process is required.
+
+Test:
+Ask separately about (1) the historical common-law rule and forcible
+entry, (2) the effect of the 1977 amendment and lock-changing
+provision, and (3) why the landlord must use judicial process.
+Inspect whether the answer receives the relevant neighboring Part I
+context when the question requires the relationship among these
+rules.
+
+Mitigation:
+When explaining the overall anti-self-help rule, retrieve all
+relevant Part I children or retrieve the Part I parent as a
+contextual fallback. For a narrow question, retrieve the matching
+child plus any preceding or following child needed to preserve the
+statutory relationship.
+
+C. PART II: WAIVER DISCUSSION AND SEPARATELY STORED FOOTNOTE 1
+
+The waiver discussion is in a Part II child unit. Footnote 1 is stored
+as its own standalone unit and is referenced by the superscript
+footnote marker in the waiver passage.
+
+Risk:
+Retrieval of the waiver passage may omit Footnote 1. The body states
+that plaintiff waived a challenge to the trial court's finding that
+he was unlawfully holding over. The footnote adds that the appellate
+court independently reviewed that finding and found it was not
+erroneous. If the footnote is omitted, an answer may describe the
+appellate court's treatment of the finding incompletely.
+
+Test:
+Ask what the court said about plaintiff's failure to challenge the
+possession finding and whether the appellate court addressed the
+finding itself. Inspect whether retrieval returns both the waiver
+passage and Footnote 1, and whether the answer preserves the
+distinction between waiver and the footnote's independent review.
+
+Mitigation:
+When the waiver passage or its footnote marker is retrieved, resolve
+the footnote reference and include the standalone Footnote 1 unit in
+the answer context. Do not merge the footnote text into the body
+unless the source representation is deliberately changed; preserve
+the cross-reference.
+
+D. PART II: DAMAGES ANALYSIS DEPENDS ON PART I'S STATUTORY DISTINCTION
+
+The final Part II child addresses recoverable damages and the issues
+remaining on remand. It distinguishes treble damages under
+subsection (1) for forcible and unlawful ejectment from actual
+damages under subsection (2) for other unlawful interference. The
+distinction relies on the statutory framework explained in Part I.
+
+Risk:
+A query about recoverable damages may retrieve only the Part II
+damages child. The answer may then omit the legal context needed to
+explain why the type of interference matters, or may blur the
+different requirements and remedies under subsections (1) and (2).
+Conversely, retrieval of Part I alone may omit the opinion's
+application of those provisions to a holdover tenant and the
+specific issues left for the circuit court on remand.
+
+Test:
+Ask what damages a holdover tenant may recover, when damages may be
+trebled, and what issues remain on remand. Inspect whether retrieval
+includes the Part II damages analysis and the relevant Part I
+discussion of subsections (1) and (2).
+
+Mitigation:
+For damages questions, retrieve the Part II damages child together
+with the relevant Part I statutory discussion. Include the Part II
+parent when the question asks for the complete scope of remand.
+
+E. DISPOSITION AS A SEPARATE STANDALONE UNIT
+
+The disposition is stored separately from the substantive analysis.
+
+Risk:
+A retrieval query asking how the appeal ended may fail to retrieve
+the standalone Disposition unit if it retrieves only the reasoning
+sections. A query focused on the disposition may also return the
+short result without the context needed to explain what proceedings
+remain on remand.
+
+Test:
+Ask for the formal disposition and, separately, for the specific
+issues left for the circuit court. Inspect whether the first query
+retrieves the Disposition unit and whether the second also retrieves
+the Part II remand discussion.
+
+Mitigation:
+For the formal result, retrieve the Disposition unit. For questions
+about the practical effect or scope of remand, retrieve the relevant
+Part II damages/remand unit as well.
+
+F. HOW TO USE THESE PATTERNS DURING TESTING
+
+For each test, record:
+- Test question.
+- Expected source section or unit.
+- Expected supporting text or required legal elements.
+- Actual retrieved unit IDs and source locations.
+- Whether the retrieved material was sufficient.
+- Whether the generated answer quoted or summarized it accurately.
+- Failure category and observed behavior.
+- Fix applied and retest result.
+
+Diagnose failures in this order:
+
+1. SOURCE / NORMALIZATION: Is the needed text present and correct in
+   the canonical source data?
+2. CHUNKING / UNIT DESIGN: Does the needed text exist in a retrieval
+   unit that can be retrieved without losing necessary context?
+3. RETRIEVAL: Did the correct unit or units reach the answer
+   generator?
+4. CONTEXT ASSEMBLY / CROSS-REFERENCES: Were required parent units,
+   related sibling units, and footnote references included?
+5. GENERATION / GROUNDING: Given sufficient source text, did the
+   model explain the rule, limitations, and procedural posture
+   accurately?
+6. CITATION: Does the answer point to the precise opinion section or
+   footnote supporting the statement?
+
+Do not treat every incomplete answer as a retrieval failure. If the
+necessary source material was not retrieved, investigate retrieval
+and context assembly. If it was retrieved but the answer omitted or
+altered it, investigate generation and grounding.
+
+Change log
+
+Initial version: created after normalization of the Introduction and
+Facts, Part I, Part II, Footnote 1, and Disposition sections.
+Coverage at creation: all currently described Deroshia opinion units.
+No observed retrieval-testing failures have been recorded.
