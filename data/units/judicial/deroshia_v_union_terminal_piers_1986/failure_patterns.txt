@@ -1,0 +1,11 @@
+Deroshia v. Union Terminal Piers (1986)
+Source: 151 Mich. App. 715, 391 N.W.2d 458
+
+1. Mixed statutory citation / possible source anomaly
+   - Location: Part II, paragraph beginning "Moreover, we note..."
+   - Source text: "MCL 600.5740; MSA 27A.5750."
+   - Risk: The two citation components appear to reference different section numbers.
+   - Handling: Preserve verbatim. Do not silently normalize or correct.
+   - Verification: Check against the official reporter or original opinion scan.
+
+Observed failures: 1
