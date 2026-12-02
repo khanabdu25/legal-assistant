@@ -1,0 +1,40 @@
+{
+  "document_id": "deroshia_v_union_terminal_piers_1986",
+  "document_title": "Deroshia v. Union Terminal Piers",
+  "citation": "151 Mich. App. 715, 391 N.W.2d 458 (1986)",
+  "popular_name": "Deroshia",
+  "source_type": "judicial_opinion",
+  "authority_level": "binding",
+  "jurisdiction": {
+    "country": "United States",
+    "state": "Michigan",
+    "court": "Michigan Court of Appeals"
+  },
+  "court": "Michigan Court of Appeals",
+  "docket_number": "84309",
+  "date_decided": "1986-05-19",
+  "source_url": null,
+  "source_publisher": "Justia",
+  "source_format": "HTML",
+  "retrieved_at": null,
+  "units": [
+    {
+      "unit_id": "deroshia_v_union_terminal_piers_1986_disposition",
+      "document_id": "deroshia_v_union_terminal_piers_1986",
+      "parent_unit_id": null,
+      "unit_type": "judicial_opinion_disposition",
+      "title": "Deroshia v. Union Terminal Piers — Disposition",
+      "full_text": "Reversed and remanded for further proceedings.",
+      "structured_content": {
+        "section_id": "disposition",
+        "heading": "Disposition",
+        "text": "Reversed and remanded for further proceedings."
+      },
+      "metadata": {
+        "unit_role": "standalone",
+        "section_id": "disposition",
+        "heading": "Disposition"
+      }
+    }
+  ]
+}
