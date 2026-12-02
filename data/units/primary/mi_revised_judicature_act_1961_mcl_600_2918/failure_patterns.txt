@@ -1,0 +1,31 @@
+Document: Michigan Anti-Lockout Statute
+Document ID: mi_revised_judicature_act_1961_mcl_600_2918
+
+1. Subsection (2) opening-rule separation
+   - The general damages rule and introductory language are stored
+     separately from subdivisions (a)-(g).
+   - Risk: Retrieval of an individual unlawful-interference category
+     may omit the general rule establishing the cause of action,
+     available remedies, and the qualification in subsection (3).
+   - Mitigation: Retrieve subsection (2) alongside the matching
+     subdivision when answering questions involving liability,
+     damages, or remedies.
+
+2. Subsection (3) exception-context separation
+   - The introductory exception rule is stored separately from
+     subdivisions (a)-(d).
+   - Risk: Retrieval of an individual exception may omit the
+     governing statement that these are circumstances in which
+     the owner's actions do not unlawfully interfere with
+     a possessory interest.
+   - Mitigation: Retrieve subsection (3)'s opening rule alongside
+     the matching exception.
+
+3. Nested subsection (3)(d) context dependency
+   - Subsection (3)(d), including subparagraphs (i)-(v) and
+     nested subdivisions (A)-(C), is retained as one unit.
+   - Risk: A query targeting one particular requirement may retrieve
+     the entire provision but fail to retrieve the broader
+     subsection (3) exception framework.
+   - Mitigation: Include subsection (3)'s opening rule when
+     answering questions about the deceased-tenant reentry exception.
