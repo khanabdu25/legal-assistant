@@ -1,0 +1,117 @@
+{
+  "document_id": "grant_v_detroit_association_womens_clubs_1993",
+  "document_title": "Grant v. Detroit Association of Women's Clubs",
+  "popular_name": "Grant",
+  "citation": "443 Mich. 596, 505 N.W.2d 254 (1993)",
+  "source_type": "judicial_opinion",
+  "authority_level": "binding",
+  "jurisdiction": {
+    "country": "United States",
+    "state": "Michigan",
+    "court": "Michigan Supreme Court"
+  },
+  "court": "Michigan Supreme Court",
+  "docket_number": "93157",
+  "date_decided": "1993-09-08",
+  "source_url": null,
+  "source_publisher": "Justia",
+  "source_format": "HTML",
+  "retrieved_at": null,
+  "units": [
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iv",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": null,
+      "unit_type": "judicial_opinion_section",
+      "title": "Grant v. Detroit Association of Women's Clubs — Majority Opinion, Part IV",
+      "full_text": "We hold that where the essential characteristics of a landlord-tenant relationship are present, an employment contract may create a tenancy. The lower court improperly granted defendant's motion for summary disposition. We remand this case to the circuit court for full consideration of plaintiff's claim that defendant's failure to comply with the thirty-day notice requirement unlawfully interfered with plaintiff's possessory interest pursuant to MCL 600.2918; MSA 27 A. 2918.\n\nReversed and remanded.\n\nCAVANAGH, C.J., and LEVIN, BRICKLEY, and BOYLE, JJ., concurred with MALLETT, J.",
+      "structured_content": {
+        "section_id": "majority_opinion_part_iv",
+        "section_title": "Majority Opinion — Part IV",
+        "opinion": "majority",
+        "paragraphs": [
+          "We hold that where the essential characteristics of a landlord-tenant relationship are present, an employment contract may create a tenancy. The lower court improperly granted defendant's motion for summary disposition. We remand this case to the circuit court for full consideration of plaintiff's claim that defendant's failure to comply with the thirty-day notice requirement unlawfully interfered with plaintiff's possessory interest pursuant to MCL 600.2918; MSA 27 A. 2918.",
+          "Reversed and remanded.",
+          "CAVANAGH, C.J., and LEVIN, BRICKLEY, and BOYLE, JJ., concurred with MALLETT, J."
+        ]
+      },
+      "metadata": {
+        "section_id": "majority_opinion_part_iv",
+        "section_title": "Majority Opinion — Part IV",
+        "opinion": "majority",
+        "unit_role": "parent",
+        "derived_child_unit_ids": [
+          "grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iv_holding_and_remand",
+          "grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iv_disposition",
+          "grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iv_concurrence"
+        ]
+      }
+    },
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iv_holding_and_remand",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iv",
+      "unit_type": "judicial_opinion_subsection",
+      "title": "Grant v. Detroit Association of Women's Clubs — Majority Opinion, Part IV — Holding and Remand",
+      "full_text": "We hold that where the essential characteristics of a landlord-tenant relationship are present, an employment contract may create a tenancy. The lower court improperly granted defendant's motion for summary disposition. We remand this case to the circuit court for full consideration of plaintiff's claim that defendant's failure to comply with the thirty-day notice requirement unlawfully interfered with plaintiff's possessory interest pursuant to MCL 600.2918; MSA 27 A. 2918.",
+      "structured_content": {
+        "section_id": "majority_opinion_part_iv",
+        "section_title": "Majority Opinion — Part IV",
+        "opinion": "majority",
+        "paragraphs": [
+          "We hold that where the essential characteristics of a landlord-tenant relationship are present, an employment contract may create a tenancy. The lower court improperly granted defendant's motion for summary disposition. We remand this case to the circuit court for full consideration of plaintiff's claim that defendant's failure to comply with the thirty-day notice requirement unlawfully interfered with plaintiff's possessory interest pursuant to MCL 600.2918; MSA 27 A. 2918."
+        ]
+      },
+      "metadata": {
+        "section_id": "majority_opinion_part_iv",
+        "section_title": "Majority Opinion — Part IV",
+        "opinion": "majority",
+        "unit_role": "child_subsection"
+      }
+    },
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iv_disposition",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iv",
+      "unit_type": "judicial_opinion_subsection",
+      "title": "Grant v. Detroit Association of Women's Clubs — Majority Opinion, Part IV — Disposition",
+      "full_text": "Reversed and remanded.",
+      "structured_content": {
+        "section_id": "majority_opinion_part_iv",
+        "section_title": "Majority Opinion — Part IV",
+        "opinion": "majority",
+        "paragraphs": [
+          "Reversed and remanded."
+        ]
+      },
+      "metadata": {
+        "section_id": "majority_opinion_part_iv",
+        "section_title": "Majority Opinion — Part IV",
+        "opinion": "majority",
+        "unit_role": "child_subsection"
+      }
+    },
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iv_concurrence",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iv",
+      "unit_type": "judicial_opinion_subsection",
+      "title": "Grant v. Detroit Association of Women's Clubs — Majority Opinion, Part IV — Concurrence",
+      "full_text": "CAVANAGH, C.J., and LEVIN, BRICKLEY, and BOYLE, JJ., concurred with MALLETT, J.",
+      "structured_content": {
+        "section_id": "majority_opinion_part_iv",
+        "section_title": "Majority Opinion — Part IV",
+        "opinion": "majority",
+        "paragraphs": [
+          "CAVANAGH, C.J., and LEVIN, BRICKLEY, and BOYLE, JJ., concurred with MALLETT, J."
+        ]
+      },
+      "metadata": {
+        "section_id": "majority_opinion_part_iv",
+        "section_title": "Majority Opinion — Part IV",
+        "opinion": "majority",
+        "unit_role": "child_subsection"
+      }
+    }
+  ]
+}
