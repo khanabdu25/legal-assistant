@@ -1,0 +1,257 @@
+{
+  "section_id": "footnotes_majority",
+  "section_title": "Majority Opinion — Footnotes",
+  "opinion": "majority",
+  "units": [
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_footnote_1",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": null,
+      "unit_type": "footnote",
+      "title": "Grant v. Detroit Association of Women's Clubs — Majority Opinion — Footnote 1",
+      "full_text": "all services rendered under this agreement the Employer shall provide a two bedroom apartment for the use and occupancy of the Employee, all utilities for said apartment, except telephone service, shall be furnished/provided by the Employer. This shall be the sole and full compensation for this agreement.",
+      "structured_content": {
+        "footnote_number": 1,
+        "text": "all services rendered under this agreement the Employer shall provide a two bedroom apartment for the use and occupancy of the Employee, all utilities for said apartment, except telephone service, shall be furnished/provided by the Employer. This shall be the sole and full compensation for this agreement."
+      },
+      "metadata": {
+        "unit_role": "standalone_footnote",
+        "section_id": "footnotes_majority",
+        "opinion": "majority",
+        "footnote_number": 1,
+        "referenced_in": [
+          {
+            "section_id": "introduction_and_facts",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_introduction_and_facts_employment_arrangement_and_lockout",
+            "paragraph": 2
+          }
+        ]
+      }
+    },
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_footnote_2",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": null,
+      "unit_type": "footnote",
+      "title": "Grant v. Detroit Association of Women's Clubs — Majority Opinion — Footnote 2",
+      "full_text": "may, with just cause, dismiss Employee summarily, and without cause may terminate this agreement, at any time, upon thirty (30) days written notice. Employee may terminate this agreement upon thirty (30) days written notice to the Employer. In such an event the Employee shall continue to render her [sic] services up to the date of termination.",
+      "structured_content": {
+        "footnote_number": 2,
+        "text": "may, with just cause, dismiss Employee summarily, and without cause may terminate this agreement, at any time, upon thirty (30) days written notice. Employee may terminate this agreement upon thirty (30) days written notice to the Employer. In such an event the Employee shall continue to render her [sic] services up to the date of termination."
+      },
+      "metadata": {
+        "unit_role": "standalone_footnote",
+        "section_id": "footnotes_majority",
+        "opinion": "majority",
+        "footnote_number": 2,
+        "referenced_in": [
+          {
+            "section_id": "introduction_and_facts",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_introduction_and_facts_employment_arrangement_and_lockout",
+            "paragraph": 2
+          }
+        ]
+      }
+    },
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_footnote_3",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": null,
+      "unit_type": "footnote",
+      "title": "Grant v. Detroit Association of Women's Clubs — Majority Opinion — Footnote 3",
+      "full_text": "The mediation panel awarded plaintiff $12,000, which he accepted and DAWC rejected.",
+      "structured_content": {
+        "footnote_number": 3,
+        "text": "The mediation panel awarded plaintiff $12,000, which he accepted and DAWC rejected."
+      },
+      "metadata": {
+        "unit_role": "standalone_footnote",
+        "section_id": "footnotes_majority",
+        "opinion": "majority",
+        "footnote_number": 3,
+        "referenced_in": [
+          {
+            "section_id": "introduction_and_facts",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_introduction_and_facts_procedural_history",
+            "paragraph": 7
+          }
+        ]
+      }
+    },
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_footnote_4",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": null,
+      "unit_type": "footnote",
+      "title": "Grant v. Detroit Association of Women's Clubs — Majority Opinion — Footnote 4",
+      "full_text": "Munson, supra at 512-513.",
+      "structured_content": {
+        "footnote_number": 4,
+        "text": "Munson, supra at 512-513."
+      },
+      "metadata": {
+        "unit_role": "standalone_footnote",
+        "section_id": "footnotes_majority",
+        "opinion": "majority",
+        "footnote_number": 4,
+        "referenced_in": [
+          {
+            "section_id": "majority_opinion_part_iii",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iii_rent_as_services_and_supporting_authority",
+            "paragraph": 5
+          }
+        ]
+      }
+    },
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_footnote_5",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": null,
+      "unit_type": "footnote",
+      "title": "Grant v. Detroit Association of Women's Clubs — Majority Opinion — Footnote 5",
+      "full_text": "The agreement between the owner and the workers was set forth in a \"Clearance Order,\" which stated that housing was provided and \"rent [was] free.\" Folgueras, supra at 624.",
+      "structured_content": {
+        "footnote_number": 5,
+        "text": "The agreement between the owner and the workers was set forth in a \"Clearance Order,\" which stated that housing was provided and \"rent [was] free.\" Folgueras, supra at 624."
+      },
+      "metadata": {
+        "unit_role": "standalone_footnote",
+        "section_id": "footnotes_majority",
+        "opinion": "majority",
+        "footnote_number": 5,
+        "referenced_in": [
+          {
+            "section_id": "majority_opinion_part_iii",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iii_rent_as_services_and_supporting_authority",
+            "paragraph": 6
+          }
+        ]
+      }
+    },
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_footnote_6",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": null,
+      "unit_type": "footnote",
+      "title": "Grant v. Detroit Association of Women's Clubs — Majority Opinion — Footnote 6",
+      "full_text": "It is generally held that, in order that the relation of landlord and tenant may exist, there must be present all the necessary elements of the relation, which include permission or consent on the part of the landlord to occupancy by the tenant, subordination of the landlord's title and rights on the part of the tenant, a reversion in the landlord, the creation of an estate in the tenant, the transfer of possession and control of the premises to him, and, generally speaking, a contract, either express or implied, between the parties.",
+      "structured_content": {
+        "footnote_number": 6,
+        "text": "It is generally held that, in order that the relation of landlord and tenant may exist, there must be present all the necessary elements of the relation, which include permission or consent on the part of the landlord to occupancy by the tenant, subordination of the landlord's title and rights on the part of the tenant, a reversion in the landlord, the creation of an estate in the tenant, the transfer of possession and control of the premises to him, and, generally speaking, a contract, either express or implied, between the parties."
+      },
+      "metadata": {
+        "unit_role": "standalone_footnote",
+        "section_id": "footnotes_majority",
+        "opinion": "majority",
+        "footnote_number": 6,
+        "referenced_in": [
+          {
+            "section_id": "majority_opinion_part_iii",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iii_rent_as_services_and_supporting_authority",
+            "paragraph": 9
+          }
+        ]
+      }
+    },
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_footnote_7",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": null,
+      "unit_type": "footnote",
+      "title": "Grant v. Detroit Association of Women's Clubs — Majority Opinion — Footnote 7",
+      "full_text": "51C CJS, Landlord and Tenant, § 6(2), pp 39-40. See also Batsche, supra at 333-334.",
+      "structured_content": {
+        "footnote_number": 7,
+        "text": "51C CJS, Landlord and Tenant, § 6(2), pp 39-40. See also Batsche, supra at 333-334."
+      },
+      "metadata": {
+        "unit_role": "standalone_footnote",
+        "section_id": "footnotes_majority",
+        "opinion": "majority",
+        "footnote_number": 7,
+        "referenced_in": [
+          {
+            "section_id": "majority_opinion_part_iii",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iii_purpose_of_occupancy_and_landlord_tenant_distinction",
+            "paragraph": 13
+          }
+        ]
+      }
+    },
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_footnote_8",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": null,
+      "unit_type": "footnote",
+      "title": "Grant v. Detroit Association of Women's Clubs — Majority Opinion — Footnote 8",
+      "full_text": "Post at 611.",
+      "structured_content": {
+        "footnote_number": 8,
+        "text": "Post at 611."
+      },
+      "metadata": {
+        "unit_role": "standalone_footnote",
+        "section_id": "footnotes_majority",
+        "opinion": "majority",
+        "footnote_number": 8,
+        "referenced_in": [
+          {
+            "section_id": "majority_opinion_part_iii",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iii_application_to_grants_employment_arrangement",
+            "paragraph": 14
+          }
+        ]
+      }
+    },
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_footnote_9",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": null,
+      "unit_type": "footnote",
+      "title": "Grant v. Detroit Association of Women's Clubs — Majority Opinion — Footnote 9",
+      "full_text": "Post at 612.",
+      "structured_content": {
+        "footnote_number": 9,
+        "text": "Post at 612."
+      },
+      "metadata": {
+        "unit_role": "standalone_footnote",
+        "section_id": "footnotes_majority",
+        "opinion": "majority",
+        "footnote_number": 9,
+        "referenced_in": [
+          {
+            "section_id": "majority_opinion_part_iii",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iii_application_to_grants_employment_arrangement",
+            "paragraph": 15
+          }
+        ]
+      }
+    },
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_footnote_10",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": null,
+      "unit_type": "footnote",
+      "title": "Grant v. Detroit Association of Women's Clubs — Majority Opinion — Footnote 10",
+      "full_text": "MCL 600.2918; MSA 27 A. 2918 provides in pertinent part: (1) Any person who is ejected or put out of any lands or tenements in a forcible and unlawful manner, or being out is afterwards held and kept out, by force, if he prevails, is entitled to recover 3 times the amount of his actual damages or $200.00, whichever is greater, in addition to recovering possession. (2) Any tenant in possession of premises whose possessory interest has been unlawfully interfered with by the owner, lessor, licensor, or their agents shall be entitled to recover the amount of his actual damages or $200.00, whichever is greater, for each occurrence and, where possession has been lost, to recover possession. Unlawful interference with a possessory interest shall include: (a) The use of force or threat of force. (b) The removal, retention, or destruction of personal property of the possessor. (c) A change, alteration, or addition to the locks or other security devices on the property without forthwith providing keys or other unlocking devices to the person in possession.",
+      "structured_content": {
+        "footnote_number": 10,
+        "text": "MCL 600.2918; MSA 27 A. 2918 provides in pertinent part: (1) Any person who is ejected or put out of any lands or tenements in a forcible and unlawful manner, or being out is afterwards held and kept out, by force, if he prevails, is entitled to recover 3 times the amount of his actual damages or $200.00, whichever is greater, in addition to recovering possession. (2) Any tenant in possession of premises whose possessory interest has been unlawfully interfered with by the owner, lessor, licensor, or their agents shall be entitled to recover the amount of his actual damages or $200.00, whichever is greater, for each occurrence and, where possession has been lost, to recover possession. Unlawful interference with a possessory interest shall include: (a) The use of force or threat of force. (b) The removal, retention, or destruction of personal property of the possessor. (c) A change, alteration, or addition to the locks or other security devices on the property without forthwith providing keys or other unlocking devices to the person in possession."
+      },
+      "metadata": {
+        "unit_role": "standalone_footnote",
+        "section_id": "footnotes_majority",
+        "opinion": "majority",
+        "footnote_number": 10,
+        "referenced_in": [
+          {
+            "section_id": "majority_opinion_part_iii",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iii_public_policy_and_anti_lockout_law",
+            "paragraph": 17
+          }
+        ]
+      }
+    }
+  ]
+}
