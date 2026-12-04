@@ -1,0 +1,242 @@
+{
+  "section_id": "footnotes_dissent",
+  "section_title": "Dissent — Footnotes",
+  "opinion": "dissent",
+  "author": "GRIFFIN, J.",
+  "units": [
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_footnote_1",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": null,
+      "unit_type": "footnote",
+      "title": "Grant v. Detroit Association of Women's Clubs — Dissent — Footnote 1",
+      "full_text": "See also Davis v Long, 45 ND 581; 178 NW 936 (1920); 14 ALR 796; Tatro v Lehouiller, 147 Vt 151; 513 A2d 610 (1986).",
+      "structured_content": {
+        "footnote_number": 1,
+        "text": "See also Davis v Long, 45 ND 581; 178 NW 936 (1920); 14 ALR 796; Tatro v Lehouiller, 147 Vt 151; 513 A2d 610 (1986)."
+      },
+      "metadata": {
+        "unit_role": "standalone_footnote",
+        "section_id": "footnotes_dissent",
+        "opinion": "dissent",
+        "author": "GRIFFIN, J.",
+        "footnote_number": 1,
+        "referenced_in": [
+          {
+            "section_id": "dissent_part_i",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_part_i_michigan_precedent_and_distinction",
+            "paragraph": 6
+          }
+        ]
+      }
+    },
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_footnote_2",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": null,
+      "unit_type": "footnote",
+      "title": "Grant v. Detroit Association of Women's Clubs — Dissent — Footnote 2",
+      "full_text": "Some courts have recognized a presumption \"that the occupancy of premises by an employee was not that of a tenant.\" Anderson v William J Davis, Inc, 553 A2d 648, 649 (DC App, 1989). See also Turner v Mertz, 55 App DC 177; 3 F2d 348 (1925).",
+      "structured_content": {
+        "footnote_number": 2,
+        "text": "Some courts have recognized a presumption \"that the occupancy of premises by an employee was not that of a tenant.\" Anderson v William J Davis, Inc, 553 A2d 648, 649 (DC App, 1989). See also Turner v Mertz, 55 App DC 177; 3 F2d 348 (1925)."
+      },
+      "metadata": {
+        "unit_role": "standalone_footnote",
+        "section_id": "footnotes_dissent",
+        "opinion": "dissent",
+        "author": "GRIFFIN, J.",
+        "footnote_number": 2,
+        "referenced_in": [
+          {
+            "section_id": "dissent_part_i",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_part_i_michigan_precedent_and_distinction",
+            "paragraph": 6
+          }
+        ]
+      }
+    },
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_footnote_3",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": null,
+      "unit_type": "footnote",
+      "title": "Grant v. Detroit Association of Women's Clubs — Dissent — Footnote 3",
+      "full_text": "See 1 Restatement Property, 2d, § 1.2, illustration 4, p 11: A janitor in an apartment building is given an apartment in the basement so that he will be available to service the building on a 24-hour basis. Neither the landlord nor the janitor would normally contemplate that the janitor, upon being discharged, would be entitled to notice which the landlord must give an ordinary tenant before removing him from the premises.",
+      "structured_content": {
+        "footnote_number": 3,
+        "text": "See 1 Restatement Property, 2d, § 1.2, illustration 4, p 11: A janitor in an apartment building is given an apartment in the basement so that he will be available to service the building on a 24-hour basis. Neither the landlord nor the janitor would normally contemplate that the janitor, upon being discharged, would be entitled to notice which the landlord must give an ordinary tenant before removing him from the premises."
+      },
+      "metadata": {
+        "unit_role": "standalone_footnote",
+        "section_id": "footnotes_dissent",
+        "opinion": "dissent",
+        "author": "GRIFFIN, J.",
+        "footnote_number": 3,
+        "referenced_in": [
+          {
+            "section_id": "dissent_part_i",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_part_i_application_to_grant",
+            "paragraph": 9
+          }
+        ]
+      }
+    },
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_footnote_4",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": null,
+      "unit_type": "footnote",
+      "title": "Grant v. Detroit Association of Women's Clubs — Dissent — Footnote 4",
+      "full_text": "See Bowman v Bradley, supra at 361: It is not necessary that occupation of a house, or apartments, should be a necessary incident to the service to be performed in order that the right to continue in possession should end with the service. It is enough if such occupation is convenient for the purposes of the service and was obtained by reason of the contract of hiring.",
+      "structured_content": {
+        "footnote_number": 4,
+        "text": "See Bowman v Bradley, supra at 361: It is not necessary that occupation of a house, or apartments, should be a necessary incident to the service to be performed in order that the right to continue in possession should end with the service. It is enough if such occupation is convenient for the purposes of the service and was obtained by reason of the contract of hiring."
+      },
+      "metadata": {
+        "unit_role": "standalone_footnote",
+        "section_id": "footnotes_dissent",
+        "opinion": "dissent",
+        "author": "GRIFFIN, J.",
+        "footnote_number": 4,
+        "referenced_in": [
+          {
+            "section_id": "dissent_part_i",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_part_i_application_to_grant",
+            "paragraph": 10
+          }
+        ]
+      }
+    },
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_footnote_5",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": null,
+      "unit_type": "footnote",
+      "title": "Grant v. Detroit Association of Women's Clubs — Dissent — Footnote 5",
+      "full_text": "Any person who is ejected or put out of any lands or tenements in a forcible and unlawful manner, or being out is afterwards held and kept out, by force, if he prevails, is entitled to recover 3 times the amount of his actual damages or $200.00, whichever is greater, in addition to recovering possession. (2) Any tenant in possession of premises whose possessory interest has been unlawfully interfered with by the owner, lessor, licensor, or their agents shall be entitled to recover the amount of his actual damages or $200.00, whichever is greater, for each occurrence and, where possession has been lost, to recover possession. Unlawful interference with a possessory interest shall include: (a) The use of force or threat of force. (b) The removal, retention, or destruction of personal property of the possessor. (c) A change, alteration, or addition to the locks or other security devices on the property without forthwith providing keys or other unlocking devices to the person in possession.",
+      "structured_content": {
+        "footnote_number": 5,
+        "text": "Any person who is ejected or put out of any lands or tenements in a forcible and unlawful manner, or being out is afterwards held and kept out, by force, if he prevails, is entitled to recover 3 times the amount of his actual damages or $200.00, whichever is greater, in addition to recovering possession. (2) Any tenant in possession of premises whose possessory interest has been unlawfully interfered with by the owner, lessor, licensor, or their agents shall be entitled to recover the amount of his actual damages or $200.00, whichever is greater, for each occurrence and, where possession has been lost, to recover possession. Unlawful interference with a possessory interest shall include: (a) The use of force or threat of force. (b) The removal, retention, or destruction of personal property of the possessor. (c) A change, alteration, or addition to the locks or other security devices on the property without forthwith providing keys or other unlocking devices to the person in possession."
+      },
+      "metadata": {
+        "unit_role": "standalone_footnote",
+        "section_id": "footnotes_dissent",
+        "opinion": "dissent",
+        "author": "GRIFFIN, J.",
+        "footnote_number": 5,
+        "referenced_in": [
+          {
+            "section_id": "dissent_part_ii",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_part_ii_dissenting_position_and_claims",
+            "paragraph": 1
+          }
+        ]
+      }
+    },
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_footnote_6",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": null,
+      "unit_type": "footnote",
+      "title": "Grant v. Detroit Association of Women's Clubs — Dissent — Footnote 6",
+      "full_text": "The panel cited Gallant v Miles, 200 Mich 532; 166 NW 1009 (1918), in support of this holding. However, the Gallant Court was interpreting a related but separate statute, 1915 CL 13229, that prohibited forcible entry onto land.",
+      "structured_content": {
+        "footnote_number": 6,
+        "text": "The panel cited Gallant v Miles, 200 Mich 532; 166 NW 1009 (1918), in support of this holding. However, the Gallant Court was interpreting a related but separate statute, 1915 CL 13229, that prohibited forcible entry onto land."
+      },
+      "metadata": {
+        "unit_role": "standalone_footnote",
+        "section_id": "footnotes_dissent",
+        "opinion": "dissent",
+        "author": "GRIFFIN, J.",
+        "footnote_number": 6,
+        "referenced_in": [
+          {
+            "section_id": "dissent_part_ii",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_part_ii_subsection_1_statutory_rule_and_deroshia",
+            "paragraph": 2
+          }
+        ]
+      }
+    },
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_footnote_7",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": null,
+      "unit_type": "footnote",
+      "title": "Grant v. Detroit Association of Women's Clubs — Dissent — Footnote 7",
+      "full_text": "1857 CL 4717: If any person shall be ejected or put out of any lands or tenements in a forcible and unlawful manner, or being put out, be afterwards holden and kept out by force, or with strong hand, he shall be entitled to maintain an action of trespass, and shall recover therein three times the amount of damages assessed by the jury or a Justice of the Peace in the cases provided by law.",
+      "structured_content": {
+        "footnote_number": 7,
+        "text": "1857 CL 4717: If any person shall be ejected or put out of any lands or tenements in a forcible and unlawful manner, or being put out, be afterwards holden and kept out by force, or with strong hand, he shall be entitled to maintain an action of trespass, and shall recover therein three times the amount of damages assessed by the jury or a Justice of the Peace in the cases provided by law."
+      },
+      "metadata": {
+        "unit_role": "standalone_footnote",
+        "section_id": "footnotes_dissent",
+        "opinion": "dissent",
+        "author": "GRIFFIN, J.",
+        "footnote_number": 7,
+        "referenced_in": [
+          {
+            "section_id": "dissent_part_ii",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_part_ii_subsection_1_meaning_of_force",
+            "paragraph": 3
+          }
+        ]
+      }
+    },
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_footnote_8",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": null,
+      "unit_type": "footnote",
+      "title": "Grant v. Detroit Association of Women's Clubs — Dissent — Footnote 8",
+      "full_text": "The plaintiffs sought recovery of possession: When any forcible entry shall be made, or when an entry shall be made in a peaceable manner, and the possession shall be unlawfully held by force, the person entitled to the premises may be restored to the possession thereof, in the manner hereinafter provided. [1948 CL 630.2.]",
+      "structured_content": {
+        "footnote_number": 8,
+        "text": "The plaintiffs sought recovery of possession: When any forcible entry shall be made, or when an entry shall be made in a peaceable manner, and the possession shall be unlawfully held by force, the person entitled to the premises may be restored to the possession thereof, in the manner hereinafter provided. [1948 CL 630.2.]"
+      },
+      "metadata": {
+        "unit_role": "standalone_footnote",
+        "section_id": "footnotes_dissent",
+        "opinion": "dissent",
+        "author": "GRIFFIN, J.",
+        "footnote_number": 8,
+        "referenced_in": [
+          {
+            "section_id": "dissent_part_ii",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_part_ii_subsection_1_lock_changes_and_patterson",
+            "paragraph": 5
+          }
+        ]
+      }
+    },
+    {
+      "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_footnote_9",
+      "document_id": "grant_v_detroit_association_womens_clubs_1993",
+      "parent_unit_id": null,
+      "unit_type": "footnote",
+      "title": "Grant v. Detroit Association of Women's Clubs — Dissent — Footnote 9",
+      "full_text": "1976 PA 300.",
+      "structured_content": {
+        "footnote_number": 9,
+        "text": "1976 PA 300."
+      },
+      "metadata": {
+        "unit_role": "standalone_footnote",
+        "section_id": "footnotes_dissent",
+        "opinion": "dissent",
+        "author": "GRIFFIN, J.",
+        "footnote_number": 9,
+        "referenced_in": [
+          {
+            "section_id": "dissent_part_ii",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_part_ii_subsection_2_tenant_requirement",
+            "paragraph": 8
+          }
+        ]
+      }
+    }
+  ]
+}
