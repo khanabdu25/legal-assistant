@@ -2,6 +2,10 @@
 
 CHANGELOG:
 
+DEC 5th, 2026:
+- Got the idea of maintaining a "failure patterns" doc (simple text file) that stores all the possible failure points given this document's unique chunking structure (as it varies for document). This ensures that testing is easier as you don't have to do a massive rescan again at the time of testing to refamiliarize yourself with the content and style of the document.
+- Starting to take footnote linking seriously - in the metadata of the footnote unit object, listing all of the units in which it is referenced.
+
 NOV 28th, 2026:
 - Designed the first Postgres entity which is retrieval unit. It is shape of how individual retrieval units are to be stored. This normalization process is important for structured data retrieval. As Im generating units I'm thinking critically about what data needs to stay together for sufficient context and what data can be separated to improve retrieval efficiency.
 
