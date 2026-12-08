@@ -1,0 +1,97 @@
+{
+  "document_id": "hovanesian_v_nam_1995",
+  "units": [
+    {
+      "unit_id": "hovanesian_v_nam_1995_part_iii_consumer_protection_and_conversion",
+      "document_id": "hovanesian_v_nam_1995",
+      "parent_unit_id": null,
+      "unit_type": "legal_analysis",
+      "title": "Hovanesian v. Nam — Part III — Consumer Protection and Conversion",
+      "full_text": "Plaintiff also contends that the trial court erred in granting summary disposition pursuant to MCR 2.116(C)(8) on his Consumer Protection Act and conversion claims. We have held that a violation of the Landlord-Tenant Act may also be a violation of the Consumer Protection Act. Lasatz v Standard Green Meadows, 164 Mich. App. 122, 129; 416 N.W.2d 334 (1987). However, we agree with the trial court's conclusion that the latter act was not applicable here.\n\nThe lease was not rescinded, canceled or otherwise terminated in accordance with its terms or provisions of law. In addition, the jury found that defendant did not misrepresent the apartment to plaintiff and that plaintiff violated the lease. Plaintiff has not appealed from the jury verdict. Thus, on the facts, his claim cannot satisfy the requirements of the Consumer Protection Act. MCL 445.903(1)(u); MSA 19.418(3)(1)(u). Summary disposition was properly granted.\n\nOn plaintiff's conversion claim, we find the statute inapplicable. It provides for treble damages if a party is damaged because of\n\nanother person's buying, receiving, or aiding in the concealment of any stolen, embezzled, or converted property when the person buying receiving, or aiding in the concealment of any stolen, embezzled, or converted property knew that the property was stolen, embezzled, or converted. [MCL 600.2919a; MSA 27A.2919(1).]\n\nAt the time defendant retained plaintiff's security deposit, he did not know that he had wrongfully retained it. Moreover, the act of retaining the security deposit did not amount to buying, receiving or aiding in the concealment of stolen, embezzled or converted property.",
+      "structured_content": {
+        "paragraphs": [
+          "Plaintiff also contends that the trial court erred in granting summary disposition pursuant to MCR 2.116(C)(8) on his Consumer Protection Act and conversion claims. We have held that a violation of the Landlord-Tenant Act may also be a violation of the Consumer Protection Act. Lasatz v Standard Green Meadows, 164 Mich. App. 122, 129; 416 N.W.2d 334 (1987). However, we agree with the trial court's conclusion that the latter act was not applicable here.",
+          "The lease was not rescinded, canceled or otherwise terminated in accordance with its terms or provisions of law. In addition, the jury found that defendant did not misrepresent the apartment to plaintiff and that plaintiff violated the lease. Plaintiff has not appealed from the jury verdict. Thus, on the facts, his claim cannot satisfy the requirements of the Consumer Protection Act. MCL 445.903(1)(u); MSA 19.418(3)(1)(u). Summary disposition was properly granted.",
+          "On plaintiff's conversion claim, we find the statute inapplicable. It provides for treble damages if a party is damaged because of",
+          "another person's buying, receiving, or aiding in the concealment of any stolen, embezzled, or converted property when the person buying receiving, or aiding in the concealment of any stolen, embezzled, or converted property knew that the property was stolen, embezzled, or converted. [MCL 600.2919a; MSA 27A.2919(1).]",
+          "At the time defendant retained plaintiff's security deposit, he did not know that he had wrongfully retained it. Moreover, the act of retaining the security deposit did not amount to buying, receiving or aiding in the concealment of stolen, embezzled or converted property."
+        ]
+      },
+      "metadata": {
+        "section_id": "part_iii_consumer_protection_and_conversion",
+        "section_title": "Part III — Consumer Protection and Conversion",
+        "section_type": "legal_analysis",
+        "unit_role": "parent",
+        "derived_child_unit_ids": [
+          "hovanesian_v_nam_1995_part_iii_consumer_protection_and_conversion_consumer_protection_act_issue",
+          "hovanesian_v_nam_1995_part_iii_consumer_protection_and_conversion_consumer_protection_act_application",
+          "hovanesian_v_nam_1995_part_iii_consumer_protection_and_conversion_conversion_claim"
+        ],
+        "opinion": "majority",
+        "author": "MARILYN KELLY, P.J."
+      }
+    },
+    {
+      "unit_id": "hovanesian_v_nam_1995_part_iii_consumer_protection_and_conversion_consumer_protection_act_issue",
+      "document_id": "hovanesian_v_nam_1995",
+      "parent_unit_id": "hovanesian_v_nam_1995_part_iii_consumer_protection_and_conversion",
+      "unit_type": "legal_analysis_subsection",
+      "title": "Hovanesian v. Nam — Part III — Consumer Protection Act Issue",
+      "full_text": "Plaintiff also contends that the trial court erred in granting summary disposition pursuant to MCR 2.116(C)(8) on his Consumer Protection Act and conversion claims. We have held that a violation of the Landlord-Tenant Act may also be a violation of the Consumer Protection Act. Lasatz v Standard Green Meadows, 164 Mich. App. 122, 129; 416 N.W.2d 334 (1987). However, we agree with the trial court's conclusion that the latter act was not applicable here.",
+      "structured_content": {
+        "paragraphs": [
+          "Plaintiff also contends that the trial court erred in granting summary disposition pursuant to MCR 2.116(C)(8) on his Consumer Protection Act and conversion claims. We have held that a violation of the Landlord-Tenant Act may also be a violation of the Consumer Protection Act. Lasatz v Standard Green Meadows, 164 Mich. App. 122, 129; 416 N.W.2d 334 (1987). However, we agree with the trial court's conclusion that the latter act was not applicable here."
+        ]
+      },
+      "metadata": {
+        "section_id": "part_iii_consumer_protection_and_conversion",
+        "section_title": "Part III — Consumer Protection and Conversion",
+        "unit_role": "child_subsection",
+        "opinion": "majority",
+        "author": "MARILYN KELLY, P.J."
+      }
+    },
+    {
+      "unit_id": "hovanesian_v_nam_1995_part_iii_consumer_protection_and_conversion_consumer_protection_act_application",
+      "document_id": "hovanesian_v_nam_1995",
+      "parent_unit_id": "hovanesian_v_nam_1995_part_iii_consumer_protection_and_conversion",
+      "unit_type": "legal_analysis_subsection",
+      "title": "Hovanesian v. Nam — Part III — Consumer Protection Act Application",
+      "full_text": "The lease was not rescinded, canceled or otherwise terminated in accordance with its terms or provisions of law. In addition, the jury found that defendant did not misrepresent the apartment to plaintiff and that plaintiff violated the lease. Plaintiff has not appealed from the jury verdict. Thus, on the facts, his claim cannot satisfy the requirements of the Consumer Protection Act. MCL 445.903(1)(u); MSA 19.418(3)(1)(u). Summary disposition was properly granted.",
+      "structured_content": {
+        "paragraphs": [
+          "The lease was not rescinded, canceled or otherwise terminated in accordance with its terms or provisions of law. In addition, the jury found that defendant did not misrepresent the apartment to plaintiff and that plaintiff violated the lease. Plaintiff has not appealed from the jury verdict. Thus, on the facts, his claim cannot satisfy the requirements of the Consumer Protection Act. MCL 445.903(1)(u); MSA 19.418(3)(1)(u). Summary disposition was properly granted."
+        ]
+      },
+      "metadata": {
+        "section_id": "part_iii_consumer_protection_and_conversion",
+        "section_title": "Part III — Consumer Protection and Conversion",
+        "unit_role": "child_subsection",
+        "opinion": "majority",
+        "author": "MARILYN KELLY, P.J."
+      }
+    },
+    {
+      "unit_id": "hovanesian_v_nam_1995_part_iii_consumer_protection_and_conversion_conversion_claim",
+      "document_id": "hovanesian_v_nam_1995",
+      "parent_unit_id": "hovanesian_v_nam_1995_part_iii_consumer_protection_and_conversion",
+      "unit_type": "legal_analysis_subsection",
+      "title": "Hovanesian v. Nam — Part III — Conversion Claim",
+      "full_text": "On plaintiff's conversion claim, we find the statute inapplicable. It provides for treble damages if a party is damaged because of\n\nanother person's buying, receiving, or aiding in the concealment of any stolen, embezzled, or converted property when the person buying receiving, or aiding in the concealment of any stolen, embezzled, or converted property knew that the property was stolen, embezzled, or converted. [MCL 600.2919a; MSA 27A.2919(1).]\n\nAt the time defendant retained plaintiff's security deposit, he did not know that he had wrongfully retained it. Moreover, the act of retaining the security deposit did not amount to buying, receiving or aiding in the concealment of stolen, embezzled or converted property.",
+      "structured_content": {
+        "paragraphs": [
+          "On plaintiff's conversion claim, we find the statute inapplicable. It provides for treble damages if a party is damaged because of",
+          "another person's buying, receiving, or aiding in the concealment of any stolen, embezzled, or converted property when the person buying receiving, or aiding in the concealment of any stolen, embezzled, or converted property knew that the property was stolen, embezzled, or converted. [MCL 600.2919a; MSA 27A.2919(1).]",
+          "At the time defendant retained plaintiff's security deposit, he did not know that he had wrongfully retained it. Moreover, the act of retaining the security deposit did not amount to buying, receiving or aiding in the concealment of stolen, embezzled or converted property."
+        ]
+      },
+      "metadata": {
+        "section_id": "part_iii_consumer_protection_and_conversion",
+        "section_title": "Part III — Consumer Protection and Conversion",
+        "unit_role": "child_subsection",
+        "opinion": "majority",
+        "author": "MARILYN KELLY, P.J."
+      }
+    }
+  ]
+}
