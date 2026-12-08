@@ -1,0 +1,29 @@
+{
+  "document_id": "hovanesian_v_nam_1995",
+  "units": [
+    {
+      "unit_id": "hovanesian_v_nam_1995_introduction_and_procedural_history",
+      "document_id": "hovanesian_v_nam_1995",
+      "parent_unit_id": null,
+      "unit_type": "introduction_and_procedural_history",
+      "title": "Hovanesian v. Nam — Introduction and Procedural History",
+      "full_text": "MARILYN KELLY, P.J.\n\nIn this landlord-tenant dispute, plaintiff, Charles Hovanesian, appeals by leave granted from a decision of the Washtenaw Circuit Court. That court affirmed a district court's grant of summary disposition and award of attorney fees to defendant, Sang Y. Nam.\n\nOn appeal to the Court of Appeals, plaintiff raises several issues. He alleges error in the finding that defendant landlord was not required to give plaintiff written notice of his reasons for retaining plaintiff's security deposit under the Landlord-Tenant Relationships Act, MCL 554.601 et seq.; MSA 26.1138(1) et seq. He asserts that the trial court erred in granting summary disposition on his conversion claim and on his count under the Consumer Protection Act. MCL 600.2919a; MSA 27A.2919(1); MCL 445.903; MSA 19.418(3). Finally, he challenges the court's award of attorney fees.\n\nWe reverse the ruling on the notice requirement under the Landlord-Tenant Act. We affirm the award of summary disposition to defendant on the Consumer Protection Act and conversion claims. We vacate the award of attorney fees and remand to the trial court for an award consistent with this opinion.",
+      "structured_content": {
+        "author": "MARILYN KELLY, P.J.",
+        "paragraphs": [
+          "In this landlord-tenant dispute, plaintiff, Charles Hovanesian, appeals by leave granted from a decision of the Washtenaw Circuit Court. That court affirmed a district court's grant of summary disposition and award of attorney fees to defendant, Sang Y. Nam.",
+          "On appeal to the Court of Appeals, plaintiff raises several issues. He alleges error in the finding that defendant landlord was not required to give plaintiff written notice of his reasons for retaining plaintiff's security deposit under the Landlord-Tenant Relationships Act, MCL 554.601 et seq.; MSA 26.1138(1) et seq. He asserts that the trial court erred in granting summary disposition on his conversion claim and on his count under the Consumer Protection Act. MCL 600.2919a; MSA 27A.2919(1); MCL 445.903; MSA 19.418(3). Finally, he challenges the court's award of attorney fees.",
+          "We reverse the ruling on the notice requirement under the Landlord-Tenant Act. We affirm the award of summary disposition to defendant on the Consumer Protection Act and conversion claims. We vacate the award of attorney fees and remand to the trial court for an award consistent with this opinion."
+        ]
+      },
+      "metadata": {
+        "section_id": "introduction_and_procedural_history",
+        "section_title": "Introduction and Procedural History",
+        "section_type": "introduction_and_procedural_history",
+        "unit_role": "standalone",
+        "opinion": "majority",
+        "author": "MARILYN KELLY, P.J."
+      }
+    }
+  ]
+}
