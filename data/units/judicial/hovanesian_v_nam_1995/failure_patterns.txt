@@ -1,0 +1,254 @@
+failure_patterns_hovanesian_v_nam_1995.txt
+
+Document: Hovanesian v. Nam, 213 Mich. App. 231, 539 N.W.2d 557 (1995)
+Document ID: hovanesian_v_nam_1995
+
+Purpose
+
+This file records potential retrieval failures caused by the current
+unit boundaries and chunking. These are structural risks to test, not
+observed failures. No retrieval-testing failures have been reported yet.
+
+1. Introduction and Procedural History vs. Part II merits analysis
+
+Potential risk: The introduction summarizes the appellate outcomes,
+including reversal on the Landlord-Tenant Act notice requirement,
+affirmance of the Consumer Protection Act and conversion rulings, and
+vacatur of defendant’s attorney-fee award. The detailed reasoning is in
+Parts II-IV, stored in separate units.
+
+Test question: “What did the Court of Appeals reverse, affirm, and
+vacate in Hovanesian, and why?”
+
+Failure mode: Retrieval may return only the introduction, producing the
+outcome summary without the statutory reasoning, or retrieve only one
+merits section and omit the complete disposition across the claims.
+
+Mitigation: For questions asking for the overall result or reasons
+across claims, retrieve the introduction together with the relevant Part
+II, Part III, and Part IV parent units. Retrieve the applicable child
+units for detailed reasoning.
+
+2. Facts: rental circumstances and later legal consequences
+
+Potential risk: The facts are split into rental arrangement/noise, lease
+termination/security deposit, and litigation/procedural history. A
+question about why the tenant left, whether he abandoned the premises,
+when he gave a forwarding address, or how the deposit was applied may
+require facts from more than one child.
+
+Test question: “Why did Hovanesian leave the apartment, what did he do
+when terminating the lease, and how did Nam apply the security deposit?”
+
+Failure mode: Retrieval may return only the rental-arrangement child or
+only the termination/deposit child, omitting the surrounding chronology
+or the tenant’s stated reason for not abandoning the premises earlier.
+
+Mitigation: Retrieve the relevant facts children together, or retrieve
+the Part I parent when the question asks for the complete factual
+chronology. For procedural questions, include the
+litigation/procedural-history child.
+
+3. Facts: procedural history and the appellate issues
+
+Potential risk: The litigation/procedural-history child contains the
+claims, counterclaim, motions, jury verdict, monetary award, and
+circuit-court affirmance. The introduction separately summarizes the
+issues raised on appeal and the appellate outcomes.
+
+Test question: “What claims and counterclaims were tried, what did the
+jury decide, and which rulings did Hovanesian challenge on appeal?”
+
+Failure mode: A retrieval limited to the facts child may omit the
+appellate issue framing; a retrieval limited to the introduction may
+omit the trial-level claims, verdict, and awards.
+
+Mitigation: Retrieve both the Introduction and Procedural History unit
+and the Part I litigation/procedural-history child. Use the Part I
+parent when the broader chronology matters.
+
+4. Part II: permitted uses of the security deposit vs. notice and waiver
+
+Potential risk: The permitted statutory uses of a security deposit are
+in one child, while the written-notice rule and its application are in
+another. The waiver provisions and 45-day action deadline are in a
+third. A question about whether a landlord may retain a deposit, what it
+may be used for, and what happens after noncompliance may span all
+three.
+
+Test question: “What statutory rules governed Nam’s ability to retain
+and apply the security deposit, and what consequences followed from his
+failure to provide written notice?”
+
+Failure mode: Retrieval may return the permitted-uses child without the
+notice and waiver rules, or return the notice child without the separate
+permitted-use limits and later statutory consequences.
+
+Mitigation: For a complete security-deposit analysis, retrieve the Part
+II parent or retrieve the permitted-uses, written-notice, and
+statutory-waiver/deadline children together. Retrieve the corresponding
+primary-law units for MCL 554.607, 554.609, 554.610, and 554.613 when
+the question asks what the statute itself provides, rather than only
+what Hovanesian held.
+
+5. Part II: written-notice rule and its application to the facts
+
+Potential risk: The legal rule and its application are grouped in the
+same child, but the underlying forwarding-address and termination facts
+are in Part I. The legal analysis states the four-day condition and
+finds that telephone notice did not satisfy the written-notice
+requirement.
+
+Test question: “Why did Nam’s telephone call fail to satisfy the
+Landlord-Tenant Act notice requirement?”
+
+Failure mode: Retrieval may provide the court’s legal conclusion but
+omit the factual context that Hovanesian left a forwarding address, or
+provide the facts without the court’s explanation of the written-notice
+requirement.
+
+Mitigation: Retrieve the Part II written-notice child together with the
+Part I lease-termination/security-deposit child. For the statutory
+rule’s exact wording, also retrieve the primary-law units for MCL
+554.609 and 554.610.
+
+6. Part II: statutory waiver and 45-day deadline vs. common-law rent claim
+
+Potential risk: The statutory-waiver/deadline child and the
+common-law-claims/damages child are separate. The court’s overall
+monetary calculation depends on both: the tenant’s recovery of double
+the security deposit and the landlord’s surviving common-law claim for
+lost rent.
+
+Test question: “How did the court arrive at the $470 net award, and why
+could Nam still recover lost rent?”
+
+Failure mode: Retrieval may return the double-deposit remedy without the
+surviving common-law rent claim, or return the common-law claim without
+the statutory waiver and double-deposit calculation.
+
+Mitigation: Retrieve both the statutory-waiver/deadline child and the
+common-law-claims/damages child. For the full calculation and its
+context, retrieve the Part II parent and the Part I
+lease-termination/security-deposit child.
+
+7. Part III: Consumer Protection Act rule vs. case-specific application
+
+Potential risk: The Consumer Protection Act discussion is split between
+the prior authority and the court’s application to the lease, jury
+findings, and unappealed verdict.
+
+Test question: “Why did the court conclude that the Consumer Protection
+Act did not apply, despite recognizing that a Landlord-Tenant Act
+violation may also violate that act?”
+
+Failure mode: Retrieval may return the general proposition from Lasatz
+without the case-specific reasons the claim failed, or return the
+application without the legal context that a Landlord-Tenant Act
+violation may also implicate the Consumer Protection Act.
+
+Mitigation: Retrieve both Consumer Protection Act children together, or
+retrieve the Part III parent. Include the relevant Part I
+litigation/procedural-history child if the question concerns the jury’s
+findings or the fact that the verdict was not appealed.
+
+8. Part III: conversion statute quotation and application
+
+Potential risk: The conversion child intentionally keeps the court’s
+introduction, quoted statutory language, and application together.
+However, the statutory quotation is split across a paragraph break after
+the words “because of”. That line break is part of the supplied source
+structure and should not be mistaken for a complete statutory quotation
+boundary.
+
+Test question: “What elements of MCL 600.2919a did the court find were
+not satisfied by Nam’s retention of the security deposit?”
+
+Failure mode: A retrieval or downstream text-processing step may
+truncate the quotation at “because of”, fail to join it to the following
+statutory language, or return the statutory language without the court’s
+application concerning knowledge and the nature of the conduct.
+
+Mitigation: Keep the complete conversion child intact during retrieval
+and preserve paragraph adjacency. Retrieve the Part III parent if the
+quotation appears truncated. For the statute’s current text, retrieve
+the primary-law unit for MCL 600.2919a rather than treating the
+opinion’s quotation as the authoritative current statute.
+
+9. Part IV: attorney-fee standard vs. effect of reversal
+
+Potential risk: The attorney-fee standard and ruling are grouped in one
+child, while the remand instructions and final treatment of the claims
+are in another. The court first says the district judge did not abuse
+discretion based on the issues then before him, but explains that
+reversal on the Landlord-Tenant Act claim means defendant is no longer
+entitled to fees under MCR 2.405.
+
+Test question: “Why did the Court of Appeals vacate defendant’s
+attorney-fee award even though it found no abuse of discretion by the
+district court?”
+
+Failure mode: Retrieval may return the abuse-of-discretion discussion
+without the effect of the appellate reversal, or return the vacatur
+without the explanation of the changed outcome under MCR 2.405.
+
+Mitigation: Retrieve both Part IV attorney-fee children together, or
+retrieve the Part IV parent. Include the Part II result when explaining
+the reversal that changed which party prevailed.
+
+10. Part IV: detailed remand instructions vs. formal disposition
+
+Potential risk: The detailed remand instructions and the short formal
+disposition are separate child units. The formal statement, “Affirmed in
+part, reversed in part,” does not identify which claims were affirmed or
+reversed, the $470 award, or the attorney-fee rulings.
+
+Test question: “What exactly must the trial court do on remand, and
+which parts of the lower court’s ruling remain affirmed?”
+
+Failure mode: Retrieval may return only the formal disposition and omit
+the specific instructions, or return the remand instructions without the
+concise overall disposition.
+
+Mitigation: Retrieve the Part IV remand-instructions child with the
+formal-disposition child. For a complete account of what was affirmed
+and reversed and why, retrieve the relevant Part II and Part III
+parent/child units as well.
+
+11. Cross-part damages and final-outcome synthesis
+
+Potential risk: The $470 net award is explained in Part II, while the
+instruction to enter judgment for that amount appears in Part IV. The
+Consumer Protection Act and conversion affirmances appear in Part III
+and are reiterated in Part IV. No single child contains the full
+reasoning and final disposition across all claims.
+
+Test question: “Summarize each claim’s outcome and the relief ordered by
+the Court of Appeals.”
+
+Failure mode: A retrieval limited to one part may omit one or more
+claims or confuse the reasoning for the $470 award with the operative
+remand instruction.
+
+Mitigation: Retrieve the Introduction and Procedural History unit and
+the Part II, Part III, and Part IV parent units. For a more focused
+answer, retrieve the relevant children from each part and preserve the
+connection between Part II’s damages calculation and Part IV’s remand
+instruction.
+
+Testing and maintenance
+
+-   Treat every item above as a potential structural risk, not an
+    observed retrieval failure.
+-   No observed retrieval-testing failures have been recorded in this
+    guide.
+-   Test each question against the actual retrieval pipeline. Record
+    which units were returned, whether essential context was missing,
+    and whether the generated answer accurately reflected the opinion.
+-   When a failure is observed, identify whether its cause is unit
+    boundaries, retrieval ranking, cross-reference handling, context
+    assembly, or answer generation.
+-   Update this guide based on observed behavior. Do not label a
+    source-text anomaly, metadata omission, or ordinary factual
+    complexity as a chunking/retrieval failure unless it causes a
+    demonstrated retrieval problem.
