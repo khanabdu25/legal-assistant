@@ -1,0 +1,148 @@
+Retrieval Failure Patterns — A Practical Guide for Tenants and Landlords
+Document ID: michigan_practical_guide_tenants_landlords
+
+Source classification:
+- Source type: explanatory_material
+- Authority level: non_binding
+- Publisher: Michigan Legislative Service Bureau
+- Prepared by: Michigan Legislature
+- Revision: 3/2026
+1. Scope
+This guide documents potential retrieval failures arising from the unit structure of the two sections processed so far:
+Section	Unit structure
+Understanding Leases and Tenancies	1 parent + 4 question-level children
+Lease Agreements	1 parent + 8 question-level children (Questions 5–12)
+
+These are potential structural risks, not confirmed retrieval failures. No retrieval-testing results have been recorded yet.
+
+Because this is explanatory material, its explanations should not be treated as binding law or as substitutes for the current primary-law units.
+
+2. Potential structural retrieval risks
+1. Understanding Leases and Tenancies: overview separated from individual definitions
+- Potential failure: A child defining landlord, tenant, or tenancy may be retrieved without the overview explaining that signing a lease creates contractual duties, responsibilities, rights, and protections.
+- Test question: How does the guide frame the legal significance of signing a lease, and how does that relate to its definitions of landlord and tenant?
+- Failure mode: The answer provides an isolated definition without the introductory contractual context.
+- Mitigation: Retrieve the parent unit for broad questions about the section, or combine the relevant child with the parent overview.
+2. Landlord and tenant definitions retrieved separately
+- Potential failure: The landlord and tenant definitions are separate child units and may be retrieved independently when a question concerns the relationship between the parties.
+- Test question: How does the guide distinguish the landlord's role from the tenant's role in transferring and taking possession of rental property?
+- Failure mode: The answer describes only one party and misses the reciprocal relationship.
+- Mitigation: Retrieve both definition children or the section parent for comparative questions.
+3. Tenancy definition separated from its component concepts
+- Potential failure: The tenancy child contains several connected concepts:
+  - A lesser interest in property.
+  - A period shorter than the owner's interest.
+  - Something of value, generally rent.
+  - Use and enjoyment.
+  - Exclusive legal possession and control.
+- Test question: According to the guide, what elements describe the property interest that creates a tenancy?
+- Failure mode: The answer reduces tenancy to merely living in or using a property, omitting the other elements described in the guide.
+- Mitigation: Retrieve the complete what_is_a_tenancy child. Avoid splitting its explanation into isolated fragments.
+4. Three tenancy types treated as unrelated concepts
+- Potential failure: Fixed-term, periodic, and at-sufferance tenancies are contained in one child. Retrieval or answer generation may focus on one type and omit the comparison with the others.
+- Test question: What are the three types of tenancies described by the guide, and how does the guide distinguish them?
+- Failure mode: The answer omits one or more types or conflates their characteristics.
+- Mitigation: Retrieve the complete types_of_tenancies child and preserve all three descriptions together.
+5. Lease Agreements overview separated from the detailed questions
+- Potential failure: An individual question child may be retrieved without the overview explaining that the section concerns required and prohibited lease provisions, primarily under the Truth in Renting Act.
+- Test question: What subject does the Lease Agreements section cover, and which statutory framework does its overview identify?
+- Failure mode: The answer gives a narrow response without recognizing the larger section context.
+- Mitigation: Retrieve the Lease Agreements parent for broad section-level questions.
+6. Question 5: oral lease discussion separated from the statute-of-frauds qualification
+- Potential failure: The first paragraph explains that lease agreements are not always written. The second discusses situations where a signed writing is required, including leases for more than one year.
+- Test question: Does the guide say that all lease agreements must be written, and what writing requirement does it identify?
+- Failure mode: The answer reports only that oral agreements may exist or only the more-than-one-year writing requirement.
+- Mitigation: Retrieve the complete Question 5 child. Keep the oral-agreement discussion and the statute-of-frauds qualification together.
+7. Question 6: required contents separated from notice and formatting requirements
+- Potential failure: The answer covers several related topics:
+  - Landlord name and address for required notices.
+  - The prescribed notice language.
+  - Prominent placement and minimum type-size requirements.
+  - Additional provisions potentially required when a security deposit is collected.
+  - Implied covenants of habitability and fitness.
+- Test question: What does the guide say must be included in a rental agreement, what form must the notice take, and what additional provisions or implied terms may be relevant?
+- Failure mode: The answer mentions the landlord's notice address but omits the prescribed notice or formatting requirements, or confuses the security-deposit discussion with the prescribed notice itself.
+- Mitigation: Retrieve the complete Question 6 child. Follow the cross-references to the Security Deposits and Inventory Checklists and Repair and Maintenance sections when those units are available.
+8. Question 7: freedom to contract separated from its limitations and examples
+- Potential failure: The answer states that parties may generally agree to almost anything, provided the provision does not violate applicable law. It then provides seven examples of additional clauses.
+- Test question: What additional provisions may parties include in a lease, and what limitation does the guide place on that freedom?
+- Failure mode: The answer treats the examples as mandatory terms, an exhaustive list, or omits the qualification that provisions must comply with applicable law.
+- Mitigation: Retrieve the complete Question 7 child, including the introductory rule and all seven examples.
+9. Question 8: prohibited-provision list detached from its statutory introduction and qualifications
+- Potential failure: The child contains the introduction to MCL 554.633(1) and the complete list of prohibited provisions (a)–(n). Some items contain important qualifications, including:
+  - Item (e): the insurance-related qualification.
+  - Items (h) and (i): statutory-permission qualifications.
+  - Item (l): exceptions concerning changes to lease provisions.
+- Test question: Which lease provisions does the guide identify as prohibited, and what qualifications does it describe?
+- Failure mode: The answer gives an incomplete list, omits an exception within an item, or states an item more broadly than the source.
+- Mitigation: Retrieve the complete Question 8 child. Preserve the introductory statutory context and full lettered list.
+10. Questions 8 and 11: cross-reference between prohibited unilateral changes and permitted adjustments
+- Potential failure: Question 8(l) refers to Question 11 for circumstances in which a landlord may change a lease. Because the questions are separate children, retrieval of only one may omit the relationship between the general prohibition and the described exceptions.
+- Test question: Can a landlord change a lease provision after the lease begins, and how does the guide reconcile its discussion of prohibited provisions with the listed exceptions?
+- Failure mode: The answer states an absolute prohibition based only on Question 8, or describes exceptions based only on Question 11 without the general consent rule and conditions.
+- Mitigation: Retrieve both Questions 8 and 11 for questions about post-commencement lease changes.
+11. Question 9: void prohibited provision confused with voiding the entire lease
+- Potential failure: The first paragraph expressly distinguishes a prohibited provision being void from the entire lease being void. The second paragraph separately discusses potential tenant remedies.
+- Test question: If a lease contains a prohibited provision, does the guide say the entire lease is void, and what remedies does it describe if a violation is not fixed?
+- Failure mode: The answer incorrectly says the entire lease automatically becomes void, or confuses the invalidity of a specific provision with the possible remedy of voiding the rental agreement and terminating the tenancy.
+- Mitigation: Retrieve the complete Question 9 child. Preserve the distinction between the two concepts.
+12. Question 9: landlord notice/cure process separated from tenant remedies
+- Potential failure: The explanation of a landlord's ability to fix a violation through written notice under MCL 554.635 precedes the remedies described under MCL 554.636.
+- Test question: What does the guide say a landlord may do to fix a Truth in Renting Act violation, and what may a tenant seek if the landlord fails to fix it?
+- Failure mode: The answer presents the remedies without the notice/cure context or discusses notice without the available remedies.
+- Mitigation: Retrieve the complete Question 9 child, including both paragraphs and all three lettered forms of relief.
+13. Question 10: Truth in Renting Act scope exception separated from its limiting condition
+- Potential failure: The exception described under MCL 554.632(a) applies when the rental agreement ONLY contains one or more of the six listed items.
+- Test question: Under the guide's description of MCL 554.632(a), when does the Truth in Renting Act not apply?
+- Failure mode: The answer treats the list as a general exemption even where the agreement contains additional provisions, or omits the limiting word "ONLY."
+- Mitigation: Retrieve the complete Question 10 child, preserving the condition and all six listed items.
+14. Question 11: general consent rule separated from adjustment conditions
+- Potential failure: The child first states the general rule against changing lease provisions without tenant consent. It then describes adjustments requiring:
+  - A clause in the lease allowing the adjustment.
+  - 30 day's written notice.
+  - One of three specified categories of changes.
+- Test question: What conditions does the guide identify for a landlord to make the listed adjustments after a lease begins?
+- Failure mode: The answer lists the three categories but omits the lease-clause and notice conditions, or treats the exceptions as unrestricted authority.
+- Mitigation: Retrieve the complete Question 11 child and retain the general rule, conditions, and all three categories.
+15. Question 12: permission to charge a late fee separated from the reasonableness limitation
+- Potential failure: The answer begins by saying a landlord may generally charge a late fee but immediately qualifies the amount as needing to be reasonable and proportionate to actual damages.
+- Test question: Does the guide say a landlord may charge a late fee, and what limitation does it place on the amount?
+- Failure mode: The answer says simply that late fees are permitted, omitting the reasonableness and proportionality requirement.
+- Mitigation: Retrieve the complete Question 12 child and include both the general permission and its limitation.
+16. Cross-section relationship: tenancy concepts and lease-agreement rules retrieved independently
+- Potential failure: The two sections address related but distinct concepts:
+  - Understanding Leases and Tenancies explains the parties, the property interest, and types of tenancies.
+  - Lease Agreements explains the contract and provisions governing the rental relationship.
+- Test question: How does the guide explain the relationship between a lease agreement, the transfer of possession, and the creation or type of tenancy?
+- Failure mode: The answer discusses lease clauses without explaining the tenancy concepts, or discusses tenancy without the contractual context.
+- Mitigation: Retrieve relevant child units from both sections, or retrieve both parent units for broad questions spanning the two sections.
+17. Cross-references to unprocessed sections or questions
+- Potential failure: The processed text refers to material elsewhere in the booklet, including:
+  - Security Deposits and Inventory Checklists.
+  - Repair and Maintenance.
+  - Question 11.
+  - Question 44, concerning the duty to mitigate.
+- Test question: What additional information does the guide direct the reader to consult about security deposits, habitability and fitness, changes to lease terms, or mitigation of damages?
+- Failure mode: The system treats a cross-reference as if its target content were already available, invents the contents of an unprocessed section, or answers without recognizing that the referenced material is absent.
+- Mitigation: Once those sections are processed, create explicit cross-reference relationships. Until then, identify the reference as a pointer to unprocessed material and do not infer its contents.
+
+3. Retrieval-testing procedure
+1. Convert each test question above into a retrieval test.
+2. Inspect the actual returned units, including parent/child relationships and cross-referenced units.
+3. Record a pattern as an observed failure only when the retrieved context is insufficient and that insufficiency causes an incorrect, incomplete, or unsupported answer.
+4. Identify the source of the failure:
+   - Unit boundary or chunking.
+   - Retrieval ranking or query formulation.
+   - Cross-reference resolution.
+   - Context assembly.
+   - Answer-generation or source-attribution error.
+5. Apply the corresponding fix: retrieve parent or sibling units, follow cross-references, improve retrieval queries or ranking, assemble required context, or correct answer-generation instructions.
+6. Update this document with the test question, actual retrieved units, observed failure, and verified fix.
+4. Source and authority handling
+- This document is explanatory material published by the Michigan Legislative Service Bureau and is classified as non-binding.
+- Attribute explanations to the guide when relying on it.
+- For questions asking what a statute currently provides, retrieve the corresponding primary-law unit as well. Do not treat the guide's summary or statutory references as a substitute for current primary law.
+- Do not label a potential risk as an observed failure until it has been reproduced in retrieval testing.
+- Do not treat missing sections, source anomalies, metadata omissions, or legal complexity by themselves as chunking/retrieval failures unless they cause a demonstrated retrieval problem.
+
+Current status: 17 potential structural retrieval risks documented; 0 observed retrieval failures recorded.
