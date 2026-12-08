@@ -1,0 +1,95 @@
+{
+  "document_id": "hovanesian_v_nam_1995",
+  "units": [
+    {
+      "unit_id": "hovanesian_v_nam_1995_part_iv_attorney_fees_and_disposition",
+      "document_id": "hovanesian_v_nam_1995",
+      "parent_unit_id": null,
+      "unit_type": "legal_analysis_and_disposition",
+      "title": "Hovanesian v. Nam — Part IV — Attorney Fees and Disposition",
+      "full_text": "Finally, plaintiff challenges the award of attorney fees to defendant pursuant to MCR 2.405. We review a decision to award attorney fees for an abuse of discretion. Wojas v Rosati, 182 Mich. App. 477, 480; 452 N.W.2d 864 (1990); Century Dodge, Inc v Chrysler Corp, 154 Mich. App. 537, 544-545; 398 N.W.2d 1 (1986).\n\nThere was no abuse of discretion in the district court judge's decision to award attorney fees based on the judge's resolution of the issues before him. However, because we reverse on the basis of plaintiff's claim under the Landlord-Tenant Act, the verdict no longer favors defendant. He is not entitled to attorney fees under MCR 2.405.\n\nWe instruct the trial court to enter judgment for plaintiff on the Landlord-Tenant Act violation and award him $470. MCR 7.216. Plaintiff is not entitled to attorney fees, as he did not make a counteroffer on the matter in response to defendant's offer of judgment. MCR 2.405(D)(2). We affirm the trial court's grant of summary disposition in favor of defendant on plaintiff's Consumer Protection Act and conversion claims. We vacate the award of attorney fees to defendant. We do not retain jurisdiction.\n\nAffirmed in part, reversed in part.",
+      "structured_content": {
+        "paragraphs": [
+          "Finally, plaintiff challenges the award of attorney fees to defendant pursuant to MCR 2.405. We review a decision to award attorney fees for an abuse of discretion. Wojas v Rosati, 182 Mich. App. 477, 480; 452 N.W.2d 864 (1990); Century Dodge, Inc v Chrysler Corp, 154 Mich. App. 537, 544-545; 398 N.W.2d 1 (1986).",
+          "There was no abuse of discretion in the district court judge's decision to award attorney fees based on the judge's resolution of the issues before him. However, because we reverse on the basis of plaintiff's claim under the Landlord-Tenant Act, the verdict no longer favors defendant. He is not entitled to attorney fees under MCR 2.405.",
+          "We instruct the trial court to enter judgment for plaintiff on the Landlord-Tenant Act violation and award him $470. MCR 7.216. Plaintiff is not entitled to attorney fees, as he did not make a counteroffer on the matter in response to defendant's offer of judgment. MCR 2.405(D)(2). We affirm the trial court's grant of summary disposition in favor of defendant on plaintiff's Consumer Protection Act and conversion claims. We vacate the award of attorney fees to defendant. We do not retain jurisdiction.",
+          "Affirmed in part, reversed in part."
+        ]
+      },
+      "metadata": {
+        "section_id": "part_iv_attorney_fees_and_disposition",
+        "section_title": "Part IV — Attorney Fees and Disposition",
+        "section_type": "legal_analysis_and_disposition",
+        "unit_role": "parent",
+        "derived_child_unit_ids": [
+          "hovanesian_v_nam_1995_part_iv_attorney_fees_and_disposition_attorney_fee_standard_and_ruling",
+          "hovanesian_v_nam_1995_part_iv_attorney_fees_and_disposition_remand_instructions_and_claims",
+          "hovanesian_v_nam_1995_part_iv_attorney_fees_and_disposition_formal_disposition"
+        ],
+        "opinion": "majority",
+        "author": "MARILYN KELLY, P.J."
+      }
+    },
+    {
+      "unit_id": "hovanesian_v_nam_1995_part_iv_attorney_fees_and_disposition_attorney_fee_standard_and_ruling",
+      "document_id": "hovanesian_v_nam_1995",
+      "parent_unit_id": "hovanesian_v_nam_1995_part_iv_attorney_fees_and_disposition",
+      "unit_type": "legal_analysis_subsection",
+      "title": "Hovanesian v. Nam — Part IV — Attorney Fee Standard and Ruling",
+      "full_text": "Finally, plaintiff challenges the award of attorney fees to defendant pursuant to MCR 2.405. We review a decision to award attorney fees for an abuse of discretion. Wojas v Rosati, 182 Mich. App. 477, 480; 452 N.W.2d 864 (1990); Century Dodge, Inc v Chrysler Corp, 154 Mich. App. 537, 544-545; 398 N.W.2d 1 (1986).\n\nThere was no abuse of discretion in the district court judge's decision to award attorney fees based on the judge's resolution of the issues before him. However, because we reverse on the basis of plaintiff's claim under the Landlord-Tenant Act, the verdict no longer favors defendant. He is not entitled to attorney fees under MCR 2.405.",
+      "structured_content": {
+        "paragraphs": [
+          "Finally, plaintiff challenges the award of attorney fees to defendant pursuant to MCR 2.405. We review a decision to award attorney fees for an abuse of discretion. Wojas v Rosati, 182 Mich. App. 477, 480; 452 N.W.2d 864 (1990); Century Dodge, Inc v Chrysler Corp, 154 Mich. App. 537, 544-545; 398 N.W.2d 1 (1986).",
+          "There was no abuse of discretion in the district court judge's decision to award attorney fees based on the judge's resolution of the issues before him. However, because we reverse on the basis of plaintiff's claim under the Landlord-Tenant Act, the verdict no longer favors defendant. He is not entitled to attorney fees under MCR 2.405."
+        ]
+      },
+      "metadata": {
+        "section_id": "part_iv_attorney_fees_and_disposition",
+        "section_title": "Part IV — Attorney Fees and Disposition",
+        "unit_role": "child_subsection",
+        "opinion": "majority",
+        "author": "MARILYN KELLY, P.J."
+      }
+    },
+    {
+      "unit_id": "hovanesian_v_nam_1995_part_iv_attorney_fees_and_disposition_remand_instructions_and_claims",
+      "document_id": "hovanesian_v_nam_1995",
+      "parent_unit_id": "hovanesian_v_nam_1995_part_iv_attorney_fees_and_disposition",
+      "unit_type": "legal_analysis_subsection",
+      "title": "Hovanesian v. Nam — Part IV — Remand Instructions and Claims",
+      "full_text": "We instruct the trial court to enter judgment for plaintiff on the Landlord-Tenant Act violation and award him $470. MCR 7.216. Plaintiff is not entitled to attorney fees, as he did not make a counteroffer on the matter in response to defendant's offer of judgment. MCR 2.405(D)(2). We affirm the trial court's grant of summary disposition in favor of defendant on plaintiff's Consumer Protection Act and conversion claims. We vacate the award of attorney fees to defendant. We do not retain jurisdiction.",
+      "structured_content": {
+        "paragraphs": [
+          "We instruct the trial court to enter judgment for plaintiff on the Landlord-Tenant Act violation and award him $470. MCR 7.216. Plaintiff is not entitled to attorney fees, as he did not make a counteroffer on the matter in response to defendant's offer of judgment. MCR 2.405(D)(2). We affirm the trial court's grant of summary disposition in favor of defendant on plaintiff's Consumer Protection Act and conversion claims. We vacate the award of attorney fees to defendant. We do not retain jurisdiction."
+        ]
+      },
+      "metadata": {
+        "section_id": "part_iv_attorney_fees_and_disposition",
+        "section_title": "Part IV — Attorney Fees and Disposition",
+        "unit_role": "child_subsection",
+        "opinion": "majority",
+        "author": "MARILYN KELLY, P.J."
+      }
+    },
+    {
+      "unit_id": "hovanesian_v_nam_1995_part_iv_attorney_fees_and_disposition_formal_disposition",
+      "document_id": "hovanesian_v_nam_1995",
+      "parent_unit_id": "hovanesian_v_nam_1995_part_iv_attorney_fees_and_disposition",
+      "unit_type": "disposition",
+      "title": "Hovanesian v. Nam — Part IV — Formal Disposition",
+      "full_text": "Affirmed in part, reversed in part.",
+      "structured_content": {
+        "paragraphs": [
+          "Affirmed in part, reversed in part."
+        ]
+      },
+      "metadata": {
+        "section_id": "part_iv_attorney_fees_and_disposition",
+        "section_title": "Part IV — Attorney Fees and Disposition",
+        "unit_role": "child_subsection",
+        "opinion": "majority",
+        "author": "MARILYN KELLY, P.J."
+      }
+    }
+  ]
+}
