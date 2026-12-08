@@ -1,0 +1,97 @@
+{
+  "document_id": "hovanesian_v_nam_1995",
+  "units": [
+    {
+      "unit_id": "hovanesian_v_nam_1995_part_i_facts",
+      "document_id": "hovanesian_v_nam_1995",
+      "parent_unit_id": null,
+      "unit_type": "facts",
+      "title": "Hovanesian v. Nam — Part I — Facts",
+      "full_text": "Plaintiff rented an Ann Arbor apartment from defendant in anticipation of beginning a master's program at the University of Michigan. He signed a twelve-month lease. After taking occupancy, he discovered that noise from a lighted public basketball court located near the building interfered with his studying. He complained to defendant. The problem disappeared during the winter. In the spring, basketball games resumed, and plaintiff made additional complaints. He did not take action to abandon the premises, later stating that he had been too busy with school and did not believe he was entitled to break the lease.\n\nIn April, following his final examinations, plaintiff sent a letter to defendant announcing that he was terminating the lease and would vacate the premises by the end of the month. He left a forwarding address. MCL 554.611; MSA 26.1138(11).\n\nPlaintiff's letter requested a return of his security deposit. Defendant replied by telephoning plaintiff and informing him that he would not refund the deposit. Defendant then rerented the apartment for the summer months at a much reduced rate. Defendant retained the $675 security deposit, applying it against a claimed $880 in lost rent.\n\nIn July, plaintiff filed suit in district court for violations of the Landlord-Tenant and Consumer Protection Acts. MCL 554.601 et seq.; MSA 26.1138(1) et seq.; MCL 445.901 et seq.; MSA 19.418(1) et seq. He also claimed conversion, misrepresentation and breach of the warranties of quiet use and enjoyment. Defendant counterclaimed for the balance of $205 in lost rent.\n\nDefendant made two offers for entry of judgment pursuant to MCR 2.405. Plaintiff rejected both. Defendant then moved for summary disposition pursuant to MCR 2.116(C)(8) on all but the misrepresentation counts. Plaintiff countered with a motion for summary disposition on the Landlord-Tenant Act claim. The judge granted defendant's motions and denied plaintiff's motion. The parties proceeded to trial on plaintiff's misrepresentation claim and defendant's counterclaim for lost rent. The jury found that plaintiff had no cause of action for misrepresentation. Defendant was awarded $205 for his rent counterclaim plus $2,731 in costs and attorney fees. The circuit court affirmed on appeal.",
+      "structured_content": {
+        "paragraphs": [
+          "Plaintiff rented an Ann Arbor apartment from defendant in anticipation of beginning a master's program at the University of Michigan. He signed a twelve-month lease. After taking occupancy, he discovered that noise from a lighted public basketball court located near the building interfered with his studying. He complained to defendant. The problem disappeared during the winter. In the spring, basketball games resumed, and plaintiff made additional complaints. He did not take action to abandon the premises, later stating that he had been too busy with school and did not believe he was entitled to break the lease.",
+          "In April, following his final examinations, plaintiff sent a letter to defendant announcing that he was terminating the lease and would vacate the premises by the end of the month. He left a forwarding address. MCL 554.611; MSA 26.1138(11).",
+          "Plaintiff's letter requested a return of his security deposit. Defendant replied by telephoning plaintiff and informing him that he would not refund the deposit. Defendant then rerented the apartment for the summer months at a much reduced rate. Defendant retained the $675 security deposit, applying it against a claimed $880 in lost rent.",
+          "In July, plaintiff filed suit in district court for violations of the Landlord-Tenant and Consumer Protection Acts. MCL 554.601 et seq.; MSA 26.1138(1) et seq.; MCL 445.901 et seq.; MSA 19.418(1) et seq. He also claimed conversion, misrepresentation and breach of the warranties of quiet use and enjoyment. Defendant counterclaimed for the balance of $205 in lost rent.",
+          "Defendant made two offers for entry of judgment pursuant to MCR 2.405. Plaintiff rejected both. Defendant then moved for summary disposition pursuant to MCR 2.116(C)(8) on all but the misrepresentation counts. Plaintiff countered with a motion for summary disposition on the Landlord-Tenant Act claim. The judge granted defendant's motions and denied plaintiff's motion. The parties proceeded to trial on plaintiff's misrepresentation claim and defendant's counterclaim for lost rent. The jury found that plaintiff had no cause of action for misrepresentation. Defendant was awarded $205 for his rent counterclaim plus $2,731 in costs and attorney fees. The circuit court affirmed on appeal."
+        ]
+      },
+      "metadata": {
+        "section_id": "part_i_facts",
+        "section_title": "Part I — Facts",
+        "section_type": "facts",
+        "unit_role": "parent",
+        "derived_child_unit_ids": [
+          "hovanesian_v_nam_1995_part_i_facts_rental_arrangement_and_noise",
+          "hovanesian_v_nam_1995_part_i_facts_lease_termination_and_security_deposit",
+          "hovanesian_v_nam_1995_part_i_facts_litigation_and_procedural_history"
+        ],
+        "opinion": "majority",
+        "author": "MARILYN KELLY, P.J."
+      }
+    },
+    {
+      "unit_id": "hovanesian_v_nam_1995_part_i_facts_rental_arrangement_and_noise",
+      "document_id": "hovanesian_v_nam_1995",
+      "parent_unit_id": "hovanesian_v_nam_1995_part_i_facts",
+      "unit_type": "facts_subsection",
+      "title": "Hovanesian v. Nam — Part I — Rental Arrangement and Noise",
+      "full_text": "Plaintiff rented an Ann Arbor apartment from defendant in anticipation of beginning a master's program at the University of Michigan. He signed a twelve-month lease. After taking occupancy, he discovered that noise from a lighted public basketball court located near the building interfered with his studying. He complained to defendant. The problem disappeared during the winter. In the spring, basketball games resumed, and plaintiff made additional complaints. He did not take action to abandon the premises, later stating that he had been too busy with school and did not believe he was entitled to break the lease.",
+      "structured_content": {
+        "paragraphs": [
+          "Plaintiff rented an Ann Arbor apartment from defendant in anticipation of beginning a master's program at the University of Michigan. He signed a twelve-month lease. After taking occupancy, he discovered that noise from a lighted public basketball court located near the building interfered with his studying. He complained to defendant. The problem disappeared during the winter. In the spring, basketball games resumed, and plaintiff made additional complaints. He did not take action to abandon the premises, later stating that he had been too busy with school and did not believe he was entitled to break the lease."
+        ]
+      },
+      "metadata": {
+        "section_id": "part_i_facts",
+        "section_title": "Part I — Facts",
+        "unit_role": "child_subsection",
+        "opinion": "majority",
+        "author": "MARILYN KELLY, P.J."
+      }
+    },
+    {
+      "unit_id": "hovanesian_v_nam_1995_part_i_facts_lease_termination_and_security_deposit",
+      "document_id": "hovanesian_v_nam_1995",
+      "parent_unit_id": "hovanesian_v_nam_1995_part_i_facts",
+      "unit_type": "facts_subsection",
+      "title": "Hovanesian v. Nam — Part I — Lease Termination and Security Deposit",
+      "full_text": "In April, following his final examinations, plaintiff sent a letter to defendant announcing that he was terminating the lease and would vacate the premises by the end of the month. He left a forwarding address. MCL 554.611; MSA 26.1138(11).\n\nPlaintiff's letter requested a return of his security deposit. Defendant replied by telephoning plaintiff and informing him that he would not refund the deposit. Defendant then rerented the apartment for the summer months at a much reduced rate. Defendant retained the $675 security deposit, applying it against a claimed $880 in lost rent.",
+      "structured_content": {
+        "paragraphs": [
+          "In April, following his final examinations, plaintiff sent a letter to defendant announcing that he was terminating the lease and would vacate the premises by the end of the month. He left a forwarding address. MCL 554.611; MSA 26.1138(11).",
+          "Plaintiff's letter requested a return of his security deposit. Defendant replied by telephoning plaintiff and informing him that he would not refund the deposit. Defendant then rerented the apartment for the summer months at a much reduced rate. Defendant retained the $675 security deposit, applying it against a claimed $880 in lost rent."
+        ]
+      },
+      "metadata": {
+        "section_id": "part_i_facts",
+        "section_title": "Part I — Facts",
+        "unit_role": "child_subsection",
+        "opinion": "majority",
+        "author": "MARILYN KELLY, P.J."
+      }
+    },
+    {
+      "unit_id": "hovanesian_v_nam_1995_part_i_facts_litigation_and_procedural_history",
+      "document_id": "hovanesian_v_nam_1995",
+      "parent_unit_id": "hovanesian_v_nam_1995_part_i_facts",
+      "unit_type": "facts_subsection",
+      "title": "Hovanesian v. Nam — Part I — Litigation and Procedural History",
+      "full_text": "In July, plaintiff filed suit in district court for violations of the Landlord-Tenant and Consumer Protection Acts. MCL 554.601 et seq.; MSA 26.1138(1) et seq.; MCL 445.901 et seq.; MSA 19.418(1) et seq. He also claimed conversion, misrepresentation and breach of the warranties of quiet use and enjoyment. Defendant counterclaimed for the balance of $205 in lost rent.\n\nDefendant made two offers for entry of judgment pursuant to MCR 2.405. Plaintiff rejected both. Defendant then moved for summary disposition pursuant to MCR 2.116(C)(8) on all but the misrepresentation counts. Plaintiff countered with a motion for summary disposition on the Landlord-Tenant Act claim. The judge granted defendant's motions and denied plaintiff's motion. The parties proceeded to trial on plaintiff's misrepresentation claim and defendant's counterclaim for lost rent. The jury found that plaintiff had no cause of action for misrepresentation. Defendant was awarded $205 for his rent counterclaim plus $2,731 in costs and attorney fees. The circuit court affirmed on appeal.",
+      "structured_content": {
+        "paragraphs": [
+          "In July, plaintiff filed suit in district court for violations of the Landlord-Tenant and Consumer Protection Acts. MCL 554.601 et seq.; MSA 26.1138(1) et seq.; MCL 445.901; MSA 19.418(1) et seq. He also claimed conversion, misrepresentation and breach of the warranties of quiet use and enjoyment. Defendant counterclaimed for the balance of $205 in lost rent.",
+          "Defendant made two offers for entry of judgment pursuant to MCR 2.405. Plaintiff rejected both. Defendant then moved for summary disposition pursuant to MCR 2.116(C)(8) on all but the misrepresentation counts. Plaintiff countered with a motion for summary disposition on the Landlord-Tenant Act claim. The judge granted defendant's motions and denied plaintiff's motion. The parties proceeded to trial on plaintiff's misrepresentation claim and defendant's counterclaim for lost rent. The jury found that plaintiff had no cause of action for misrepresentation. Defendant was awarded $205 for his rent counterclaim plus $2,731 in costs and attorney fees. The circuit court affirmed on appeal."
+        ]
+      },
+      "metadata": {
+        "section_id": "part_i_facts",
+        "section_title": "Part I — Facts",
+        "unit_role": "child_subsection",
+        "opinion": "majority",
+        "author": "MARILYN KELLY, P.J."
+      }
+    }
+  ]
+}
