@@ -1,0 +1,141 @@
+{
+  "document_id": "hovanesian_v_nam_1995",
+  "units": [
+    {
+      "unit_id": "hovanesian_v_nam_1995_part_ii_landlord_tenant_act",
+      "document_id": "hovanesian_v_nam_1995",
+      "parent_unit_id": null,
+      "unit_type": "legal_analysis",
+      "title": "Hovanesian v. Nam — Part II — Landlord-Tenant Act",
+      "full_text": "We review summary disposition decisions de novo. Borman v State Farm Fire Casualty Co, 198 Mich. App. 675, 678; 499 N.W.2d 419 (1993). In this case, we find that the trial court erred in granting summary disposition to defendant on plaintiff's Landlord-Tenant Act claim. The language of the act is clear and unambiguous. Judicial construction is neither necessary nor permitted in order to conclude that reversal is required. Lorencz v Ford Motor Co, 439 Mich. 370, 376; 483 N.W.2d 844 (1992).\n\nUnder the Landlord-Tenant Act, a security deposit may be used solely (1) to reimburse a landlord for actual damages to a rental unit, (2) to pay for rent due under the lease, (3) to pay utility bills, or (4) to compensate the landlord for rent lost from a tenant's premature termination of a lease. MCL 554.607; MSA 26.1138(7).\n\nA landlord must satisfy certain requirements in order to retain a security deposit. If the tenant leaves a forwarding address within four days of terminating occupancy, the landlord must notify the tenant in writing of his intent to retain the deposit. He must provide an itemized list of damages or other obligations. MCL 554.609; MSA 26.1138(9). The landlord who fails to comply with the notice requirement waives his right to retain the deposit. MCL 554.610; MSA 26.1138(10).\n\nIt is undisputed that defendant notified plaintiff by phone. But he did not send plaintiff written notice of his intention to retain the security deposit or provide the written itemized list of damages or other obligations required by MCL 554.609; MSA 26.1138(9).\n\nFurthermore, the provisions in § 13 which permit the landlord to sue in certain circumstances are inapplicable here, because the landlord waived his right to the security deposit under § 10. MCL 554.613; MSA 26.1138(13).\n\nEven if that were not the case, defendant neglected to commence an action for a money judgment on the amount in controversy within forty-five days after plaintiff terminated his occupancy. The act makes failure to comply with the requirement \"a waiver of all claimed damages and makes [the landlord] liable to the tenant for double the amount of the security deposit retained.\" MCL 554.613(2); MSA 26.1138(13)(2).\n\nAlong with our conclusion that plaintiff must prevail on his Landlord-Tenant Act claim, we hold that the landlord retained his common law claims for damages or unpaid rent. Oak Park Village v Gorton, 128 Mich. App. 671, 679-680; 341 N.W.2d 788 (1983). Accordingly, while plaintiff was entitled to an award of twice the security deposit, defendant was entitled to the rent money he lost when obliged to rerent at a lower rate. The net result of such a calculation is an award of $470 to plaintiff, i.e. $1,350 (double the security deposit) less $880 (the lost rent).",
+      "structured_content": {
+        "paragraphs": [
+          "We review summary disposition decisions de novo. Borman v State Farm Fire Casualty Co, 198 Mich. App. 675, 678; 499 N.W.2d 419 (1993). In this case, we find that the trial court erred in granting summary disposition to defendant on plaintiff's Landlord-Tenant Act claim. The language of the act is clear and unambiguous. Judicial construction is neither necessary nor permitted in order to conclude that reversal is required. Lorencz v Ford Motor Co, 439 Mich. 370, 376; 483 N.W.2d 844 (1992).",
+          "Under the Landlord-Tenant Act, a security deposit may be used solely (1) to reimburse a landlord for actual damages to a rental unit, (2) to pay for rent due under the lease, (3) to pay utility bills, or (4) to compensate the landlord for rent lost from a tenant's premature termination of a lease. MCL 554.607; MSA 26.1138(7).",
+          "A landlord must satisfy certain requirements in order to retain a security deposit. If the tenant leaves a forwarding address within four days of terminating occupancy, the landlord must notify the tenant in writing of his intent to retain the deposit. He must provide an itemized list of damages or other obligations. MCL 554.609; MSA 26.1138(9). The landlord who fails to comply with the notice requirement waives his right to retain the deposit. MCL 554.610; MSA 26.1138(10).",
+          "It is undisputed that defendant notified plaintiff by phone. But he did not send plaintiff written notice of his intention to retain the security deposit or provide the written itemized list of damages or other obligations required by MCL 554.609; MSA 26.1138(9).",
+          "Furthermore, the provisions in § 13 which permit the landlord to sue in certain circumstances are inapplicable here, because the landlord waived his right to the security deposit under § 10. MCL 554.613; MSA 26.1138(13).",
+          "Even if that were not the case, defendant neglected to commence an action for a money judgment on the amount in controversy within forty-five days after plaintiff terminated his occupancy. The act makes failure to comply with the requirement \"a waiver of all claimed damages and makes [the landlord] liable to the tenant for double the amount of the security deposit retained.\" MCL 554.613(2); MSA 26.1138(13)(2).",
+          "Along with our conclusion that plaintiff must prevail on his Landlord-Tenant Act claim, we hold that the landlord retained his common law claims for damages or unpaid rent. Oak Park Village v Gorton, 128 Mich. App. 671, 679-680; 341 N.W.2d 788 (1983). Accordingly, while plaintiff was entitled to an award of twice the security deposit, defendant was entitled to the rent money he lost when obliged to rerent at a lower rate. The net result of such a calculation is an award of $470 to plaintiff, i.e. $1,350 (double the security deposit) less $880 (the lost rent)."
+        ]
+      },
+      "metadata": {
+        "section_id": "part_ii_landlord_tenant_act",
+        "section_title": "Part II — Landlord-Tenant Act",
+        "section_type": "legal_analysis",
+        "unit_role": "parent",
+        "derived_child_unit_ids": [
+          "hovanesian_v_nam_1995_part_ii_landlord_tenant_act_standard_of_review",
+          "hovanesian_v_nam_1995_part_ii_landlord_tenant_act_permitted_uses_of_security_deposit",
+          "hovanesian_v_nam_1995_part_ii_landlord_tenant_act_written_notice_requirement",
+          "hovanesian_v_nam_1995_part_ii_landlord_tenant_act_statutory_waiver_and_45_day_deadline",
+          "hovanesian_v_nam_1995_part_ii_landlord_tenant_act_common_law_claims_and_damages"
+        ],
+        "opinion": "majority",
+        "author": "MARILYN KELLY, P.J."
+      }
+    },
+    {
+      "unit_id": "hovanesian_v_nam_1995_part_ii_landlord_tenant_act_standard_of_review",
+      "document_id": "hovanesian_v_nam_1995",
+      "parent_unit_id": "hovanesian_v_nam_1995_part_ii_landlord_tenant_act",
+      "unit_type": "legal_analysis_subsection",
+      "title": "Hovanesian v. Nam — Part II — Standard of Review",
+      "full_text": "We review summary disposition decisions de novo. Borman v State Farm Fire Casualty Co, 198 Mich. App. 675, 678; 499 N.W.2d 419 (1993). In this case, we find that the trial court erred in granting summary disposition to defendant on plaintiff's Landlord-Tenant Act claim. The language of the act is clear and unambiguous. Judicial construction is neither necessary nor permitted in order to conclude that reversal is required. Lorencz v Ford Motor Co, 439 Mich. 370, 376; 483 N.W.2d 844 (1992).",
+      "structured_content": {
+        "paragraphs": [
+          "We review summary disposition decisions de novo. Borman v State Farm Fire Casualty Co, 198 Mich. App. 675, 678; 499 N.W.2d 419 (1993). In this case, we find that the trial court erred in granting summary disposition to defendant on plaintiff's Landlord-Tenant Act claim. The language of the act is clear and unambiguous. Judicial construction is neither necessary nor permitted in order to conclude that reversal is required. Lorencz v Ford Motor Co, 439 Mich. 370, 376; 483 N.W.2d 844 (1992)."
+        ]
+      },
+      "metadata": {
+        "section_id": "part_ii_landlord_tenant_act",
+        "section_title": "Part II — Landlord-Tenant Act",
+        "unit_role": "child_subsection",
+        "opinion": "majority",
+        "author": "MARILYN KELLY, P.J."
+      }
+    },
+    {
+      "unit_id": "hovanesian_v_nam_1995_part_ii_landlord_tenant_act_permitted_uses_of_security_deposit",
+      "document_id": "hovanesian_v_nam_1995",
+      "parent_unit_id": "hovanesian_v_nam_1995_part_ii_landlord_tenant_act",
+      "unit_type": "legal_analysis_subsection",
+      "title": "Hovanesian v. Nam — Part II — Permitted Uses of Security Deposit",
+      "full_text": "Under the Landlord-Tenant Act, a security deposit may be used solely (1) to reimburse a landlord for actual damages to a rental unit, (2) to pay for rent due under the lease, (3) to pay utility bills, or (4) to compensate the landlord for rent lost from a tenant's premature termination of a lease. MCL 554.607; MSA 26.1138(7).",
+      "structured_content": {
+        "paragraphs": [
+          "Under the Landlord-Tenant Act, a security deposit may be used solely (1) to reimburse a landlord for actual damages to a rental unit, (2) to pay for rent due under the lease, (3) to pay utility bills, or (4) to compensate the landlord for rent lost from a tenant's premature termination of a lease. MCL 554.607; MSA 26.1138(7)."
+        ]
+      },
+      "metadata": {
+        "section_id": "part_ii_landlord_tenant_act",
+        "section_title": "Part II — Landlord-Tenant Act",
+        "unit_role": "child_subsection",
+        "opinion": "majority",
+        "author": "MARILYN KELLY, P.J."
+      }
+    },
+    {
+      "unit_id": "hovanesian_v_nam_1995_part_ii_landlord_tenant_act_written_notice_requirement",
+      "document_id": "hovanesian_v_nam_1995",
+      "parent_unit_id": "hovanesian_v_nam_1995_part_ii_landlord_tenant_act",
+      "unit_type": "legal_analysis_subsection",
+      "title": "Hovanesian v. Nam — Part II — Written Notice Requirement",
+      "full_text": "A landlord must satisfy certain requirements in order to retain a security deposit. If the tenant leaves a forwarding address within four days of terminating occupancy, the landlord must notify the tenant in writing of his intent to retain the deposit. He must provide an itemized list of damages or other obligations. MCL 554.609; MSA 26.1138(9). The landlord who fails to comply with the notice requirement waives his right to retain the deposit. MCL 554.610; MSA 26.1138(10).\n\nIt is undisputed that defendant notified plaintiff by phone. But he did not send plaintiff written notice of his intention to retain the security deposit or provide the written itemized list of damages or other obligations required by MCL 554.609; MSA 26.1138(9).",
+      "structured_content": {
+        "paragraphs": [
+          "A landlord must satisfy certain requirements in order to retain a security deposit. If the tenant leaves a forwarding address within four days of terminating occupancy, the landlord must notify the tenant in writing of his intent to retain the deposit. He must provide an itemized list of damages or other obligations. MCL 554.609; MSA 26.1138(9). The landlord who fails to comply with the notice requirement waives his right to retain the deposit. MCL 554.610; MSA 26.1138(10).",
+          "It is undisputed that defendant notified plaintiff by phone. But he did not send plaintiff written notice of his intention to retain the security deposit or provide the written itemized list of damages or other obligations required by MCL 554.609; MSA 26.1138(9)."
+        ]
+      },
+      "metadata": {
+        "section_id": "part_ii_landlord_tenant_act",
+        "section_title": "Part II — Landlord-Tenant Act",
+        "unit_role": "child_subsection",
+        "opinion": "majority",
+        "author": "MARILYN KELLY, P.J."
+      }
+    },
+    {
+      "unit_id": "hovanesian_v_nam_1995_part_ii_landlord_tenant_act_statutory_waiver_and_45_day_deadline",
+      "document_id": "hovanesian_v_nam_1995",
+      "parent_unit_id": "hovanesian_v_nam_1995_part_ii_landlord_tenant_act",
+      "unit_type": "legal_analysis_subsection",
+      "title": "Hovanesian v. Nam — Part II — Statutory Waiver and 45-Day Deadline",
+      "full_text": "Furthermore, the provisions in § 13 which permit the landlord to sue in certain circumstances are inapplicable here, because the landlord waived his right to the security deposit under § 10. MCL 554.613; MSA 26.1138(13).\n\nEven if that were not the case, defendant neglected to commence an action for a money judgment on the amount in controversy within forty-five days after plaintiff terminated his occupancy. The act makes failure to comply with the requirement \"a waiver of all claimed damages and makes [the landlord] liable to the tenant for double the amount of the security deposit retained.\" MCL 554.613(2); MSA 26.1138(13)(2).",
+      "structured_content": {
+        "paragraphs": [
+          "Furthermore, the provisions in § 13 which permit the landlord to sue in certain circumstances are inapplicable here, because the landlord waived his right to the security deposit under § 10. MCL 554.613; MSA 26.1138(13).",
+          "Even if that were not the case, defendant neglected to commence an action for a money judgment on the amount in controversy within forty-five days after plaintiff terminated his occupancy. The act makes failure to comply with the requirement \"a waiver of all claimed damages and makes [the landlord] liable to the tenant for double the amount of the security deposit retained.\" MCL 554.613(2); MSA 26.1138(13)(2)."
+        ]
+      },
+      "metadata": {
+        "section_id": "part_ii_landlord_tenant_act",
+        "section_title": "Part II — Landlord-Tenant Act",
+        "unit_role": "child_subsection",
+        "opinion": "majority",
+        "author": "MARILYN KELLY, P.J."
+      }
+    },
+    {
+      "unit_id": "hovanesian_v_nam_1995_part_ii_landlord_tenant_act_common_law_claims_and_damages",
+      "document_id": "hovanesian_v_nam_1995",
+      "parent_unit_id": "hovanesian_v_nam_1995_part_ii_landlord_tenant_act",
+      "unit_type": "legal_analysis_subsection",
+      "title": "Hovanesian v. Nam — Part II — Common-Law Claims and Damages",
+      "full_text": "Along with our conclusion that plaintiff must prevail on his Landlord-Tenant Act claim, we hold that the landlord retained his common law claims for damages or unpaid rent. Oak Park Village v Gorton, 128 Mich. App. 671, 679-680; 341 N.W.2d 788 (1983). Accordingly, while plaintiff was entitled to an award of twice the security deposit, defendant was entitled to the rent money he lost when obliged to rerent at a lower rate. The net result of such a calculation is an award of $470 to plaintiff, i.e. $1,350 (double the security deposit) less $880 (the lost rent).",
+      "structured_content": {
+        "paragraphs": [
+          "Along with our conclusion that plaintiff must prevail on his Landlord-Tenant Act claim, we hold that the landlord retained his common law claims for damages or unpaid rent. Oak Park Village v Gorton, 128 Mich. App. 671, 679-680; 341 N.W.2d 788 (1983). Accordingly, while plaintiff was entitled to an award of twice the security deposit, defendant was entitled to the rent money he lost when obliged to rerent at a lower rate. The net result of such a calculation is an award of $470 to plaintiff, i.e. $1,350 (double the security deposit) less $880 (the lost rent)."
+        ]
+      },
+      "metadata": {
+        "section_id": "part_ii_landlord_tenant_act",
+        "section_title": "Part II — Landlord-Tenant Act",
+        "unit_role": "child_subsection",
+        "opinion": "majority",
+        "author": "MARILYN KELLY, P.J."
+      }
+    }
+  ]
+}
