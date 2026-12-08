@@ -1,0 +1,146 @@
+# Retrieval Failure Patterns — Grant v. Detroit Association of Women's Clubs (1993)
+
+Document ID: `grant_v_detroit_association_womens_clubs_1993`
+
+## Purpose and scope
+
+This file records potential retrieval failures arising from the way the opinion was divided into units. These are structural risks to test, not confirmed retrieval failures. No observed retrieval-testing failures have been recorded.
+
+The guide covers the Introduction and Facts, the majority opinion (Parts III and IV), the dissent (Parts I and II), and the majority and dissent footnotes. It does not treat source anomalies, metadata omissions, or ordinary legal complexity as retrieval failures unless they cause a demonstrated retrieval problem.
+
+## Potential structural retrieval risks
+
+### 1. Introduction and Facts: issue and holding separated from the factual and procedural context
+
+- **Potential failure:** The issue-and-holding child may be retrieved without the employment arrangement, lockout circumstances, or procedural history needed to understand why the case arose.
+- **Test question:** What was the dispute about, how did Grant's employment arrangement relate to her occupancy, and how did the case reach the Michigan Supreme Court?
+- **Failure mode:** An answer repeats the broad issue or holding but omits the facts that frame the landlord-tenant question.
+- **Mitigation:** For case-background questions, retrieve the Introduction and Facts parent or combine the issue-and-holding child with the employment-arrangement-and-lockout and procedural-history children. Retrieve the relevant footnotes [1]–[3] when their details matter.
+
+### 2. Majority Part III: earlier Michigan cases separated from the majority's ultimate reasoning
+
+- **Potential failure:** The earlier-Michigan-cases child may be retrieved without the later analysis explaining rent as services, purpose of occupancy, and the landlord-tenant distinction.
+- **Test question:** How did the majority use prior Michigan cases to determine whether an employment arrangement could create a landlord-tenant relationship?
+- **Failure mode:** The answer lists precedent without explaining how the majority synthesized it or applied the governing distinction.
+- **Mitigation:** Retrieve the Part III parent or combine the earlier-Michigan-cases child with the rent-as-services-and-supporting-authority and purpose-of-occupancy-and-landlord-tenant-distinction children.
+
+### 3. Majority Part III: rent-as-services analysis separated from its cited authorities
+
+- **Potential failure:** The rent-as-services-and-supporting-authority child may be retrieved without one or more of footnotes [4], [5], or [6], which supply cited authorities associated with the discussion.
+- **Test question:** What authority supported the majority's treatment of services as rent or consideration in evaluating the relationship?
+- **Failure mode:** The answer gives an incomplete account of the authorities or treats the main-text discussion as self-contained when a cited footnote supplies relevant support.
+- **Mitigation:** Follow the footnote markers in the retrieved child and retrieve majority footnotes [4]–[6] when the question asks for the authorities, supporting rationale, or precise citation context.
+
+### 4. Majority Part III: purpose-of-occupancy distinction separated from the broader analysis
+
+- **Potential failure:** The purpose-of-occupancy-and-landlord-tenant-distinction child may be retrieved without the earlier discussion of services as rent or the later application to Grant's employment arrangement.
+- **Test question:** Why did the majority consider the purpose of occupancy important to distinguishing a landlord-tenant relationship from an employment arrangement?
+- **Failure mode:** The answer states the distinction abstractly but does not explain how it fits into the majority's full analysis.
+- **Mitigation:** Retrieve the Part III parent or pair this child with the rent-as-services-and-supporting-authority and application-to-grants-employment-arrangement children. Retrieve majority footnote [7] when its cited support is relevant.
+
+### 5. Majority Part III: application to Grant separated from the legal framework
+
+- **Potential failure:** The application-to-grants-employment-arrangement child may be retrieved without the preceding framework concerning rent as services and the purpose of occupancy.
+- **Test question:** How did the majority apply its landlord-tenant analysis to Grant's employment and occupancy arrangement?
+- **Failure mode:** The answer reports the case-specific conclusion without explaining the legal criteria that led to it.
+- **Mitigation:** Retrieve the relevant Part III framework children alongside the application child. Retrieve majority footnotes [8] and [9] when the question depends on their supporting material.
+
+### 6. Majority Part III: public-policy discussion separated from the statutory and doctrinal analysis
+
+- **Potential failure:** The public-policy-and-anti-lockout-law child may be retrieved alone, making the policy discussion appear to be the entire basis for the majority's decision.
+- **Test question:** What role did public policy and the anti-lockout law play in the majority's reasoning, and how did that discussion relate to the preceding landlord-tenant analysis?
+- **Failure mode:** The answer overstates the policy discussion or fails to distinguish it from the majority's analysis of the relationship's essential characteristics.
+- **Mitigation:** Retrieve the Part III parent or combine this child with the earlier framework and application children. Retrieve majority footnote [10] if the statutory language reproduced there is relevant; for the current statutory text, also retrieve the primary-law MCL 600.2918 unit rather than relying on the opinion's footnote.
+
+### 7. Majority Part IV: holding and remand separated from the reasoning in Part III
+
+- **Potential failure:** The holding-and-remand child may be retrieved without the majority's substantive analysis in Part III.
+- **Test question:** Why did the Supreme Court conclude that summary disposition was improper, and what issue was to be considered on remand?
+- **Failure mode:** The answer states that the case was reversed and remanded but cannot explain the basis for that result or the scope of remand.
+- **Mitigation:** Retrieve Part III's application and legal-framework children together with the Part IV holding-and-remand child, or retrieve both parent units.
+
+### 8. Majority Part IV: formal disposition separated from the operative holding
+
+- **Potential failure:** The short disposition child (`Reversed and remanded.`) may be retrieved without the preceding paragraph specifying the reason and remand issue.
+- **Test question:** What did the Court actually decide and what was left for the lower court?
+- **Failure mode:** The answer provides only the formal disposition and omits the operative explanation and remand scope.
+- **Mitigation:** For questions beyond the bare result, retrieve the Part IV parent or combine the disposition child with the holding-and-remand child.
+
+### 9. Majority Part IV: concurrence treated as part of the majority's reasoning
+
+- **Potential failure:** The concurrence child may be retrieved alongside the holding without the system recognizing that it records who concurred, not a separate explanation of the Court's rationale.
+- **Test question:** Who concurred in the majority opinion, and does the concurrence paragraph add separate reasoning?
+- **Failure mode:** The answer attributes reasoning to the concurring justices that is not present in the concurrence unit.
+- **Mitigation:** Treat the concurrence child as a record of judicial alignment only. Retrieve the majority's substantive reasoning from Part III and the holding from Part IV.
+
+### 10. Dissent Part I: dissenting general rule separated from its precedent and application
+
+- **Potential failure:** The dissenting-position-and-general-rule child may be retrieved without the Michigan precedent, Anderson example, application to Grant, or treatment of contrary authority.
+- **Test question:** What was the dissent's central reason for concluding that Grant was not a tenant, and how did it support that position?
+- **Failure mode:** The answer reduces the dissent to its opening proposition without the doctrinal support or case-specific analysis.
+- **Mitigation:** Retrieve the Part I parent or combine the general-rule child with the Michigan-precedent-and-distinction, Anderson-example, application-to-Grant, and distinguishing-contrary-authority children.
+
+### 11. Dissent Part I: cited footnotes omitted from the landlord-tenant distinction and application
+
+- **Potential failure:** Footnotes [1] and [2] are associated with the Michigan-precedent-and-distinction child; footnotes [3] and [4] are associated with the application-to-Grant child. Retrieving only the main-text child may omit supporting or qualifying material.
+- **Test question:** What authorities or additional material did the dissent cite when distinguishing landlord-tenant status and applying its view to Grant?
+- **Failure mode:** The answer gives an incomplete account of the dissent's cited support.
+- **Mitigation:** Follow the markers and retrieve dissent footnotes [1]–[4] when the question asks about the dissent's authorities or the details supplied by those notes.
+
+### 12. Dissent Part II: subsection (1) statutory rule separated from the dissent's interpretation of force
+
+- **Potential failure:** The subsection-1-statutory-rule-and-deroshia child may be retrieved without the meaning-of-force child, which develops the dissent's interpretation and includes the quotation from Shaw v. Hoffman.
+- **Test question:** How did the dissent interpret the force requirement under subsection (1), and how did it use Deroshia and Shaw?
+- **Failure mode:** The answer states the statutory framework but omits the dissent's interpretation of the key term.
+- **Mitigation:** Retrieve both subsection (1) children or the Part II parent. Retrieve dissent footnotes [5]–[7] when their cited or reproduced material is relevant.
+
+### 13. Dissent Part II: force analysis separated from the lock-change discussion and Patterson
+
+- **Potential failure:** The meaning-of-force child and the lock-changes-and-Patterson child may be retrieved separately, even though the dissent's application depends on connecting its interpretation of force to the lock-changing circumstances and Patterson discussion.
+- **Test question:** Why did the dissent consider the lock changes relevant to the force requirement, and how did it use Patterson v. Dombrowski?
+- **Failure mode:** The answer discusses the general meaning of force or the lock changes in isolation, missing the dissent's complete reasoning.
+- **Mitigation:** Retrieve both children together or retrieve the Part II parent. Retrieve dissent footnote [8] when the Patterson discussion or its supporting citation is material.
+
+### 14. Dissent Part II: subsection (2) tenant requirement separated from the broader dissent
+
+- **Potential failure:** The subsection-2-tenant-requirement child may be retrieved without the dissent's broader position and its separate subsection (1) analysis.
+- **Test question:** How did the dissent address the tenant requirement under subsection (2), and how did that argument fit with its position under subsection (1)?
+- **Failure mode:** The answer conflates the two statutory subsections or presents the subsection (2) discussion as the dissent's complete analysis.
+- **Mitigation:** Retrieve the subsection-2 child together with the dissenting-position-and-claims child and the relevant subsection (1) children. Retrieve dissent footnote [9] when its cited material is relevant.
+
+### 15. Dissent Part II: conclusion and concurrence details separated from the substantive dissent
+
+- **Potential failure:** The conclusion-and-concurrence child may be retrieved without the preceding statutory analysis, or the concurrence information may be mistaken for part of the substantive reasoning.
+- **Test question:** What result did the dissent advocate, and which justices joined or concurred in the relevant opinion?
+- **Failure mode:** The answer reports the dissent's conclusion without its basis or misattributes the concurrence statement.
+- **Mitigation:** Retrieve the Part II parent for questions about the dissent's reasoning. Treat the concurrence statement as judicial-alignment information, not as additional substantive analysis.
+
+### 16. Majority and dissent footnotes: opinion-specific references and competing reasoning
+
+- **Potential failure:** A footnote may be retrieved without identifying whether it belongs to the majority or dissent, or without retrieving the main-text passage it annotates.
+- **Test question:** Is a cited proposition part of the majority's reasoning or the dissent's reasoning, and what passage does the footnote support?
+- **Failure mode:** The answer mixes authorities or propositions from opposing opinions, or treats a footnote as an independent holding.
+- **Mitigation:** Preserve the `opinion` and `author` metadata when retrieving footnotes. Follow each footnote's `referenced_in` link and retrieve the linked main-text child. Keep majority and dissent footnotes distinct.
+
+### 17. Footnotes reproducing MCL 600.2918: historical or opinion-quoted text mistaken for current primary law
+
+- **Potential failure:** Majority footnote [10] and dissent footnote [5], as well as historical statutory material in dissent footnotes [7] and [8], may be retrieved as though they were the current authoritative statutory text.
+- **Test question:** What does the current version of MCL 600.2918 provide, as distinct from the statutory language quoted or discussed in Grant?
+- **Failure mode:** The answer relies on a historical or opinion-reproduced statutory passage without checking the current primary source.
+- **Mitigation:** Use the footnotes to understand what the justices quoted or discussed at the time. For current statutory questions, retrieve the primary-law unit for MCL 600.2918 and distinguish current text from historical quotations in the opinion.
+
+## Retrieval-testing procedure
+
+1. Convert each test question above into a retrieval test.
+2. Inspect the actual returned units, including parent/child relationships and footnote references.
+3. Record a pattern as an **observed failure** only when the retrieved context is insufficient and that insufficiency causes an incorrect, incomplete, or unsupported answer.
+4. Identify the source of the failure:
+   - unit boundary or chunking;
+   - retrieval ranking or query formulation;
+   - footnote or cross-reference resolution;
+   - context assembly;
+   - answer-generation or attribution error.
+5. Apply the corresponding fix: retrieve parent or sibling units, follow footnote links, improve retrieval queries/ranking, assemble required context, or correct answer-generation instructions.
+6. Update this file with the test, the actual retrieved units, the observed failure, and the verified fix.
+
+Do not label a potential risk as an observed failure until it has been reproduced in retrieval testing. Do not treat a source anomaly, missing metadata field, or legal complexity by itself as a chunking/retrieval failure.
