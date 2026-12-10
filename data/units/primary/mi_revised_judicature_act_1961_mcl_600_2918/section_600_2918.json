@@ -472,7 +472,14 @@
       },
       "metadata": {
         "unit_role": "child_subsection",
-        "subsection": "(4)"
+        "subsection": "(4)",
+        "references": [
+          {
+            "reference_type": "statutory_subsection",
+            "document_id": "mi_revised_judicature_act_1961_mcl_600_2918",
+            "unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_3_d"
+          }
+        ]
       }
     },
     {
