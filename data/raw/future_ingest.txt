@@ -1,0 +1,45 @@
+# Future Legal Documents to Ingest
+
+## 1. Primary Sources
+
+### Statutes
+
+- [ ] **MCL 600.5714 — Summary Proceedings to Recover Possession of Premises**
+  - Document: Revised Judicature Act of 1961
+  - Relevant provision: MCL 600.5714(1)(f)
+  - Scope: Ingest the entire section, not just subsection (1)(f).
+  - Official source: https://legislature.mi.gov/Laws/MCL?objectName=MCL-600-5714
+
+### Court Rules
+
+- [ ] **MCR 4.201 — Summary Proceedings to Recover Possession of Premises**
+  - Document: Michigan Court Rules, Chapter 4
+  - Relevant provision: Rule 4.201
+  - Scope: Ingest the complete rule, including its subrules.
+  - Official source: https://www.courts.michigan.gov/4a8b0d/siteassets/rules-instructions-administrative-orders/michigan-court-rules/michigan-court-rules.pdf
+
+## 2. Judicial Sources
+
+*No additional documents currently recommended.*
+
+## 3. Explanatory Sources
+
+*No additional documents currently recommended.*
+
+---
+
+## Current Ingestion Summary
+
+| Category | Documents to ingest |
+|---|---:|
+| Primary — Statutes | 1 |
+| Primary — Court Rules | 1 |
+| Judicial | 0 |
+| Explanatory | 0 |
+| **Total** | **2** |
+
+## Notes
+
+- MCL 600.5714 and MCR 4.201 are separate legal authorities. The former is a statute; the latter is a court rule.
+- The Michigan Landlord-Tenant Relationships Act (1972 PA 348), including MCL 554.601(d) and MCL 554.603–554.614, has already been ingested. References from Questions 13–23 to those provisions do not require additional documents.
+- Add future recommendations to the appropriate category and provide an official source link.
