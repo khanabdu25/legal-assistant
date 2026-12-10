@@ -2,6 +2,11 @@
 
 CHANGELOG:
 
+DEC 10th, 2026:
+- Found a major error that the AI made during unit generation for one of the documents which is that it made all the parent unit id's the same, losing the hierarchy of the document completely. For example subsection 3d did not reference subsection 3 (local parent) but rather the document as a whole.
+- I suspect it did this for efficiency reasons while generating a lot of units. I am glad I caught this.
+- This checking came as an extension of the footnote linking check that I embarked on earlier.
+
 DEC 5th, 2026:
 - Got the idea of maintaining a "failure patterns" doc (simple text file) that stores all the possible failure points given this document's unique chunking structure (as it varies for document). This ensures that testing is easier as you don't have to do a massive rescan again at the time of testing to refamiliarize yourself with the content and style of the document.
 - Starting to take footnote linking seriously - in the metadata of the footnote unit object, listing all of the units in which it is referenced.
