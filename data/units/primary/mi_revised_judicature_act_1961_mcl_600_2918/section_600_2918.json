@@ -212,7 +212,7 @@
     {
       "unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_2_a",
       "document_id": "mi_revised_judicature_act_1961_mcl_600_2918",
-      "parent_unit_id": "mi_revised_judicature_act_1961_mcl_600_2918",
+      "parent_unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_2",
       "unit_type": "statutory_subdivision",
       "title": "MCL 600.2918(2)(a) — Use of force or threat of force",
       "full_text": "(a) Use of force or threat of force.",
@@ -230,7 +230,7 @@
     {
       "unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_2_b",
       "document_id": "mi_revised_judicature_act_1961_mcl_600_2918",
-      "parent_unit_id": "mi_revised_judicature_act_1961_mcl_600_2918",
+      "parent_unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_2",
       "unit_type": "statutory_subdivision",
       "title": "MCL 600.2918(2)(b) — Removal, retention, or destruction of personal property",
       "full_text": "(b) Removal, retention, or destruction of personal property of the possessor.",
@@ -248,7 +248,7 @@
     {
       "unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_2_c",
       "document_id": "mi_revised_judicature_act_1961_mcl_600_2918",
-      "parent_unit_id": "mi_revised_judicature_act_1961_mcl_600_2918",
+      "parent_unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_2",
       "unit_type": "statutory_subdivision",
       "title": "MCL 600.2918(2)(c) — Changing, altering, or adding locks or security devices",
       "full_text": "(c) Changing, altering, or adding to the locks or other security devices on the property without immediately providing keys or other unlocking devices to the person in possession.",
@@ -266,7 +266,7 @@
     {
       "unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_2_d",
       "document_id": "mi_revised_judicature_act_1961_mcl_600_2918",
-      "parent_unit_id": "mi_revised_judicature_act_1961_mcl_600_2918",
+      "parent_unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_2",
       "unit_type": "statutory_subdivision",
       "title": "MCL 600.2918(2)(d) — Boarding of premises",
       "full_text": "(d) Boarding of the premises that prevents or deters entry.",
@@ -284,7 +284,7 @@
     {
       "unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_2_e",
       "document_id": "mi_revised_judicature_act_1961_mcl_600_2918",
-      "parent_unit_id": "mi_revised_judicature_act_1961_mcl_600_2918",
+      "parent_unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_2",
       "unit_type": "statutory_subdivision",
       "title": "MCL 600.2918(2)(e) — Removal of doors, windows, or locks",
       "full_text": "(e) Removal of doors, windows, or locks.",
@@ -302,7 +302,7 @@
     {
       "unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_2_f",
       "document_id": "mi_revised_judicature_act_1961_mcl_600_2918",
-      "parent_unit_id": "mi_revised_judicature_act_1961_mcl_600_2918",
+      "parent_unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_2",
       "unit_type": "statutory_subdivision",
       "title": "MCL 600.2918(2)(f) — Termination or interruption of essential services",
       "full_text": "(f) Causing, by action or omission, the termination or interruption of a service procured by the tenant or that the landlord is under an existing duty to furnish, which service is so essential that its termination or interruption would constitute constructive eviction, including heat, running water, hot water, electric, or gas service.",
@@ -320,7 +320,7 @@
     {
       "unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_2_g",
       "document_id": "mi_revised_judicature_act_1961_mcl_600_2918",
-      "parent_unit_id": "mi_revised_judicature_act_1961_mcl_600_2918",
+      "parent_unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_2",
       "unit_type": "statutory_subdivision",
       "title": "MCL 600.2918(2)(g) — Introduction of noise, odor, or other nuisance",
       "full_text": "(g) Introduction of noise, odor, or other nuisance.",
@@ -354,7 +354,7 @@
     {
       "unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_3_a",
       "document_id": "mi_revised_judicature_act_1961_mcl_600_2918",
-      "parent_unit_id": "mi_revised_judicature_act_1961_mcl_600_2918",
+      "parent_unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_3",
       "unit_type": "statutory_subdivision",
       "title": "MCL 600.2918(3)(a) — Action pursuant to court order",
       "full_text": "(a) The owner acts pursuant to court order.",
@@ -372,7 +372,7 @@
     {
       "unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_3_b",
       "document_id": "mi_revised_judicature_act_1961_mcl_600_2918",
-      "parent_unit_id": "mi_revised_judicature_act_1961_mcl_600_2918",
+      "parent_unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_3",
       "unit_type": "statutory_subdivision",
       "title": "MCL 600.2918(3)(b) — Temporary interference for repairs or inspection",
       "full_text": "(b) The owner interferes temporarily with possession only as necessary to make needed repairs or inspection and only as provided by law.",
@@ -390,7 +390,7 @@
     {
       "unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_3_c",
       "document_id": "mi_revised_judicature_act_1961_mcl_600_2918",
-      "parent_unit_id": "mi_revised_judicature_act_1961_mcl_600_2918",
+      "parent_unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_3",
       "unit_type": "statutory_subdivision",
       "title": "MCL 600.2918(3)(c) — Good-faith belief of abandonment",
       "full_text": "(c) The owner, or a court officer appointed by or a bailiff of the court that issued the court order or the sheriff or a deputy sheriff of the county in which the court is located, believes in good faith that the tenant has abandoned the premises, and after diligent inquiry has reason to believe the tenant does not intend to return, and current rent is not paid.",
@@ -408,7 +408,7 @@
     {
       "unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_3_d",
       "document_id": "mi_revised_judicature_act_1961_mcl_600_2918",
-      "parent_unit_id": "mi_revised_judicature_act_1961_mcl_600_2918",
+      "parent_unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_3",
       "unit_type": "statutory_subdivision",
       "title": "MCL 600.2918(3)(d) — Reentry following tenant's death",
       "full_text": "(d) All of the following requirements are met:\n\n(i) The owner informed the tenant in writing of the tenant's option to provide contact information for an authorized person the owner could contact in the event of the tenant's death. The owner is not responsible for incorrect contact information provided by the tenant or for the tenant's failure to provide contact information.\n\n(ii) Current rent has not been paid.\n\n(iii) The owner believes in good faith that the tenant has been deceased for at least 18 days and that there is not a surviving tenant.\n\n(iv) After the requirements of subparagraph (iii) are met and not less than 10 days before the owner reenters to take possession of the premises and dispose of its contents, each of the following occurs:\n\n(A) If the tenant provided contact information under subparagraph (i), the owner makes a reasonable attempt to contact the authorized person using the contact information provided and to request him or her to open a probate estate for the tenant within 28 days after the tenant's death. The owner is not responsible for the authorized person's failure to respond to the notification before the owner's reentry into the premises.\n\n(B) The owner places on the door of the premises a notice indicating the owner's intent to reenter, take possession of the premises, and dispose of its contents after 10 days have elapsed.\n\n(C) The owner notifies the public administrator for the county where the premises are located or, if none, the state public administrator that the owner believes that the tenant is deceased and intends to reenter to take possession of the premises and dispose of its contents if a probate estate is not opened. On request by the public administrator before the 10-day period under this subparagraph has elapsed and presentation to the owner of proper credentials and identification, the owner shall give the public administrator access to the premises.\n\n(v) A probate estate has not been opened for the deceased tenant by the public administrator, authorized contact person, or any other person in the county in which the premises are located and the owner has not been notified in writing of the existence of a probate estate opened in another county and of the name and address of the personal representative.",
