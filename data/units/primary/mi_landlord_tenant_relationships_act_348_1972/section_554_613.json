@@ -77,7 +77,7 @@
     {
       "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_613_1a",
       "document_id": "mi_landlord_tenant_relationships_act_348_1972",
-      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_613",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_613_1",
       "unit_type": "statute_subsection",
       "title": "MCL 554.613(1)(a) — Failure to provide forwarding address",
       "full_text": "(a) The tenant has failed to provide a forwarding address as required by section 11.",
@@ -96,7 +96,7 @@
     {
       "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_613_1b",
       "document_id": "mi_landlord_tenant_relationships_act_348_1972",
-      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_613",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_613_1",
       "unit_type": "statute_subsection",
       "title": "MCL 554.613(1)(b) — Failure to respond to notice of damages",
       "full_text": "(b) The tenant has failed to respond to the notice of damages as required by section 12.",
@@ -115,7 +115,7 @@
     {
       "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_613_1c",
       "document_id": "mi_landlord_tenant_relationships_act_348_1972",
-      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_613",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_613_1",
       "unit_type": "statute_subsection",
       "title": "MCL 554.613(1)(c) — Written agreement on disposition of deposit",
       "full_text": "(c) The parties have agreed in writing to the disposition of the balance of the deposit claimed by the landlord.",
@@ -134,7 +134,7 @@
     {
       "unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_613_1d",
       "document_id": "mi_landlord_tenant_relationships_act_348_1972",
-      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_613",
+      "parent_unit_id": "mi_landlord_tenant_relationships_act_348_1972_554_613_1",
       "unit_type": "statute_subsection",
       "title": "MCL 554.613(1)(d) — Accrued and unpaid rent",
       "full_text": "(d) The amount claimed is entirely based upon accrued and unpaid rent equal to the actual rent for any full rental period or portion thereof during which the tenant has had actual or constructive possession of the premises.",
