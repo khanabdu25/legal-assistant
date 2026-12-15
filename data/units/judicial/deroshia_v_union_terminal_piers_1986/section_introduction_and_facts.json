@@ -33,7 +33,19 @@
       "metadata": {
         "unit_role": "standalone",
         "section_id": "introduction_and_facts",
-        "heading": "Introduction and Facts"
+        "heading": "Introduction and Facts",
+        "references": [
+          {
+            "reference_type": "statutory_subsection",
+            "document_id": "mi_revised_judicature_act_1961_mcl_600_2918",
+            "unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_2"
+          },
+          {
+            "reference_type": "statutory_subdivision",
+            "document_id": "mi_revised_judicature_act_1961_mcl_600_2918",
+            "unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_2_c"
+          }
+        ]
       }
     }
   ]
