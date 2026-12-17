@@ -114,7 +114,21 @@
       "metadata": {
         "unit_role": "child_subsection",
         "section_id": "part_i_judicial_process_and_holding",
-        "heading": "I — Judicial Process and Holding"
+        "heading": "I — Judicial Process and Holding",
+        "references": [
+          {
+            "reference_type": "statutory_subsection",
+            "relationship": "applies",
+            "document_id": "mi_revised_judicature_act_1961_mcl_600_2918",
+            "unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_1"
+          },
+          {
+            "reference_type": "statutory_subsection",
+            "relationship": "interprets",
+            "document_id": "mi_revised_judicature_act_1961_mcl_600_2918",
+            "unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_2"
+          }
+        ]
       }
     }
   ]
