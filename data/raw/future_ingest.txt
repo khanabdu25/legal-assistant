@@ -8,23 +8,54 @@
   - Document: Revised Judicature Act of 1961
   - Relevant provision: MCL 600.5714(1)(f)
   - Scope: Ingest the entire section, not just subsection (1)(f).
+  - Benefiting unit:
+    `mi_revised_judicature_act_1961_mcl_600_2918_subsection_6`
   - Official source: https://legislature.mi.gov/Laws/MCL?objectName=MCL-600-5714
+
+- [ ] **MCL 600.5735 — Summons; Hearing**
+  - Document: Revised Judicature Act of 1961, Chapter 57
+  - Scope: Ingest the entire section.
+  - Benefiting unit:
+    `deroshia_v_union_terminal_piers_1986_part_i_judicial_process_and_holding`
+  - Official source: https://www.legislature.mi.gov/Laws/MCL?objectName=MCL-600-5735
+
+- [ ] **MCL 600.5750 — Summary Proceedings Not Exclusive of Other Remedies; Merging or Barring of Claims; Damages**
+  - Document: Revised Judicature Act of 1961, Chapter 57
+  - Scope: Ingest the entire section.
+  - Benefiting unit:
+    `deroshia_v_union_terminal_piers_1986_part_i_judicial_process_and_holding`
+  - Official source: https://legislature.mi.gov/Laws/MCL?objectName=MCL-600-5750
 
 ### Court Rules
 
 - [ ] **MCR 4.201 — Summary Proceedings to Recover Possession of Premises**
   - Document: Michigan Court Rules, Chapter 4
-  - Relevant provision: Rule 4.201
   - Scope: Ingest the complete rule, including its subrules.
-  - Official source: https://www.courts.michigan.gov/4a8b0d/siteassets/rules-instructions-administrative-orders/michigan-court-rules/michigan-court-rules.pdf
+  - Benefiting unit:
+    `mi_revised_judicature_act_1961_mcl_600_2918_subsection_6`
+  - Official source: https://www.courts.michigan.gov/siteassets/rules-instructions-administrative-orders/michigan-court-rules/court-rules-book-ch-4-responsive-html5.zip/Court_Rules_Book_Ch_4/Court_Rules_Chapter_4/Court_Rules_Chapter_4.htm
 
 ## 2. Judicial Sources
 
-*No additional documents currently recommended.*
+- [ ] **Berg v. Wiley, 264 N.W.2d 145 (Minn. 1978)**
+  - Court: Minnesota Supreme Court
+  - Scope: Ingest the complete judicial opinion.
+  - Reason for inclusion: Deroshia cites Berg when discussing the modern rejection of landlord self-help and the requirement to use judicial process to dispossess a tenant who has not abandoned or surrendered the premises.
+  - Benefiting unit:
+    `deroshia_v_union_terminal_piers_1986_part_i_1977_amendment_and_purpose`
+  - Source: https://law.justia.com/cases/minnesota/supreme-court/1978/47317-1.html
 
 ## 3. Explanatory Sources
 
 *No additional documents currently recommended.*
+
+### Deferred / Optional Source
+
+- **Right of landlord legally entitled to possession to dispossess tenant without legal process, 6 A.L.R.3d 177**
+  - Source type: Secondary legal research / explanatory material.
+  - Reason for deferral: Deroshia cites this annotation as general supporting authority, but it is not necessary to understand the Michigan statutory framework or the holding in Deroshia.
+  - Consider ingesting later if broader historical or nationwide comparative research becomes a project goal.
+  - Access: https://1.next.westlaw.com/ (search the exact annotation title; access may require a subscription).
 
 ---
 
@@ -32,14 +63,17 @@
 
 | Category | Documents to ingest |
 |---|---:|
-| Primary — Statutes | 1 |
+| Primary — Statutes | 3 |
 | Primary — Court Rules | 1 |
-| Judicial | 0 |
+| Judicial | 1 |
 | Explanatory | 0 |
-| **Total** | **2** |
+| **Total** | **5** |
 
 ## Notes
 
 - MCL 600.5714 and MCR 4.201 are separate legal authorities. The former is a statute; the latter is a court rule.
+- MCL 600.5735 and MCL 600.5750 are separate sections of the Revised Judicature Act. Both are cited in Deroshia's discussion of judicial remedies.
 - The Michigan Landlord-Tenant Relationships Act (1972 PA 348), including MCL 554.601(d) and MCL 554.603–554.614, has already been ingested. References from Questions 13–23 to those provisions do not require additional documents.
-- Add future recommendations to the appropriate category and provide an official source link.
+- The ALR annotation is deferred, not part of the current five-document ingestion recommendation.
+- Add future recommendations to the appropriate category, identify the existing units that would benefit, and provide an official or reliable source link.
+- Add cross-document references only after the target source and its unit IDs have been created.
