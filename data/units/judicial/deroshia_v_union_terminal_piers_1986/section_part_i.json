@@ -82,7 +82,21 @@
       "metadata": {
         "unit_role": "child_subsection",
         "section_id": "part_i_1977_amendment_and_purpose",
-        "heading": "I — 1977 Amendment and Legislative Purpose"
+        "heading": "I — 1977 Amendment and Legislative Purpose",
+        "references": [
+          {
+            "reference_type": "statutory_subsection",
+            "relationship": "discusses",
+            "document_id": "mi_revised_judicature_act_1961_mcl_600_2918",
+            "unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_2"
+          },
+          {
+            "reference_type": "statutory_subdivision",
+            "relationship": "discusses",
+            "document_id": "mi_revised_judicature_act_1961_mcl_600_2918",
+            "unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_2_c"
+          }
+        ]
       }
     },
     {
