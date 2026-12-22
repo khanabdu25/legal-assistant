@@ -61,7 +61,32 @@
           "grant_v_detroit_association_womens_clubs_1993_dissent_part_i_distinguishing_contrary_authority",
           "grant_v_detroit_association_womens_clubs_1993_dissent_part_i_conclusion"
         ],
-        "footnote_references": [1, 2, 3, 4]
+        "references": [
+          {
+            "reference_type": "footnote",
+            "relationship": "discusses",
+            "document_id": "grant_v_detroit_association_womens_clubs_1993",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_footnote_1"
+          },
+          {
+            "reference_type": "footnote",
+            "relationship": "discusses",
+            "document_id": "grant_v_detroit_association_womens_clubs_1993",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_footnote_2"
+          },
+          {
+            "reference_type": "footnote",
+            "relationship": "discusses",
+            "document_id": "grant_v_detroit_association_womens_clubs_1993",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_footnote_3"
+          },
+          {
+            "reference_type": "footnote",
+            "relationship": "discusses",
+            "document_id": "grant_v_detroit_association_womens_clubs_1993",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_footnote_4"
+          }
+        ]
       }
     },
     {
@@ -114,7 +139,20 @@
         "opinion": "dissent",
         "author": "GRIFFIN, J.",
         "unit_role": "child_subsection",
-        "footnote_references": [1, 2]
+        "references": [
+          {
+            "reference_type": "footnote",
+            "relationship": "discusses",
+            "document_id": "grant_v_detroit_association_womens_clubs_1993",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_footnote_1"
+          },
+          {
+            "reference_type": "footnote",
+            "relationship": "discusses",
+            "document_id": "grant_v_detroit_association_womens_clubs_1993",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_footnote_2"
+          }
+        ]
       }
     },
     {
@@ -165,7 +203,20 @@
         "opinion": "dissent",
         "author": "GRIFFIN, J.",
         "unit_role": "child_subsection",
-        "footnote_references": [3, 4]
+        "references": [
+          {
+            "reference_type": "footnote",
+            "relationship": "discusses",
+            "document_id": "grant_v_detroit_association_womens_clubs_1993",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_footnote_3"
+          },
+          {
+            "reference_type": "footnote",
+            "relationship": "discusses",
+            "document_id": "grant_v_detroit_association_womens_clubs_1993",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_footnote_4"
+          }
+        ]
       }
     },
     {
