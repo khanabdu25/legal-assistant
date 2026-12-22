@@ -1,4 +1,3 @@
-
 {
   "document_id": "deroshia_v_union_terminal_piers_1986",
   "document_title": "Deroshia v. Union Terminal Piers",
@@ -57,7 +56,21 @@
       "metadata": {
         "unit_role": "child_subsection",
         "section_id": "part_ii_procedural_history_and_scope",
-        "heading": "II — Procedural History and Scope of Remand"
+        "heading": "II — Procedural History and Scope of Remand",
+        "references": [
+          {
+            "reference_type": "statutory_subsection",
+            "relationship": "applies",
+            "document_id": "mi_revised_judicature_act_1961_mcl_600_2918",
+            "unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_2"
+          },
+          {
+            "reference_type": "statutory_section",
+            "relationship": "discusses",
+            "document_id": "mi_revised_judicature_act_1961_chapter_57",
+            "unit_id": "mi_revised_judicature_act_1961_mcl_600_5750"
+          }
+        ]
       }
     },
     {
