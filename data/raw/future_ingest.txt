@@ -52,6 +52,15 @@
     - `deroshia_v_union_terminal_piers_1986_part_i_1977_amendment_and_purpose`
   - Source: https://law.justia.com/cases/minnesota/supreme-court/1978/47317-1.html
 
+- [ ] **Jordan v. Talbot, 55 Cal.2d 597, 12 Cal.Rptr. 488, 361 P.2d 20 (1961)**
+  - Court: California Supreme Court
+  - Document id if added: `jordan_v_talbot_1961`
+  - Scope: Ingest the complete judicial opinion.
+  - Reason for inclusion: Deroshia expressly compares its analysis of recoverable damages for landlord self-help with Jordan's discussion of tenant damages and the consequences of improper dispossession.
+  - Benefiting unit:
+    - `deroshia_v_union_terminal_piers_1986_part_ii_damages_and_remand`
+  - Source: https://law.justia.com/cases/california/supreme-court/1961/55-cal-2d-597.html
+
 ## 3. Explanatory Sources
 
 *No additional documents currently recommended.*
