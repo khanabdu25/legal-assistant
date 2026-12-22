@@ -103,7 +103,23 @@
         "section_title": "Introduction and Facts",
         "opinion": "majority",
         "subsection_id": "employment_arrangement_and_lockout",
-        "subsection_title": "Employment Arrangement and Lockout"
+        "subsection_title": "Employment Arrangement and Lockout",
+        "references": [
+          {
+            "reference_type": "footnote",
+            "relationship": "discusses",
+            "document_id": "grant_v_detroit_association_womens_clubs_1993",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_footnote_1",
+            "reference_number": 1
+          },
+          {
+            "reference_type": "footnote",
+            "relationship": "discusses",
+            "document_id": "grant_v_detroit_association_womens_clubs_1993",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_footnote_2",
+            "reference_number": 2
+          }
+        ]
       }
     },
     {
