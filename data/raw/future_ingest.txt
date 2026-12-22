@@ -6,43 +6,50 @@
 
 - [ ] **MCL 600.5714 — Summary Proceedings to Recover Possession of Premises**
   - Document: Revised Judicature Act of 1961
+  - Document id if added: `mi_revised_judicature_act_1961_mcl_600_5714`
   - Relevant provision: MCL 600.5714(1)(f)
   - Scope: Ingest the entire section, not just subsection (1)(f).
   - Benefiting unit:
-    `mi_revised_judicature_act_1961_mcl_600_2918_subsection_6`
+    - `mi_revised_judicature_act_1961_mcl_600_2918_subsection_6`
   - Official source: https://legislature.mi.gov/Laws/MCL?objectName=MCL-600-5714
 
 - [ ] **MCL 600.5735 — Summons; Hearing**
   - Document: Revised Judicature Act of 1961, Chapter 57
+  - Document id if added: `mi_revised_judicature_act_1961_chapter_57`
   - Scope: Ingest the entire section.
   - Benefiting unit:
-    `deroshia_v_union_terminal_piers_1986_part_i_judicial_process_and_holding`
+    - `deroshia_v_union_terminal_piers_1986_part_i_judicial_process_and_holding`
   - Official source: https://www.legislature.mi.gov/Laws/MCL?objectName=MCL-600-5735
 
 - [ ] **MCL 600.5750 — Summary Proceedings Not Exclusive of Other Remedies; Merging or Barring of Claims; Damages**
   - Document: Revised Judicature Act of 1961, Chapter 57
+  - Document id if added: `mi_revised_judicature_act_1961_chapter_57`
   - Scope: Ingest the entire section.
-  - Benefiting unit:
-    `deroshia_v_union_terminal_piers_1986_part_i_judicial_process_and_holding`
+  - Benefiting units:
+    - `deroshia_v_union_terminal_piers_1986_part_i_judicial_process_and_holding`
+    - `deroshia_v_union_terminal_piers_1986_part_ii_procedural_history_and_scope`
+    - `deroshia_v_union_terminal_piers_1986_part_ii_waiver`
   - Official source: https://legislature.mi.gov/Laws/MCL?objectName=MCL-600-5750
 
 ### Court Rules
 
 - [ ] **MCR 4.201 — Summary Proceedings to Recover Possession of Premises**
   - Document: Michigan Court Rules, Chapter 4
+  - Document id if added: `michigan_court_rules_chapter_4`
   - Scope: Ingest the complete rule, including its subrules.
   - Benefiting unit:
-    `mi_revised_judicature_act_1961_mcl_600_2918_subsection_6`
+    - `mi_revised_judicature_act_1961_mcl_600_2918_subsection_6`
   - Official source: https://www.courts.michigan.gov/siteassets/rules-instructions-administrative-orders/michigan-court-rules/court-rules-book-ch-4-responsive-html5.zip/Court_Rules_Book_Ch_4/Court_Rules_Chapter_4/Court_Rules_Chapter_4.htm
 
 ## 2. Judicial Sources
 
 - [ ] **Berg v. Wiley, 264 N.W.2d 145 (Minn. 1978)**
   - Court: Minnesota Supreme Court
+  - Document id if added: `berg_v_wiley_1978`
   - Scope: Ingest the complete judicial opinion.
   - Reason for inclusion: Deroshia cites Berg when discussing the modern rejection of landlord self-help and the requirement to use judicial process to dispossess a tenant who has not abandoned or surrendered the premises.
   - Benefiting unit:
-    `deroshia_v_union_terminal_piers_1986_part_i_1977_amendment_and_purpose`
+    - `deroshia_v_union_terminal_piers_1986_part_i_1977_amendment_and_purpose`
   - Source: https://law.justia.com/cases/minnesota/supreme-court/1978/47317-1.html
 
 ## 3. Explanatory Sources
@@ -53,6 +60,7 @@
 
 - **Right of landlord legally entitled to possession to dispossess tenant without legal process, 6 A.L.R.3d 177**
   - Source type: Secondary legal research / explanatory material.
+  - Document id if added: `alr3d_right_of_landlord_legally_entitled_to_possession_to_dispossess_tenant_without_legal_process`
   - Reason for deferral: Deroshia cites this annotation as general supporting authority, but it is not necessary to understand the Michigan statutory framework or the holding in Deroshia.
   - Consider ingesting later if broader historical or nationwide comparative research becomes a project goal.
   - Access: https://1.next.westlaw.com/ (search the exact annotation title; access may require a subscription).
@@ -73,6 +81,8 @@
 
 - MCL 600.5714 and MCR 4.201 are separate legal authorities. The former is a statute; the latter is a court rule.
 - MCL 600.5735 and MCL 600.5750 are separate sections of the Revised Judicature Act. Both are cited in Deroshia's discussion of judicial remedies.
+- The proposed document ID `mi_revised_judicature_act_1961_chapter_57` groups MCL 600.5735 and MCL 600.5750 under the same source document. Their individual unit IDs should identify their respective sections.
+- MCL 600.5714 is assigned its own document ID in this list. If you later decide to ingest the broader Chapter 57 as one document, reconcile that choice before creating its units so the document IDs remain consistent.
 - The Michigan Landlord-Tenant Relationships Act (1972 PA 348), including MCL 554.601(d) and MCL 554.603–554.614, has already been ingested. References from Questions 13–23 to those provisions do not require additional documents.
 - The ALR annotation is deferred, not part of the current five-document ingestion recommendation.
 - Add future recommendations to the appropriate category, identify the existing units that would benefit, and provide an official or reliable source link.
