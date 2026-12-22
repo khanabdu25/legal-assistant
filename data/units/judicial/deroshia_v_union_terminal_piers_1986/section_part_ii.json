@@ -88,7 +88,15 @@
       "metadata": {
         "unit_role": "child_subsection",
         "section_id": "part_ii_waiver",
-        "heading": "II — Waiver of Challenge to Possession Finding"
+        "heading": "II — Waiver of Challenge to Possession Finding",
+        "references": [
+          {
+            "reference_type": "statutory_section",
+            "relationship": "discusses",
+            "document_id": "mi_revised_judicature_act_1961_chapter_57",
+            "unit_id": "mi_revised_judicature_act_1961_mcl_600_5750"
+          }
+        ]
       }
     },
     {
