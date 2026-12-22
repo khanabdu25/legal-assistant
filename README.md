@@ -2,6 +2,10 @@
 
 CHANGELOG:
 
+DEC 22nd, 2026:
+- Found it helpful to keep a running future ingestion doc which lists all the sources that would be beneficial to ingest in the future, along with what units would benefit from the addition(s).
+- This avoids me having to scan the entire corpus again unit by unit in order to generate such a list.
+
 DEC 10th, 2026:
 - Found a major error that the AI made during unit generation for one of the documents which is that it made all the parent unit id's the same, losing the hierarchy of the document completely. For example subsection 3d did not reference subsection 3 (local parent) but rather the document as a whole.
 - I suspect it did this for efficiency reasons while generating a lot of units. I am glad I caught this.
