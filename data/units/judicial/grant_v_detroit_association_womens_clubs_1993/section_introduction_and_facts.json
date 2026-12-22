@@ -148,7 +148,15 @@
         "section_title": "Introduction and Facts",
         "opinion": "majority",
         "subsection_id": "procedural_history",
-        "subsection_title": "Procedural History"
+        "subsection_title": "Procedural History",
+        "references": [
+          {
+            "reference_type": "footnote",
+            "relationship": "discusses",
+            "document_id": "grant_v_detroit_association_womens_clubs_1993",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_footnote_3"
+          }
+        ]
       }
     }
   ]
