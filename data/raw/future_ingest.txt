@@ -63,7 +63,14 @@
 
 ## 3. Explanatory Sources
 
-*No additional documents currently recommended.*
+- [ ] **American Law of Landlord and Tenant — Schoshinski, § 1:6**
+  - Author: Schoshinski
+  - Document id if added: `american_law_of_landlord_and_tenant_schoshinski`
+  - Scope: Ingest § 1:6, including its relevant commentary on employee occupancy and the distinction between a landlord-tenant relationship and a license coextensive with employment.
+  - Reason for inclusion: Grant's dissent expressly cites this treatise when discussing whether an employee's occupancy of employer-provided living quarters creates a landlord-tenant relationship or merely a license incidental to employment.
+  - Benefiting unit:
+    - `grant_v_detroit_association_womens_clubs_1993_dissent_part_i_dissenting_position_and_general_rule`
+  - Source: Locate the relevant edition and section through a legal research library or publisher. 
 
 ### Deferred / Optional Source
 
