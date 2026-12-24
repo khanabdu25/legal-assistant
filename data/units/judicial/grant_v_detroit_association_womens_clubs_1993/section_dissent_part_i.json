@@ -86,7 +86,15 @@
         "section_title": "Dissent — Part I",
         "opinion": "dissent",
         "author": "GRIFFIN, J.",
-        "unit_role": "child_subsection"
+        "unit_role": "child_subsection",
+        "references": [
+          {
+            "reference_type": "secondary_authority",
+            "relationship": "cites",
+            "document_id": "american_law_of_landlord_and_tenant_schoshinski",
+            "unit_id": "american_law_of_landlord_and_tenant_schoshinski_section_1_6"
+          }
+        ]
       }
     },
     {
