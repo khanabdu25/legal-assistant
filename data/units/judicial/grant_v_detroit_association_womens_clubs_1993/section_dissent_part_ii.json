@@ -42,13 +42,6 @@
         "paragraph_range": [
           1,
           11
-        ],
-        "footnote_references": [
-          5,
-          6,
-          7,
-          8,
-          9
         ]
       }
     },
@@ -73,8 +66,13 @@
           1,
           1
         ],
-        "footnote_references": [
-          5
+        "references": [
+          {
+            "reference_type": "footnote",
+            "relationship": "discusses",
+            "document_id": "grant_v_detroit_association_womens_clubs_1993",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_footnote_5"
+          }
         ]
       }
     },
@@ -99,8 +97,13 @@
           2,
           2
         ],
-        "footnote_references": [
-          6
+        "references": [
+          {
+            "reference_type": "footnote",
+            "relationship": "discusses",
+            "document_id": "grant_v_detroit_association_womens_clubs_1993",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_footnote_6"
+          }
         ]
       }
     },
@@ -126,8 +129,13 @@
           3,
           4
         ],
-        "footnote_references": [
-          7
+        "references": [
+          {
+            "reference_type": "footnote",
+            "relationship": "discusses",
+            "document_id": "grant_v_detroit_association_womens_clubs_1993",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_footnote_7"
+          }
         ]
       }
     },
@@ -154,8 +162,13 @@
           5,
           7
         ],
-        "footnote_references": [
-          8
+        "references": [
+          {
+            "reference_type": "footnote",
+            "relationship": "discusses",
+            "document_id": "grant_v_detroit_association_womens_clubs_1993",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_footnote_8"
+          }
         ]
       }
     },
@@ -181,8 +194,13 @@
           8,
           9
         ],
-        "footnote_references": [
-          9
+        "references": [
+          {
+            "reference_type": "footnote",
+            "relationship": "discusses",
+            "document_id": "grant_v_detroit_association_womens_clubs_1993",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_footnote_9"
+          }
         ]
       }
     },
@@ -208,7 +226,7 @@
           10,
           11
         ],
-        "footnote_references": []
+        "references": []
       }
     }
   ]
