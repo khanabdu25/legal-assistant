@@ -181,7 +181,15 @@
         "section_title": "Dissent — Part I",
         "opinion": "dissent",
         "author": "GRIFFIN, J.",
-        "unit_role": "child_subsection"
+        "unit_role": "child_subsection",
+        "references": [
+          {
+            "reference_type": "judicial_opinion",
+            "relationship": "cites",
+            "document_id": "anderson_v_william_j_davis_inc_1989",
+            "unit_id": "anderson_v_william_j_davis_inc_1989_opinion"
+          }
+        ]
       }
     },
     {
