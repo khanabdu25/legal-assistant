@@ -61,16 +61,52 @@
     - `deroshia_v_union_terminal_piers_1986_part_ii_damages_and_remand`
   - Source: https://law.justia.com/cases/california/supreme-court/1961/55-cal-2d-597.html
 
+- [ ] **Lane v. Au Sable Electric Co., 181 Mich. 26, 147 N.W. 546 (1914)**
+  - Court: Michigan Supreme Court
+  - Document id if added: `lane_v_au_sable_electric_co_1914`
+  - Scope: Ingest the complete judicial opinion.
+  - Reason for inclusion: Grant's dissent identifies Lane as Michigan Supreme Court precedent establishing the distinction between an employment-related occupancy arrangement and a landlord-tenant relationship. Lane also supplies the context for the quoted principle from Bowman v. Bradley.
+  - Benefiting unit:
+    - `grant_v_detroit_association_womens_clubs_1993_dissent_part_i_michigan_precedent_and_distinction`
+  - Source: https://www.courts.michigan.gov/494f1e/siteassets/publications/msc-bound-volumes/101-200/bv_mi181_final.pdf
+
+- [ ] **Bowman v. Bradley, 151 Pa. 351, 24 A. 1062 (1892)**
+  - Court: Supreme Court of Pennsylvania
+  - Document id if added: `bowman_v_bradley_1892`
+  - Scope: Ingest the complete judicial opinion.
+  - Reason for inclusion: Grant's dissent identifies Bowman as the source of a quoted principle concerning occupancy as an incident of employment and the termination of occupancy rights when employment ends. The principle is quoted through Lane v. Au Sable Electric Co.
+  - Benefiting unit:
+    - `grant_v_detroit_association_womens_clubs_1993_dissent_part_i_michigan_precedent_and_distinction`
+  - Source: https://openjurist.org/151/pa/351/bowman-v-bradley-6372149
+
+- [ ] **Maio v. Borelli, 194 Misc. 735, 83 N.Y.S.2d 532 (1948)**
+  - Court: Mount Vernon City Court, New York
+  - Document id if added: `maio_v_borelli_1948`
+  - Scope: Ingest the complete judicial opinion.
+  - Reason for inclusion: Grant's dissent cites Maio for the specific formulation that a landlord-tenant relationship may coexist with an employment relationship when the parties did not treat occupancy as incidental to employment or expressly agreed that both relationships would subsist simultaneously.
+  - Benefiting unit:
+    - `grant_v_detroit_association_womens_clubs_1993_dissent_part_i_michigan_precedent_and_distinction`
+  - Source: https://law.counselstack.com/opinion/maio-v-borrelli-nymtverncityct-1948
+
+- [ ] **Anderson v. William J. Davis, Inc., 553 A.2d 648 (D.C. 1989)**
+  - Court: District of Columbia Court of Appeals
+  - Document id if added: `anderson_v_william_j_davis_inc_1989`
+  - Scope: Ingest the complete judicial opinion.
+  - Reason for inclusion: Grant's dissent uses Anderson as a concrete comparative example of employer-provided occupancy being treated as incidental to employment rather than as a landlord-tenant relationship. The dissent also quotes the court's reasoning.
+  - Benefiting unit:
+    - `grant_v_detroit_association_womens_clubs_1993_dissent_part_i_michigan_precedent_and_distinction`
+  - Source: https://law.counselstack.com/opinion/anderson-v-william-j-davis-inc-dc-1989
+
 ## 3. Explanatory Sources
 
-- [ ] **American Law of Landlord and Tenant — Schoshinski, § 1:6**
-  - Author: Schoshinski
-  - Document id if added: `american_law_of_landlord_and_tenant_schoshinski`
-  - Scope: Ingest § 1:6, including its relevant commentary on employee occupancy and the distinction between a landlord-tenant relationship and a license coextensive with employment.
-  - Reason for inclusion: Grant's dissent expressly cites this treatise when discussing whether an employee's occupancy of employer-provided living quarters creates a landlord-tenant relationship or merely a license incidental to employment.
+- [ ] **Corpus Juris Secundum — Landlord and Tenant, 51C C.J.S. § 6(2), p. 39**
+  - Source type: Secondary legal research / legal encyclopedia.
+  - Document id if added: `corpus_juris_secundum_landlord_and_tenant_51c_section_6_2`
+  - Scope: Ingest the relevant section, including the discussion distinguishing an independent landlord-tenant relationship from occupancy connected with employment.
+  - Reason for inclusion: Grant's dissent expressly quotes this authority for the distinction between an independent tenancy and occupancy connected with an employment relationship. It supplies an important conceptual formulation used in the dissent's reasoning.
   - Benefiting unit:
-    - `grant_v_detroit_association_womens_clubs_1993_dissent_part_i_dissenting_position_and_general_rule`
-  - Source: Locate the relevant edition and section through a legal research library or publisher. 
+    - `grant_v_detroit_association_womens_clubs_1993_dissent_part_i_michigan_precedent_and_distinction`
+  - Source: Locate the cited edition and section through a legal research database or library. Edition and access URL have not yet been verified.
 
 ### Deferred / Optional Source
 
@@ -89,17 +125,18 @@
 |---|---:|
 | Primary — Statutes | 3 |
 | Primary — Court Rules | 1 |
-| Judicial | 1 |
-| Explanatory | 0 |
-| **Total** | **5** |
+| Judicial | 6 |
+| Explanatory | 1 |
+| **Total** | **11** |
 
 ## Notes
 
 - MCL 600.5714 and MCR 4.201 are separate legal authorities. The former is a statute; the latter is a court rule.
 - MCL 600.5735 and MCL 600.5750 are separate sections of the Revised Judicature Act. Both are cited in Deroshia's discussion of judicial remedies.
 - The proposed document ID `mi_revised_judicature_act_1961_chapter_57` groups MCL 600.5735 and MCL 600.5750 under the same source document. Their individual unit IDs should identify their respective sections.
-- MCL 600.5714 is assigned its own document ID in this list. If you later decide to ingest the broader Chapter 57 as one document, reconcile that choice before creating its units so the document IDs remain consistent.
+- MCL 600.5714 is assigned its own document ID in this list. If you later decide to ingest the broader Chapter 57 as one document, reconcile that choice before creating its units.
+- The four additional judicial opinions and one secondary legal authority added above are specifically selected because their underlying reasoning or formulations materially support the argument in Grant's dissent. Other citations in that passage remain preserved in the original text but are not currently recommended for separate ingestion.
 - The Michigan Landlord-Tenant Relationships Act (1972 PA 348), including MCL 554.601(d) and MCL 554.603–554.614, has already been ingested. References from Questions 13–23 to those provisions do not require additional documents.
-- The ALR annotation is deferred, not part of the current five-document ingestion recommendation.
+- The ALR annotation is deferred, not part of the current eleven-document ingestion recommendation.
 - Add future recommendations to the appropriate category, identify the existing units that would benefit, and provide an official or reliable source link.
 - Add cross-document references only after the target source and its unit IDs have been created.
