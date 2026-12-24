@@ -2,6 +2,9 @@
 
 CHANGELOG:
 
+DEC 23rd, 2026:
+- Found it important to paste the cross references which the AI suggests so that I can make sure that that specific reference is what it intended - this is because context could be full and the AI may have forgotten.
+
 DEC 22nd, 2026:
 - Found it helpful to keep a running future ingestion doc which lists all the sources that would be beneficial to ingest in the future, along with what units would benefit from the addition(s).
 - This avoids me having to scan the entire corpus again unit by unit in order to generate such a list.
