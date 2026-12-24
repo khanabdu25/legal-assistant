@@ -227,6 +227,18 @@
             "relationship": "discusses",
             "document_id": "grant_v_detroit_association_womens_clubs_1993",
             "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_footnote_4"
+          },
+          {
+            "reference_type": "opinion_section",
+            "relationship": "cross_references",
+            "document_id": "grant_v_detroit_association_womens_clubs_1993",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iii_purpose_of_occupancy_and_landlord_tenant_distinction"
+          },
+          {
+            "reference_type": "opinion_section",
+            "relationship": "cross_references",
+            "document_id": "grant_v_detroit_association_womens_clubs_1993",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iii_application_to_grants_employment_arrangement"
           }
         ]
       }
