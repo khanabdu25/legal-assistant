@@ -86,15 +86,7 @@
         "section_title": "Dissent — Part I",
         "opinion": "dissent",
         "author": "GRIFFIN, J.",
-        "unit_role": "child_subsection",
-        "references": [
-          {
-            "reference_type": "secondary_authority",
-            "relationship": "cites",
-            "document_id": "american_law_of_landlord_and_tenant_schoshinski",
-            "unit_id": "american_law_of_landlord_and_tenant_schoshinski_section_1_6"
-          }
-        ]
+        "unit_role": "child_subsection"
       }
     },
     {
@@ -133,6 +125,36 @@
             "relationship": "discusses",
             "document_id": "grant_v_detroit_association_womens_clubs_1993",
             "unit_id": "grant_v_detroit_association_womens_clubs_1993_dissent_footnote_2"
+          },
+          {
+            "reference_type": "judicial_opinion",
+            "relationship": "cites",
+            "document_id": "lane_v_au_sable_electric_co_1914",
+            "unit_id": "lane_v_au_sable_electric_co_1914_opinion"
+          },
+          {
+            "reference_type": "judicial_opinion",
+            "relationship": "cites",
+            "document_id": "bowman_v_bradley_1892",
+            "unit_id": "bowman_v_bradley_1892_opinion"
+          },
+          {
+            "reference_type": "judicial_opinion",
+            "relationship": "cites",
+            "document_id": "maio_v_borelli_1948",
+            "unit_id": "maio_v_borelli_1948_opinion"
+          },
+          {
+            "reference_type": "judicial_opinion",
+            "relationship": "cites",
+            "document_id": "anderson_v_william_j_davis_inc_1989",
+            "unit_id": "anderson_v_william_j_davis_inc_1989_opinion"
+          },
+          {
+            "reference_type": "secondary_authority",
+            "relationship": "cites",
+            "document_id": "corpus_juris_secundum_landlord_and_tenant_51c_section_6_2",
+            "unit_id": "corpus_juris_secundum_landlord_and_tenant_51c_section_6_2"
           }
         ]
       }
