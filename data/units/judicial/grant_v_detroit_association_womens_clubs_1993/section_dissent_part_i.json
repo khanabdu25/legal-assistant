@@ -266,7 +266,15 @@
         "section_title": "Dissent — Part I",
         "opinion": "dissent",
         "author": "GRIFFIN, J.",
-        "unit_role": "child_subsection"
+        "unit_role": "child_subsection",
+        "references": [
+          {
+            "reference_type": "opinion_section",
+            "relationship": "cross_references",
+            "document_id": "grant_v_detroit_association_womens_clubs_1993",
+            "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iii_rent_as_services_and_supporting_authority"
+          }
+        ]
       }
     },
     {
