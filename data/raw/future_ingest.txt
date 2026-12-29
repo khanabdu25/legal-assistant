@@ -112,7 +112,7 @@
   - Scope: Ingest the complete judicial opinion.
   - Reason for inclusion: Grant cites Patterson when discussing whether changing locks constitutes forcible entry under MCL 600.2918(1). Patterson holds that changing locks and taking possession without actual force, violence, or breach of the peace does not constitute forcible entry or detainer under the statute. The opinion also reaffirms the rule from Shaw v. Hoffman that statutory force must involve force or threatened force against persons, rather than merely against property.
   - Benefiting unit:
-    - `grant_v_detroit_association_womens_clubs_1993_dissent_part_ii_subsection_1_meaning_of_force`
+    - `grant_v_detroit_association_womens_clubs_1993_dissent_part_ii_subsection_1_lock_changes_and_patterson`
   - Source: https://law.justia.com/cases/michigan/supreme-court/1953/337-mich-557-1.html
 
 ## 3. Explanatory Sources
