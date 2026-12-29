@@ -97,6 +97,15 @@
     - `grant_v_detroit_association_womens_clubs_1993_dissent_part_i_michigan_precedent_and_distinction`
   - Source: https://law.counselstack.com/opinion/anderson-v-william-j-davis-inc-dc-1989
 
+- [ ] **Shaw v. Hoffman, 25 Mich. 162 (1872)**
+  - Court: Michigan Supreme Court
+  - Document id if added: `shaw_v_hoffman_1872`
+  - Scope: Ingest the complete judicial opinion.
+  - Reason for inclusion: Grant cites Shaw when interpreting the statutory meaning of "force" for purposes of treble damages under MCL 600.2918(1). Shaw explains that the force contemplated by the statute involves actual or threatened force against persons, rather than force directed solely against property.
+  - Benefiting unit:
+    - `grant_v_detroit_association_womens_clubs_1993_dissent_part_ii_subsection_1_meaning_of_force`
+  - Source: https://www.courts.michigan.gov/495a13/siteassets/publications/msc-bound-volumes/1-100/bv_mi25_final.pdf
+
 ## 3. Explanatory Sources
 
 - [ ] **Corpus Juris Secundum — Landlord and Tenant, 51C C.J.S. § 6(2), p. 39**
