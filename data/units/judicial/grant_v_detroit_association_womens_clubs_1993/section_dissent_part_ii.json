@@ -111,6 +111,18 @@
         ],
         "references": [
           {
+            "reference_type": "statutory_subsection",
+            "relationship": "discusses",
+            "document_id": "mi_revised_judicature_act_1961_mcl_600_2918",
+            "unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_1"
+          },
+          {
+            "reference_type": "judicial_opinion",
+            "relationship": "cites",
+            "document_id": "deroshia_v_union_terminal_piers_1986",
+            "unit_id": "deroshia_v_union_terminal_piers_1986_part_i_judicial_process_and_holding"
+          },
+          {
             "reference_type": "footnote",
             "relationship": "discusses",
             "document_id": "grant_v_detroit_association_womens_clubs_1993",
