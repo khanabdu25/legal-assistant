@@ -155,6 +155,18 @@
         ],
         "references": [
           {
+            "reference_type": "statutory_subsection",
+            "relationship": "discusses",
+            "document_id": "mi_revised_judicature_act_1961_mcl_600_2918",
+            "unit_id": "mi_revised_judicature_act_1961_mcl_600_2918_subsection_1"
+          },
+          {
+            "reference_type": "judicial_opinion",
+            "relationship": "cites",
+            "document_id": "shaw_v_hoffman_1872",
+            "unit_id": "shaw_v_hoffman_1872_opinion"
+          },
+          {
             "reference_type": "footnote",
             "relationship": "discusses",
             "document_id": "grant_v_detroit_association_womens_clubs_1993",
