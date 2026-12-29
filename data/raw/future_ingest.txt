@@ -106,6 +106,15 @@
     - `grant_v_detroit_association_womens_clubs_1993_dissent_part_ii_subsection_1_meaning_of_force`
   - Source: https://www.courts.michigan.gov/495a13/siteassets/publications/msc-bound-volumes/1-100/bv_mi25_final.pdf
 
+- [ ] **Patterson v. Dombrowski, 337 Mich. 557, 60 N.W.2d 456 (1953)**
+  - Court: Michigan Supreme Court
+  - Document id if added: `patterson_v_dombrowski_1953`
+  - Scope: Ingest the complete judicial opinion.
+  - Reason for inclusion: Grant cites Patterson when discussing whether changing locks constitutes forcible entry under MCL 600.2918(1). Patterson holds that changing locks and taking possession without actual force, violence, or breach of the peace does not constitute forcible entry or detainer under the statute. The opinion also reaffirms the rule from Shaw v. Hoffman that statutory force must involve force or threatened force against persons, rather than merely against property.
+  - Benefiting unit:
+    - `grant_v_detroit_association_womens_clubs_1993_dissent_part_ii_subsection_1_meaning_of_force`
+  - Source: https://law.justia.com/cases/michigan/supreme-court/1953/337-mich-557-1.html
+
 ## 3. Explanatory Sources
 
 - [ ] **Corpus Juris Secundum — Landlord and Tenant, 51C C.J.S. § 6(2), p. 39**
