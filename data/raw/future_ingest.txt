@@ -43,6 +43,15 @@
 
 ## 2. Judicial Sources
 
+- [ ] **School District No. 11 of Alpine Township v. Batsche, 106 Mich. 330, 64 N.W. 196 (1895)**
+  - Court: Michigan Supreme Court
+  - Document id if added: `alpine_township_school_district_no_11_v_batsche_1895`
+  - Scope: Ingest the complete judicial opinion.
+  - Reason for inclusion: Grant's majority opinion discusses Alpine at length when explaining the distinction between employment-related occupancy and a landlord-tenant relationship. Alpine is particularly important because it recognizes that a tenancy by sufferance may arise when an employer acquiesces in an employee's continued occupancy after the employment-related right to occupy has ended. Retrieving the opinion will allow the AI to examine the original rule and the circumstances under which that tenancy may arise.
+  - Benefiting unit:
+    - `grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iii_earlier_michigan_cases`
+  - Source: https://case-law.vlex.com/vid/11-of-alpine-tp-897033978
+
 - [ ] **Berg v. Wiley, 264 N.W.2d 145 (Minn. 1978)**
   - Court: Minnesota Supreme Court
   - Document id if added: `berg_v_wiley_1978`
@@ -65,9 +74,10 @@
   - Court: Michigan Supreme Court
   - Document id if added: `lane_v_au_sable_electric_co_1914`
   - Scope: Ingest the complete judicial opinion.
-  - Reason for inclusion: Grant's dissent identifies Lane as Michigan Supreme Court precedent establishing the distinction between an employment-related occupancy arrangement and a landlord-tenant relationship. Lane also supplies the context for the quoted principle from Bowman v. Bradley.
-  - Benefiting unit:
+  - Reason for inclusion: Grant's dissent identifies Lane as Michigan Supreme Court precedent establishing the distinction between an employment-related occupancy arrangement and a landlord-tenant relationship. Lane also supplies the context for the quoted principle from Bowman v. Bradley. Grant's majority opinion also discusses Lane as an earlier Michigan case involving employment-related occupancy, making the original opinion useful to both sides of the court's analysis.
+  - Benefiting units:
     - `grant_v_detroit_association_womens_clubs_1993_dissent_part_i_michigan_precedent_and_distinction`
+    - `grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iii_earlier_michigan_cases`
   - Source: https://www.courts.michigan.gov/494f1e/siteassets/publications/msc-bound-volumes/101-200/bv_mi181_final.pdf
 
 - [ ] **Bowman v. Bradley, 151 Pa. 351, 24 A. 1062 (1892)**
@@ -143,9 +153,9 @@
 |---|---:|
 | Primary — Statutes | 3 |
 | Primary — Court Rules | 1 |
-| Judicial | 6 |
+| Judicial | 9 |
 | Explanatory | 1 |
-| **Total** | **11** |
+| **Total** | **14** |
 
 ## Notes
 
@@ -153,8 +163,9 @@
 - MCL 600.5735 and MCL 600.5750 are separate sections of the Revised Judicature Act. Both are cited in Deroshia's discussion of judicial remedies.
 - The proposed document ID `mi_revised_judicature_act_1961_chapter_57` groups MCL 600.5735 and MCL 600.5750 under the same source document. Their individual unit IDs should identify their respective sections.
 - MCL 600.5714 is assigned its own document ID in this list. If you later decide to ingest the broader Chapter 57 as one document, reconcile that choice before creating its units.
-- The four additional judicial opinions and one secondary legal authority added above are specifically selected because their underlying reasoning or formulations materially support the argument in Grant's dissent. Other citations in that passage remain preserved in the original text but are not currently recommended for separate ingestion.
+- The judicial sources selected for Grant address distinct parts of the majority and dissent's reasoning. Alpine and Lane support the majority's discussion of earlier Michigan cases and employment-related occupancy. Lane, Bowman, Maio, Anderson, and 51C C.J.S. support the dissent's analysis distinguishing an independent tenancy from occupancy incidental to employment. Shaw and Patterson support the dissent's interpretation of the statutory force requirement. These sources are selected because their underlying reasoning or formulations materially support the respective analyses; other citations remain preserved in the original opinion text but are not currently recommended for separate ingestion.
+- Berg and Jordan are included because Deroshia relies on their reasoning concerning landlord self-help and recoverable damages.
 - The Michigan Landlord-Tenant Relationships Act (1972 PA 348), including MCL 554.601(d) and MCL 554.603–554.614, has already been ingested. References from Questions 13–23 to those provisions do not require additional documents.
-- The ALR annotation is deferred, not part of the current eleven-document ingestion recommendation.
+- The ALR annotation is deferred, not part of the current fourteen-document ingestion recommendation.
 - Add future recommendations to the appropriate category, identify the existing units that would benefit, and provide an official or reliable source link.
 - Add cross-document references only after the target source and its unit IDs have been created.
