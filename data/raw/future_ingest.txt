@@ -125,6 +125,52 @@
     - `grant_v_detroit_association_womens_clubs_1993_dissent_part_ii_subsection_1_lock_changes_and_patterson`
   - Source: https://law.justia.com/cases/michigan/supreme-court/1953/337-mich-557-1.html
 
+- [ ] **Shaw v. Hill, 79 Mich. 86, 44 N.W. 422 (1889)**
+  - Court: Michigan Supreme Court
+  - Document id if added: `shaw_v_hill_1889`
+  - Scope: Ingest the complete judicial opinion.
+  - Reason for inclusion: Grant's majority opinion cites and quotes Shaw for the proposition that rent may be reserved in services as well as money, and that an occupant who provides agreed services in exchange for use of land may occupy as a tenant at will. The original opinion is useful for verifying the rule and its factual context.
+  - Benefiting unit:
+    - `grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iii_rent_as_services_and_supporting_authority`
+  - Source: https://www.courts.michigan.gov/496901/siteassets/publications/msc-bound-volumes/1-100/bv_mi79_final.pdf
+
+- [ ] **Munson v. County of Menominee, 371 Mich. 504, 124 N.W.2d 246 (1963)**
+  - Court: Michigan Supreme Court
+  - Document id if added: `munson_v_menominee_co_1963`
+  - Scope: Ingest the complete judicial opinion.
+  - Reason for inclusion: Grant's majority opinion discusses Munson's treatment of rent and consideration in services as well as money. The original opinion provides the factual and doctrinal context for the majority's use of Munson when explaining what may constitute rent.
+  - Benefiting unit:
+    - `grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iii_rent_as_services_and_supporting_authority`
+  - Source: https://law.justia.com/cases/michigan/supreme-court/1963/371-mich-504-2.html
+
+- [ ] **Folgueras v. Hassle, 331 F. Supp. 615 (W.D. Mich. 1971)**
+  - Court: United States District Court for the Western District of Michigan
+  - Document id if added: `folgueras_v_hassle_1971`
+  - Scope: Ingest the complete judicial opinion.
+  - Reason for inclusion: Grant's majority opinion relies on Folgueras as an example of migrant workers whose housing formed part of their compensation and who were found to be tenants. The opinion's analysis of labor exchanged for housing and the resulting tenancy is directly relevant to the majority's discussion of rent and the essential characteristics of a landlord-tenant relationship.
+  - Benefiting unit:
+    - `grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iii_rent_as_services_and_supporting_authority`
+  - Source: https://law.justia.com/cases/federal/district-courts/FSupp/331/615/1401374/
+
+- [ ] **Rodriguez by Rodriguez v. Berrybrook Farms, Inc., 672 F. Supp. 1009 (W.D. Mich. 1987)**
+  - Court: United States District Court for the Western District of Michigan
+  - Document id if added: `rodriguez_v_berrybrook_farms_inc_1987`
+  - Scope: Ingest the complete judicial opinion.
+  - Reason for inclusion: Grant's majority opinion cites Rodriguez for its conclusion, relying on Folgueras, that agricultural workers effectively pay rent for housing by exchanging their labor for it. The original opinion provides the context for this application of the services-as-rent principle.
+  - Benefiting unit:
+    - `grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iii_rent_as_services_and_supporting_authority`
+  - Source: https://law.justia.com/cases/federal/district-courts/FSupp/672/1009/2090886/
+
+- [ ] **Department of Natural Resources v. Board of Trustees of Westminster Church of Detroit, 114 Mich. App. 99, 318 N.W.2d 830 (1982)**
+  - Court: Michigan Court of Appeals
+  - Document id if added: `department_of_natural_resources_v_board_of_trustees_of_westminster_church_of_detroit_1982`
+  - Scope: Ingest the complete judicial opinion.
+  - Reason for inclusion: Grant's majority opinion cites this decision for the formulation of the essential elements of a lease and landlord-tenant relationship: conveyance of an interest for a term, valuable consideration, and the lessee's use and enjoyment during the stipulated period. The original opinion is useful for verifying the formulation and its context.
+  - Benefiting unit:
+    - `grant_v_detroit_association_womens_clubs_1993_majority_opinion_part_iii_rent_as_services_and_supporting_authority`
+  - Official Michigan Court of Appeals bound-volume source: https://www.courts.michigan.gov/497758/siteassets/publications/coa-bound-volumes/101-200/bv_miapp114_final.pdf
+  - Alternative full-text source: https://law.counselstack.com/opinion/department-of-natural-resources-v-board-of-trustees-of-westminster-church-michctapp-1982
+
 ## 3. Explanatory Sources
 
 - [ ] **Corpus Juris Secundum — Landlord and Tenant, 51C C.J.S. § 6(2), p. 39**
@@ -153,9 +199,9 @@
 |---|---:|
 | Primary — Statutes | 3 |
 | Primary — Court Rules | 1 |
-| Judicial | 9 |
+| Judicial | 14 |
 | Explanatory | 1 |
-| **Total** | **14** |
+| **Total** | **19** |
 
 ## Notes
 
@@ -163,9 +209,10 @@
 - MCL 600.5735 and MCL 600.5750 are separate sections of the Revised Judicature Act. Both are cited in Deroshia's discussion of judicial remedies.
 - The proposed document ID `mi_revised_judicature_act_1961_chapter_57` groups MCL 600.5735 and MCL 600.5750 under the same source document. Their individual unit IDs should identify their respective sections.
 - MCL 600.5714 is assigned its own document ID in this list. If you later decide to ingest the broader Chapter 57 as one document, reconcile that choice before creating its units.
-- The judicial sources selected for Grant address distinct parts of the majority and dissent's reasoning. Alpine and Lane support the majority's discussion of earlier Michigan cases and employment-related occupancy. Lane, Bowman, Maio, Anderson, and 51C C.J.S. support the dissent's analysis distinguishing an independent tenancy from occupancy incidental to employment. Shaw and Patterson support the dissent's interpretation of the statutory force requirement. These sources are selected because their underlying reasoning or formulations materially support the respective analyses; other citations remain preserved in the original opinion text but are not currently recommended for separate ingestion.
+- The judicial sources selected for Grant address distinct parts of the majority and dissent's reasoning. Alpine and Lane support the majority's discussion of earlier Michigan cases and employment-related occupancy. Lane, Bowman, Maio, Anderson, and 51C C.J.S. § 6(2) support the dissent's analysis distinguishing an independent tenancy from occupancy incidental to employment. Shaw v. Hoffman and Patterson support the dissent's interpretation of the statutory force requirement. Shaw v. Hill and Munson address whether services may constitute rent; Folgueras and Rodriguez illustrate labor exchanged for housing; and Department of Natural Resources v. Board of Trustees supplies a formulation of the essential elements of a lease. These sources are selected because their reasoning or formulations materially support the respective analyses; other citations remain preserved in the original opinion text but are not currently recommended for separate ingestion.
+- Grant's majority opinion also cites 32 Am. Jur., Landlord and Tenant, § 428 and 52 C.J.S., Landlord and Tenant, § 462 for definitions of rent. Those sections are not currently recommended as separate ingestion items because the judicial authorities in this list provide the more material case-specific reasoning. The majority also cites 51C C.J.S. § 1; that is a different section from the already-listed 51C C.J.S. § 6(2). Do not treat the existing § 6(2) recommendation as covering § 1 or create a cross-reference to it.
 - Berg and Jordan are included because Deroshia relies on their reasoning concerning landlord self-help and recoverable damages.
 - The Michigan Landlord-Tenant Relationships Act (1972 PA 348), including MCL 554.601(d) and MCL 554.603–554.614, has already been ingested. References from Questions 13–23 to those provisions do not require additional documents.
-- The ALR annotation is deferred, not part of the current fourteen-document ingestion recommendation.
+- The ALR annotation is deferred, not part of the current nineteen-document ingestion recommendation.
 - Add future recommendations to the appropriate category, identify the existing units that would benefit, and provide an official or reliable source link.
 - Add cross-document references only after the target source and its unit IDs have been created.
