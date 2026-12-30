@@ -85,7 +85,20 @@
         "section_title": "Majority Opinion — Part III",
         "opinion": "majority",
         "unit_role": "child_subsection",
-        "references": []
+        "references": [
+          {
+            "reference_type": "judicial_opinion",
+            "relationship": "cites",
+            "document_id": "alpine_township_school_district_no_11_v_batsche_1895",
+            "unit_id": "alpine_township_school_district_no_11_v_batsche_1895_opinion"
+          },
+          {
+            "reference_type": "judicial_opinion",
+            "relationship": "cites",
+            "document_id": "lane_v_au_sable_electric_co_1914",
+            "unit_id": "lane_v_au_sable_electric_co_1914_opinion"
+          }
+        ]
       }
     },
     {
