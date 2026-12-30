@@ -144,6 +144,36 @@
             "relationship": "discusses",
             "document_id": "grant_v_detroit_association_womens_clubs_1993",
             "unit_id": "grant_v_detroit_association_womens_clubs_1993_majority_footnote_6"
+          },
+          {
+            "reference_type": "judicial_opinion",
+            "relationship": "cites",
+            "document_id": "shaw_v_hill_1889",
+            "unit_id": "shaw_v_hill_1889_opinion"
+          },
+          {
+            "reference_type": "judicial_opinion",
+            "relationship": "cites",
+            "document_id": "munson_v_menominee_co_1963",
+            "unit_id": "munson_v_menominee_co_1963_opinion"
+          },
+          {
+            "reference_type": "judicial_opinion",
+            "relationship": "cites",
+            "document_id": "folgueras_v_hassle_1971",
+            "unit_id": "folgueras_v_hassle_1971_opinion"
+          },
+          {
+            "reference_type": "judicial_opinion",
+            "relationship": "cites",
+            "document_id": "rodriguez_v_berrybrook_farms_inc_1987",
+            "unit_id": "rodriguez_v_berrybrook_farms_inc_1987_opinion"
+          },
+          {
+            "reference_type": "judicial_opinion",
+            "relationship": "cites",
+            "document_id": "department_of_natural_resources_v_board_of_trustees_of_westminster_church_of_detroit_1982",
+            "unit_id": "department_of_natural_resources_v_board_of_trustees_of_westminster_church_of_detroit_1982_opinion"
           }
         ]
       }
