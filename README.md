@@ -2,6 +2,10 @@
 
 CHANGELOG:
 
+DEC 30th, 2026:
+- Realized markdown is better for the future ingestion running doc as it preserves the styling and formatting making for better readability and maintainability.
+- Have made a mental note (as well as literal, here) to go back and make sure that the benefitting unit ids list under each source is up to date - by following all the mentions of that specific document id in the repo.
+
 DEC 23rd, 2026:
 - Found it important to paste the cross references which the AI suggests so that I can make sure that that specific reference is what it intended - this is because context could be full and the AI may have forgotten.
 
